@@ -272,3 +272,5 @@ dialog.sheet::backdrop{background:#000a}
 /* Yükleniyor ve hata durumu */
 .state{display:grid;gap:14px;justify-items:center;text-align:center;max-width:34ch;padding:24px;color:var(--dim);font-family:var(--fb)}
 .state p{margin:0}
+/* Ana ekrana eklenmiş uygulama: üstte ve altta boşluk (çentik ve ana ekran çubuğu payıyla birlikte) */
+@media (display-mode:standalone){body{box-sizing:border-box;padding-top:calc(20px + env(safe-area-inset-top,0px));padding-bottom:calc(20px + env(safe-area-inset-bottom,0px))}}
