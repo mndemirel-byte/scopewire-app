@@ -13,7 +13,7 @@ Yayın: https://thescopewire.com/ · Depo: `scopewire-app` · Bültenin kaynağ�
 - Yapı koddan, kısaltma modelden: `scripts/markdown-cevir.mjs` bülteni ayrıştırıp taslak üretir (bölüm, başlık, ✅,
   kaynaklar ve radar hazır gelir). Ajan yalnızca metinleri postere sığacak uzunluğa indirir.
 - `scripts/dogrula.mjs` dosyayı denetler. Hata varsa push edilmez.
-- Ajan dosya göndermezse `.github/workflows/yedek.yml` 10:30'da bülteni modelsiz çevirip yayımlar. Yani bu adım
+- Ajan dosya göndermezse `.github/workflows/yedek.yml` 06:40'ta bülteni modelsiz çevirip yayımlar. Yani bu adım
   başarısız olsa da poster çıkar; yalnızca metinler kesilmiş olur.
 
 ## Günlük akış

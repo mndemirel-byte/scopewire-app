@@ -4,7 +4,7 @@ name: Yedek poster verisi
 
 on:
   schedule:
-    - cron: "30 7 * * *" # 10:30 İstanbul; bülten ~09:00'da yayımlanır
+    - cron: "40 3 * * *" # 06:40 İstanbul; bülten ~04:40'ta yayımlanır
   workflow_dispatch:
     inputs:
       tarih:

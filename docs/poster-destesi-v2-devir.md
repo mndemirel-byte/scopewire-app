@@ -29,7 +29,7 @@ Kurulum adımları tamamlanana kadar site yayında değildir ve ajan henüz gün
 - **ai-bulten değişmez.** Deposuna ve sitesine dokunulmaz. Yalnızca zamanlanmış görevin talimatının sonuna bir bölüm eklenir.
 - **Poster verisini aynı ajan üretir.** Bülteni yayımladıktan sonra ikinci adım olarak gün dosyasını yazar ve
   `scopewire-app` deposunun `main` dalına gönderir. Kurallar `docs/poster-yonergesi.md` dosyasındadır.
-- **Yedek yol.** Ajan dosya göndermezse `.github/workflows/yedek.yml` 10:30'da (İstanbul) bülteni modelsiz
+- **Yedek yol.** Ajan dosya göndermezse `.github/workflows/yedek.yml` 06:40'ta (İstanbul) bülteni modelsiz
   ayrıştırıcıyla çevirip gönderir. Ajan sonradan gönderirse yedek dosyanın üzerine yazar.
 - **Barındırma Vercel.** Her gönderimde `node scripts/derle.mjs` çalışır; ayrı bir yayın iş akışı yoktur.
 - **Hatalı gün derlemeyi durdurmaz.** Denetimden geçmeyen gün dosyası yayına alınmaz, diğer günler yayımlanır.
