@@ -8,3 +8,6 @@ node_modules/
 .vercel/
 .env
 .env.*
+
+# Yerel notlar ve ekran görüntüleri (yayımlanmaz)
+issues/
