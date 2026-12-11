@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="tr" data-mode="newsprint" data-o="l">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI bülteni poster destesi v2</title>
+<meta name="claude:search" content="Günlük Yapay Zeka Bülteni için prototip okuyucu. Alttaki menüden Arşiv açılıp bir gün seçilir, o günün haberleri kapak, on haber posteri ve Radarda sayfasından oluşan yatay bir deste olarak gezilir. Dört görünüm modu vardır: newsprint (gazete), terminal, e-paper ve OLED; her modun kendi okları ve sayfa göstergesi bulunur. Poster yönü ve geçiş animasyonu Ayarlar'dan değişir, içerik tam ekran yapılabilir. Poster deck, haber okuyucu, slide tarzı bülten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&family=IBM+Plex+Mono:wght@400;500;700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&family=Playfair+Display:ital,wght@0,500..900;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* Plan: tek ekranlık uygulama. Üstte gün + mod, ortada yatay kaydırılan poster destesi, altta moda özgü gezinme.
+   Her mod kendi tek temalı dünyası; tüm renkler [data-mode] bloklarındaki tokenlardan gelir. */
+:root{--bg:#d9d5c8;--pbg:#f1eee4;--ink:#17150f;--dim:#5d584b;--line:#17150f;--acc:#17150f;--warn:#7a2e12;
+  --fd:"Playfair Display",Georgia,serif;--fb:"Source Serif 4",Georgia,serif;--fu:"Source Serif 4",Georgia,serif;color-scheme:light}
+:root[data-mode=terminal]{--bg:#020402;--pbg:#040a05;--ink:#86f7a4;--dim:#3f9f5d;--line:#2a6b3e;--acc:#c9ffd6;--warn:#ffc35a;
+  --fd:"IBM Plex Mono",ui-monospace,Menlo,monospace;--fb:var(--fd);--fu:var(--fd);color-scheme:dark}
+:root[data-mode=epaper]{--bg:#cfcfca;--pbg:#e7e7e1;--ink:#1b1b1b;--dim:#555;--line:#1b1b1b;--acc:#1b1b1b;--warn:#1b1b1b;
+  --fd:"Literata",Georgia,serif;--fb:"Literata",Georgia,serif;--fu:"Literata",Georgia,serif;color-scheme:light}
+:root[data-mode=oled]{--bg:#000;--pbg:#000;--ink:#d9d6d0;--dim:#8a857c;--line:#2b2925;--acc:#ff7a3d;--warn:#ffb38f;
+  --fd:"Archivo","Arial Narrow",Arial,sans-serif;--fb:"Archivo",Arial,sans-serif;--fu:"Archivo",Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.4 var(--fu);display:flex;flex-direction:column;overflow:hidden}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 16px}
+/* Kıvrım: sert çizgi yerine, katlanmış kâğıt gibi yumuşak ışık ve gölge */
+:root{--f-sh:rgba(45,35,15,.26);--f-hi:rgba(255,255,255,.6);--f-in:rgba(45,35,15,.09)}
+:root[data-mode=epaper]{--f-sh:rgba(0,0,0,.22);--f-hi:rgba(255,255,255,.55);--f-in:rgba(0,0,0,.08)}
+:root[data-mode=terminal]{--f-sh:rgba(134,247,164,.07);--f-hi:rgba(134,247,164,.22);--f-in:rgba(134,247,164,.07)}
+:root[data-mode=oled]{--f-sh:rgba(255,255,255,.05);--f-hi:rgba(255,255,255,.16);--f-in:rgba(255,255,255,.06)}
+.bar,.menu{position:relative;z-index:2}
+.bar{background:linear-gradient(to top,var(--f-in),transparent 12px);box-shadow:inset 0 -1px 0 var(--f-hi)}
+.bar::after,.menu::before{content:"";position:absolute;left:0;right:0;height:16px;pointer-events:none}
+.bar::after{top:100%;background:linear-gradient(var(--f-sh),transparent)}
+.menu::before{bottom:100%;background:linear-gradient(to top,var(--f-sh),transparent)}
+.brand{font-family:var(--fd);font-weight:800;letter-spacing:.02em;margin-right:auto;white-space:nowrap}
+.logo{height:28px;width:auto;flex:none;display:none}
+[data-mode=newsprint] .lg-newsprint,[data-mode=terminal] .lg-terminal,[data-mode=epaper] .lg-epaper,[data-mode=oled] .lg-oled{display:block}
+.brand small{font:400 12px var(--fu);color:var(--dim);margin-left:8px;letter-spacing:0}
+.grp{display:flex;align-items:center;gap:6px}
+.btn,.sel{background:transparent;border:1px solid var(--line);padding:6px 10px;min-height:34px;cursor:pointer;border-radius:0}
+.btn:hover:not(:disabled){background:var(--ink);color:var(--pbg)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--pbg)}
+.sel{padding-right:8px}
+[data-mode=oled] .btn,[data-mode=oled] .sel{border-radius:999px;padding-inline:14px}
+[data-mode=oled] .btn[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#000}
+[data-mode=terminal] .btn,[data-mode=terminal] .sel,[data-mode=terminal] .brand{text-transform:uppercase;font-size:13px}
+[data-mode=epaper] .btn,[data-mode=epaper] .sel{border-width:1.5px;border-radius:6px}
+@media (max-width:900px){.brand small{display:none}}
+#fsBtn{display:inline-flex;align-items:center;gap:6px}
+@media (max-width:640px){.bar{gap:6px;padding-inline:12px}#fsBtn span{display:none}.brand{display:none}#modes{flex:1;gap:4px}#modes .btn{flex:1;padding-inline:2px;font-size:13px;white-space:nowrap}}
+</style>
+<header class="bar">
+  <div class="brand">Günlük Yapay Zeka Bülteni<small>prototip v2</small></div>
+  <div class="grp" role="group" aria-label="Görünüm modu" id="modes">
+    <button class="btn" type="button" data-m="newsprint">Newsprint</button>
+    <button class="btn" type="button" data-m="terminal">Terminal</button>
+    <button class="btn" type="button" data-m="epaper">E-paper</button>
+    <button class="btn" type="button" data-m="oled">OLED</button>
+  </div>
+  <button class="btn" id="fsBtn" type="button" aria-pressed="false" aria-label="Tam ekran"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4"/></svg><span> Tam ekran</span></button>
+</header>
+
+<style>
+/* Deste: yerel yatay kaydırıcı, her poster bir snap durağı */
+.deck{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;min-height:0;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:grid;place-items:center}
+.frame{width:calc(var(--W)*var(--s)*1px);height:calc(var(--H)*var(--s)*1px)}
+.poster{width:calc(var(--W)*1px);height:calc(var(--H)*1px);transform:scale(var(--s));transform-origin:0 0;position:relative;
+  display:flex;flex-direction:column;gap:18px;background:var(--pbg);color:var(--ink);font-family:var(--fb);padding:40px 54px 30px;overflow:hidden}
+[data-o=p] .poster{padding:30px 34px 24px;gap:14px}
+.p-top{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px}
+.p-src{flex:none;font-size:14.5px;line-height:1.35;color:var(--dim);display:flex;flex-wrap:wrap;gap:2px 12px}
+.p-src a{color:var(--ink);text-underline-offset:3px}
+.p-main{flex:1;min-height:0;overflow:hidden;font-size:calc(var(--k,1)*var(--base,21px));line-height:1.38;display:grid;gap:.75em 2.2em;align-content:start}
+.p-main ul,.p-main ol{list-style:none;margin:0;padding:0}
+.p-main p,.p-main h2{margin:0}
+.item,.radar{grid-template-areas:"kick" "title" "sum" "notes"}
+[data-o=l] .item{grid-template-columns:1.12fr 1fr;grid-template-areas:"kick kick" "title sum" "notes sum";grid-template-rows:auto auto 1fr}
+.p-kick{grid-area:kick;display:flex;align-items:center;gap:.8em;font-size:.8em}
+.p-title{grid-area:title;font-family:var(--fd);font-size:1.95em;line-height:1.1;text-wrap:balance}
+[data-o=p] .p-title{font-size:1.5em}
+.p-sum{grid-area:sum;display:grid;gap:.55em;align-content:start}
+.tight .p-sum li:nth-child(n+4){display:none}
+.p-notes{grid-area:notes;display:grid;gap:.6em;align-content:start;font-size:.88em}
+.p-notes b{display:block;font-size:.82em;letter-spacing:.06em;text-transform:uppercase}
+.cover{grid-template-areas:"chead" "clist"}
+[data-o=l] .cover{grid-template-columns:.72fr 1.6fr;grid-template-areas:"chead clist"}
+.c-head{grid-area:chead;display:grid;gap:.5em;align-content:start}
+.c-mast{font-family:var(--fd);font-weight:900;font-size:2.5em;line-height:1;text-wrap:balance}
+[data-o=p] .c-mast{font-size:2em}
+.c-date{font-size:1.15em;font-weight:600}
+.c-scope{font-size:.72em;color:var(--dim)}
+.c-list{grid-area:clist;font-size:.78em;line-height:1.28;display:grid;gap:.5em 1.8em;align-content:start}
+[data-o=p] .c-list{font-size:.72em}
+[data-o=l] .c-list{grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(5,auto)}
+.c-list button{all:unset;cursor:pointer;display:grid;grid-template-columns:2.2em 1fr;gap:.2em;width:100%}
+.c-list button:hover .c-t{text-decoration:underline}
+.c-list button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.c-n{font-family:var(--fd);font-weight:800}
+.radar .p-sum{gap:.8em}
+.radar .p-sum small{display:block;color:var(--dim);font-size:.78em}
+[data-o=l] .radar .p-sum{grid-template-columns:1fr 1fr;gap:1em 2.2em}
+
+/* NEWSPRINT */
+[data-mode=newsprint] .poster{background:var(--pbg) radial-gradient(#0000000d 1px,#0000 1.2px) 0 0/5px 5px}
+[data-mode=newsprint] .p-top{border-top:5px double var(--ink);border-bottom:1px solid var(--ink);padding:7px 0 6px;text-transform:uppercase;letter-spacing:.14em;font-size:13px}
+[data-mode=newsprint] .p-brand{font-family:var(--fd);font-weight:900;letter-spacing:.2em}
+[data-mode=newsprint] .p-pg::before{content:"Sayfa "}
+[data-mode=newsprint] .p-sec{text-transform:uppercase;letter-spacing:.16em;font-weight:700;border-bottom:2px solid var(--ink)}
+[data-mode=newsprint] .p-no{font-family:var(--fd);font-style:italic}
+[data-mode=newsprint] .p-no::before{content:"No. "}
+[data-mode=newsprint] .p-ver{margin-left:auto;border:2px solid var(--warn);color:var(--warn);padding:.1em .6em;text-transform:uppercase;letter-spacing:.14em;font-weight:700;transform:rotate(-3deg)}
+[data-mode=newsprint] .p-ver[data-v="0"]{border-style:dashed;color:var(--dim);border-color:var(--dim)}
+[data-mode=newsprint] .p-title{font-weight:900}
+[data-mode=newsprint] .p-sum{text-align:justify;hyphens:auto}
+[data-mode=newsprint][data-o=l] .p-sum{border-left:1px solid var(--ink);padding-left:1.4em}
+[data-mode=newsprint] .p-sum li+li{text-indent:1.2em}
+[data-mode=newsprint] .item .p-sum.dc li:first-child::first-letter{font-family:var(--fd);font-weight:900;float:left;font-size:3.1em;line-height:.82;padding:.06em .08em 0 0}
+[data-mode=newsprint] .p-notes{border-top:1px solid var(--ink);padding-top:.6em;font-style:italic}
+[data-mode=newsprint] .p-notes b{font-style:normal}
+[data-mode=newsprint] .p-src{border-top:1px solid var(--ink);padding-top:6px;font-style:italic}
+[data-mode=newsprint] .c-list li{border-bottom:1px dotted var(--dim);padding-bottom:.45em}
+
+/* TERMINAL */
+[data-mode=terminal] .poster{text-shadow:0 0 6px #4dff8a55;padding-top:34px}
+[data-mode=terminal] .poster::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(#0000 0 3px,#00000038 3px 4px)}
+[data-mode=terminal] .p-top{background:var(--ink);color:var(--pbg);padding:4px 10px;text-transform:uppercase;text-shadow:none;font-weight:700}
+[data-mode=terminal] .p-main{--base:19px;line-height:1.42}
+[data-mode=terminal] .p-kick{text-transform:uppercase;font-size:.9em}
+[data-mode=terminal] .p-sec::before{content:"["}
+[data-mode=terminal] .p-sec::after{content:"]"}
+[data-mode=terminal] .p-no::before{content:"#"}
+[data-mode=terminal] .p-ver{color:var(--acc)}
+[data-mode=terminal] .p-ver::before{content:"[OK] "}
+[data-mode=terminal] .p-ver[data-v="0"]{color:var(--warn)}
+[data-mode=terminal] .p-ver[data-v="0"]::before{content:"[??] "}
+[data-mode=terminal] .p-title{font-weight:700;font-size:1.5em;line-height:1.22;color:var(--acc);text-wrap:pretty}
+[data-mode=terminal][data-o=p] .p-title{font-size:1.25em}
+[data-mode=terminal] .p-title::before{content:"> ";color:var(--dim)}
+[data-mode=terminal] .p-title::after{content:"█";animation:blink 1.1s steps(1) infinite;margin-left:.15em}
+@keyframes blink{50%{opacity:0}}
+[data-mode=terminal] .p-sum li{padding-left:1.3em;text-indent:-1.3em}
+[data-mode=terminal] .p-sum li::before{content:"- ";color:var(--dim);white-space:pre}
+[data-mode=terminal] .p-notes b{color:var(--acc)}
+[data-mode=terminal] .p-notes b::after{content:":"}
+[data-mode=terminal] .p-cav{color:var(--warn)}
+[data-mode=terminal] .p-cav b{color:var(--warn)}
+[data-mode=terminal] .p-src{border-top:1px dashed var(--line);padding-top:8px}
+[data-mode=terminal] .p-src a{color:var(--ink)}
+[data-mode=terminal] .c-mast{font-size:1.9em;text-transform:uppercase;color:var(--acc)}
+[data-mode=terminal] .c-n::before{content:"["}
+[data-mode=terminal] .c-n::after{content:"]"}
+[data-mode=terminal] .c-list button{grid-template-columns:3em 1fr}
+
+/* E-PAPER */
+[data-mode=epaper] .poster{padding-inline:64px}
+[data-mode=epaper][data-o=p] .poster{padding-inline:38px}
+[data-mode=epaper] .p-top{border-bottom:1.5px solid var(--ink);padding-bottom:8px;color:var(--dim)}
+[data-mode=epaper] .p-main{--base:22px;line-height:1.45}
+[data-mode=epaper] .p-kick{color:var(--dim);font-style:italic;font-size:.85em}
+[data-mode=epaper] .p-no::before{content:"· "}
+[data-mode=epaper] .p-ver{margin-left:auto;font-style:normal;border:1.5px solid var(--ink);color:var(--ink);padding:0 .6em;border-radius:4px}
+[data-mode=epaper] .p-ver[data-v="1"]{background:var(--ink);color:var(--pbg)}
+[data-mode=epaper] .p-title{font-weight:600;font-size:1.75em;line-height:1.16}
+[data-mode=epaper][data-o=p] .p-title{font-size:1.4em}
+[data-mode=epaper] .p-sum li{padding-left:1.1em;position:relative}
+[data-mode=epaper] .p-sum li::before{content:"";position:absolute;left:0;top:.62em;width:.42em;height:.42em;background:var(--ink)}
+[data-mode=epaper] .p-notes>div{border-left:3px solid var(--ink);padding-left:.8em}
+[data-mode=epaper] .p-notes b{letter-spacing:.03em;text-transform:none;font-size:.9em}
+[data-mode=epaper] .p-src{border-top:1.5px solid var(--ink);padding-top:8px}
+[data-mode=epaper] .c-mast{font-weight:700}
+
+/* OLED */
+[data-mode=oled] .poster{gap:22px}
+[data-mode=oled] .p-top{color:var(--dim);text-transform:uppercase;letter-spacing:.16em;font-size:12.5px;font-weight:600}
+[data-mode=oled] .p-main{--base:20px;line-height:1.4;font-weight:400}
+[data-mode=oled] .p-kick{text-transform:uppercase;letter-spacing:.16em;font-weight:700;font-size:.72em}
+[data-mode=oled] .p-sec{color:var(--acc)}
+[data-mode=oled] .p-no{order:3;margin-left:auto;font-size:4.2em;line-height:.8;font-weight:900;font-stretch:75%;letter-spacing:0;color:#0000;-webkit-text-stroke:1.5px #57524a}
+[data-mode=oled] .p-ver{border:1px solid var(--line);border-radius:999px;padding:.25em .9em;color:var(--dim)}
+[data-mode=oled] .p-ver[data-v="1"]{border-color:var(--acc);color:var(--acc)}
+[data-mode=oled] .p-title{font-weight:800;font-stretch:82%;font-size:2.15em;line-height:1.04;color:#fff;letter-spacing:-.01em}
+[data-mode=oled][data-o=p] .p-title{font-size:1.6em}
+[data-mode=oled] .p-sum li{border-top:1px solid var(--line);padding-top:.55em}
+[data-mode=oled] .p-notes b{color:var(--acc);font-weight:700}
+[data-mode=oled] .p-cav b{color:var(--dim)}
+[data-mode=oled] .p-src{font-size:13px}
+[data-mode=oled] .p-src a{color:var(--dim)}
+[data-mode=oled] .c-mast{font-stretch:78%;color:#fff;font-size:3em;text-transform:uppercase}
+[data-mode=oled][data-o=p] .c-mast{font-size:2.3em}
+[data-mode=oled] .c-date{color:var(--acc)}
+[data-mode=oled] .c-n{color:var(--acc);font-stretch:80%}
+[data-mode=oled] .c-list li{border-top:1px solid var(--line);padding-top:.5em}
+</style>
+<main class="deck" id="deck" tabindex="0" aria-label="Günün posterleri"></main>
+
+<style>
+/* Gezinme: aynı üç öğe (geri, gösterge, ileri), her modda kendi diliyle */
+.nav{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:12px;padding:6px 16px}
+.nav>button{background:none;border:0;cursor:pointer;padding:8px 6px;min-height:40px;white-space:nowrap}
+#prev{justify-self:start}#next{justify-self:end}
+.nav>button:disabled{opacity:.25;cursor:default}
+.ind{display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
+.segs{display:flex;gap:4px}
+.seg{all:unset;cursor:pointer;width:14px;height:14px;display:grid;place-items:center}
+.seg::before{content:"";width:8px;height:8px;border:1px solid var(--ink)}
+.seg[aria-current=true]::before{background:var(--ink)}
+.seg:focus-visible{outline:2px solid var(--acc)}
+.ascii{display:none;white-space:pre}
+.hint{grid-column:1/-1;text-align:center;font-size:12px;color:var(--dim)}
+
+
+[data-mode=newsprint] .nav{font-family:var(--fd);font-style:italic;font-size:16px}
+[data-mode=newsprint] .num::before{content:"Sayfa "}
+[data-mode=newsprint] .seg::before{border-radius:50%;width:6px;height:6px}
+
+[data-mode=terminal] .nav{text-transform:uppercase;font-size:13px}
+[data-mode=terminal] .segs{display:none}
+[data-mode=terminal] .ascii{display:inline}
+[data-mode=terminal] .num{display:none}
+[data-mode=terminal] .nav>button:hover:not(:disabled){background:var(--ink);color:var(--pbg)}
+
+[data-mode=epaper] .nav>button{border:1.5px solid var(--ink);border-radius:6px;width:64px;font-size:22px;line-height:1}
+[data-mode=epaper] .segs{gap:0;border:1.5px solid var(--ink);border-radius:3px;overflow:hidden}
+[data-mode=epaper] .seg{width:clamp(10px,3vw,26px);height:10px}
+[data-mode=epaper] .seg::before{border:0;width:100%;height:100%}
+[data-mode=epaper] .seg.done::before,[data-mode=epaper] .seg[aria-current=true]::before{background:var(--ink)}
+
+[data-mode=oled] .nav{border-top-color:var(--line)}
+[data-mode=oled] .nav>button{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--ink);font-size:18px}
+[data-mode=oled] .nav>button:hover:not(:disabled){border-color:var(--acc);color:var(--acc)}
+[data-mode=oled] .num{color:var(--dim);font-size:12px;letter-spacing:.14em}
+[data-mode=oled] .seg::before{border:0;background:var(--line);width:100%;height:2px}
+[data-mode=oled] .seg{width:clamp(10px,2.6vw,22px)}
+[data-mode=oled] .seg[aria-current=true]::before{background:var(--acc);height:3px}
+/* Sayfa okları: yazı yok, yalnızca işaret */
+.nav>button{min-width:48px;display:grid;place-items:center}
+#prev::before,#next::before{content:"";display:block;width:13px;height:18px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+#prev::before{clip-path:polygon(100% 0,0 50%,100% 100%)}
+#first::before,#last::before{content:"";display:block;width:17px;height:18px;background:currentColor;clip-path:polygon(0 0,70% 50%,0 100%,0 0,80% 0,80% 100%,100% 100%,100% 0,80% 0,0 0)}
+#first::before{clip-path:polygon(100% 0,30% 50%,100% 100%,100% 0,20% 0,20% 100%,0 100%,0 0,20% 0,100% 0)}
+[data-mode=terminal] :is(#first,#prev,#next,#last)::before,[data-mode=epaper] :is(#first,#prev,#next,#last)::before{width:auto;height:auto;background:none;clip-path:none;white-space:nowrap}
+[data-mode=terminal] #first::before{content:"|<"}
+[data-mode=terminal] #last::before{content:">|"}
+[data-mode=epaper] #first::before{content:"|◁"}
+[data-mode=epaper] #last::before{content:"▷|"}
+[data-mode=oled] #first::before,[data-mode=oled] #last::before{width:12px;height:12px}
+[data-mode=terminal] .nav>button{font-size:22px;font-weight:700}
+[data-mode=terminal] #prev::before{content:"<"}
+[data-mode=terminal] #next::before{content:">"}
+[data-mode=epaper] #prev::before{content:"◁"}
+[data-mode=epaper] #next::before{content:"▷"}
+[data-mode=oled] #prev::before,[data-mode=oled] #next::before{width:9px;height:12px}
+@media (max-width:640px){.segs,.ascii{display:none!important}[data-mode=terminal] .num{display:inline}.nav>button{min-width:44px}.hint{display:none}.segs{gap:1px}.seg{width:11px}.nav{gap:8px;padding-inline:12px}
+    [data-mode=newsprint] .nav>button{font-style:normal;font-size:22px}
+    [data-mode=epaper] .nav>button{width:48px}}
+</style>
+<footer class="nav">
+  <button id="first" type="button" aria-label="İlk poster"></button>
+  <button id="prev" type="button" aria-label="Önceki poster"></button>
+  <div class="ind" aria-live="polite">
+    <span class="num" id="num"></span>
+    <span class="segs" id="segs"></span>
+    <span class="ascii" id="ascii" aria-hidden="true"></span>
+  </div>
+  <button id="next" type="button" aria-label="Sonraki poster"></button>
+  <button id="last" type="button" aria-label="Son poster"></button>
+</footer>
+
+<style>
+/* Alt menü: logo, Arşiv, Ayarlar. Tam ekranda üst çubuk ve alt menü gizlenir */
+.menu{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:8px 16px 10px;background:linear-gradient(var(--f-in),transparent 12px);box-shadow:inset 0 1px 0 var(--f-hi)}
+.menu .logo{height:30px;justify-self:start}
+#todayBtn,#archBtn{padding-inline:18px}
+#setBtn{justify-self:end}
+.fs .bar,.fs .menu{display:none}
+.fsx{display:none;position:fixed;top:8px;right:8px;z-index:5;background:var(--pbg);opacity:.55}
+.fsx:hover,.fsx:focus-visible{opacity:1}
+.fs .fsx{display:block}
+dialog.sheet{border:1px solid var(--line);background:var(--pbg);color:var(--ink);padding:0;width:min(560px,calc(100% - 24px));max-height:min(82%,660px);font:inherit}
+dialog.sheet::backdrop{background:#000a}
+.sh-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--pbg);z-index:1}
+.sh-head h2{margin:0;font:800 18px var(--fd)}
+.sh-body{padding:8px 16px 16px;display:grid;gap:2px}
+.amon{font:600 11px var(--fu);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:12px 0 4px}
+.aday{all:unset;box-sizing:border-box;display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:8px;border-top:1px solid color-mix(in srgb,var(--dim) 35%,transparent);cursor:pointer;font-size:14px;line-height:1.3}
+.aday b{font-family:var(--fd);font-variant-numeric:tabular-nums}
+.aday b small{display:block;font:400 12px var(--fu);opacity:.7}
+.aday:disabled{opacity:.42;cursor:default}
+.aday:not(:disabled):hover{box-shadow:inset 3px 0 0 var(--acc)}
+.aday:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+.aday[aria-current=true]{background:var(--ink);color:var(--pbg)}
+[data-mode=oled] .aday[aria-current=true]{background:none;color:var(--acc);box-shadow:inset 3px 0 0 var(--acc)}
+.sh-foot{padding:12px 0 0;font-size:13px}.sh-foot a{color:inherit;text-underline-offset:3px}
+.set{display:grid;gap:8px;padding:12px 0;border-top:1px solid color-mix(in srgb,var(--dim) 35%,transparent)}
+.set:first-child{border-top:0}
+.set h3{margin:0;font:600 14px var(--fu)}
+.set p{margin:0;font-size:13px;color:var(--dim)}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.keys{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px}
+.keys dt{font-family:"IBM Plex Mono",ui-monospace,monospace}.keys dd{margin:0;color:var(--dim)}
+@media (max-width:640px){.menu{padding-inline:12px}.menu .logo{height:24px}}
+</style>
+<footer class="menu">
+  <img class="logo lg-newsprint" src="logo-newsprint.png" alt="Scopewire" width="485" height="112">
+  <img class="logo lg-terminal" src="logo-terminal.png" alt="" width="485" height="112">
+  <img class="logo lg-epaper" src="logo-epaper.png" alt="" width="485" height="112">
+  <img class="logo lg-oled" src="logo-oled.png" alt="" width="485" height="112">
+  <div class="grp"><button class="btn" id="todayBtn" type="button" aria-pressed="false">Bugün</button><button class="btn" id="archBtn" type="button" aria-pressed="false">Arşiv</button></div>
+  <button class="btn" id="setBtn" type="button" aria-pressed="false">Ayarlar</button>
+</footer>
+<button class="btn fsx" id="fsExit" type="button">✕ Tam ekrandan çık</button>
+
+<dialog class="sheet" id="archDlg" aria-labelledby="archH">
+  <div class="sh-head"><h2 id="archH">Arşiv · son 30 gün</h2><button class="btn" type="button" data-close>Kapat</button></div>
+  <div class="sh-body" id="archList"></div>
+</dialog>
+<dialog class="sheet" id="setDlg" aria-labelledby="setH">
+  <div class="sh-head"><h2 id="setH">Ayarlar</h2><button class="btn" type="button" data-close>Kapat</button></div>
+  <div class="sh-body">
+    <div class="set"><h3>Poster yönü</h3><p>Otomatik seçenekte geniş ekranda yatay, dar ekranda dikey poster kullanılır.</p>
+      <div class="opts" data-pref="o"><button class="btn" type="button" data-v="auto">Otomatik</button><button class="btn" type="button" data-v="l">Yatay</button><button class="btn" type="button" data-v="p">Dikey</button></div></div>
+    <div class="set"><h3>Sayfa geçiş animasyonu</h3>
+      <div class="opts" data-pref="anim"><button class="btn" type="button" data-v="on">Açık</button><button class="btn" type="button" data-v="off">Kapalı</button></div></div>
+    <div class="set"><h3>Klavye kısayolları</h3>
+      <dl class="keys"><dt>← →</dt><dd>Önceki / sonraki poster</dd><dt>Home / End</dt><dd>İlk / son poster</dd><dt>Shift + ← →</dt><dd>Önceki / sonraki gün</dd><dt>1 – 4</dt><dd>Görünüm modu</dd><dt>F</dt><dd>Tam ekran aç / kapat</dd><dt>Esc</dt><dd>Tam ekrandan çık</dd></dl></div>
+  </div>
+</dialog>
+
+<script>
+const SEC={S:"Son Dakika",G:"Stratejik Gelişmeler",R:"Söylentiler"};
+const SCOPE="36 saatlik pencere, son 24 saat öncelikli";
+const DAYS=[
+{id:"20261210",label:"10 Aralık 2026",dow:"Perşembe",scope:"8 Aralık ~20:40 – 10 Aralık ~08:40 (İstanbul)",items:[
+ {s:"S",v:0,t:"Nvidia geciken çeyrek raporunu sundu: ihracat ihlalleri için maddi ceza uyarısı yaptı, Jensen Huang'ın maaşını 1 dolara indirdi",
+  b:["10-Q'da 11 risk başlığı var; önceki çeyrekte üç başlık vardı.","Bir müşteriye yapılan Tayvan teslimatları inceleniyor; ihracat cezalarının maddi olabileceği belirtildi.","Megaspeed ile ilgili büyük jüri celbi Aralık 2025'te alındı; ilk kez açıklandı.","Huang'ın taban maaşı 2028 mali yılı sonuna kadar 1 dolar; prim ve yeni hisse ödülü yok."],
+  w:"İhracat kontrolü riskleri ve yönetim ücretindeki değişiklik, şirketin uyum ve yönetişim durumunu gösteriyor.",c:null,
+  k:[["TechCrunch","https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business"],["BBC","https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"],["Semafor","https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece"]]},
+ {s:"S",v:0,t:"Nscale, Anthropic için yaptığı veri merkezinin inşaatını durdurdu ve 1,65 milyar dolarlık Anyscale satın almasından vazgeçti",
+  b:["Batı Virginia'daki 45 milyar dolarlık Anthropic veri merkezi projesinin inşaatı duruyor.","Duraklama, şirket bu proje için finansman ararken geldi.","Nvidia ile kurulan kredi güvencesinde gecikme yaşandı; halka arz ertelendi.","Nscale ve Anyscale, satın almanın iptalini çarşamba günü birlikte duyurdu."],
+  w:"Altyapı finansmanındaki baskı ve büyük bir projenin durması, sektörün sermaye ihtiyacına dair işaret veriyor.",c:"Makale metinleri okunamadı; yalnızca Bloomberg, FT ve The Information akış özetleri kullanıldı.",
+  k:[["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"],["Financial Times","https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3"],["The Information","https://www.theinformation.com/briefings/nscale-calls-anyscale-acquisition"]]},
+ {s:"S",v:1,t:"OpenAI, ChatGPT'ye şiddet riski taşıyan konuşmalar için uyarı, sohbeti sonlandırma ve 24 saatlik hesap duraklatma ekledi",
+  b:["Önce sohbet içi uyarı, ardından konuşmanın kapatılması, davranış sürerse 24 saatlik duraklatma uygulanıyor.","Bağlı genç hesaplarında ebeveynlere bildirim gidebiliyor.","Korumaların açık olduğu hesaplar yüzde 43 daha az riskli mesaj gönderdi.","Önlemler Moonshot ile geliştirildi ve kademeli olarak açılıyor."],
+  w:"Hesap kapatmayı gerektirmeyen durumlarda da erken müdahale yapılıyor; güvenlik politikasında yeni bir eşik.",c:null,
+  k:[["OpenAI","https://openai.com/index/violence-interventions-in-chatgpt"],["The Verge","https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"]]},
+ {s:"S",v:1,t:"Google, Workspace'e Gemini ajanını ve kendi e-posta hesabı olan mini ajanları getirdi",
+  b:["Gemini ajanı Gmail, Chat, Docs, Sheets ve Slides içinde çok adımlı işleri yürütüyor.","MCP üzerinden Jira, Microsoft 365, Salesforce ve Slack gibi araçlara bağlanıyor.","Mini ajanlar kendi Workspace hesabı, e-posta adresi, Drive alanı ve takvimiyle çalışıyor.","Kurumsal hesaplarda ekip minisi oluşturma varsayılan olarak kapalı."],
+  w:"Rol odaklı ajanlar, kurumsal iş akışlarında doğrudan bir çalışan hesabı gibi davranmaya yaklaşıyor.",c:null,
+  k:[["Google Workspace","https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"],["The Verge","https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"],["TechCrunch","https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"]]},
+ {s:"G",v:1,t:"İngiltere AI Security Institute: açık ağırlıklı Kimi K3.1 Pro, siber saldırı testlerinde Claude Mythos 5 ile aynı düzeyde",
+  b:["Kimi K3.1 Pro, bu düzeye ulaşan ilk açık ağırlıklı model oldu.","Küçük kurumsal ağ simülasyonunu 10 denemenin 3'ünde baştan sona ele geçirdi; Mythos 5 ise 2'sinde.","Kimi hiçbir siber görevi reddetmedi; başarılı denemeler ortalama 42 dolara mal oldu.","Kurum, Haziran 2026'nın sınır yeteneklerinin artık açık biçimde erişilebilir olduğunu yazdı."],
+  w:"Açık ağırlıklı modellerde güvenlik önlemleri kaldırılabiliyor ve model geri çağrılamıyor.",c:"İki model de en zor ortamı tamamlayamadı; GPT-6 Astra başardı. Ortamlarda aktif savunucu yok, deneme sayısı az.",
+  k:[["AI Security Institute","https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"],["The Guardian","https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"]]},
+ {s:"G",v:1,t:"İngiltere rekabet kurumu, rakip AI ajanlarını WhatsApp'tan uzak tuttuğu gerekçesiyle Meta hakkında soruşturma açtı",
+  b:["CMA, üçüncü taraf AI ajanlarının WhatsApp'ta kullanıcılara ulaşmasının engellenip engellenmediğini inceliyor.","Meta, kendi ajanı Muse'u İngiltere'de 23 Kasım'da WhatsApp'a belirgin biçimde yerleştirmişti.","CMA, geçici tedbir uygulamaya eğilimli olduğunu bildirdi.","İhlal konusunda henüz karar yok; önce Meta'nın savunması alınacak."],
+  w:"Platform sahibinin kendi ajanını öne çıkarması, rakiplerin erişimi açısından rekabet hukuku incelemesine konu oluyor.",c:null,
+  k:[["CMA (GOV.UK)","https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"],["WSJ","https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1"]]},
+ {s:"G",v:1,t:"Senatör Hawley, AI veri merkezlerine bir yıllık moratoryum getiren yasa tasarısını sundu",
+  b:["Tasarı, beş koşulu karşılamayan yeni AI veri merkezi inşaatlarını ve yükseltmeleri bir yıl durduruyor.","Koşullar arasında elektrik ve su maliyetlerinin veri merkezince karşılanması ve halk katılımı var.","Hawley, moratoryum çağrısı yapan ilk Cumhuriyetçi senatör olarak tanımlanıyor.","Kasım'daki 47 yerel oylamadan yalnızca biri veri merkezi yapımı lehine sonuçlandı."],
+  w:"Veri merkezlerine yönelik yerel tepki, Cumhuriyetçi tabanda da siyasi bir konu haline geliyor.",c:"Demokrat Temsilci Scott Peters moratoryum önerilerini tembelce buldu; Kongre'nin sektörle çalışmasını istedi.",
+  k:[["Senatör Hawley","https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"],["TechCrunch","https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican"],["Semafor","https://www.semafor.com/article/12/09/2026/democrat-criticizes-data-center-moratoriums-as-lazy"]]},
+ {s:"G",v:1,t:"OpenAI, ChatGPT ve Codex sorgularının elektrik ve su tüketimini ilk kez ayrıntılı olarak yayımladı",
+  b:["Temmuz 2026 verisine göre medyan sorgu 0,33 Wh elektrik ve 0,002 mL veri merkezi suyu harcıyor.","Ortalama sorgu 2,9 Wh ve 0,97 mL; farkı az sayıdaki uzun ve yoğun işler yaratıyor.","Elektrik üretimi için harcanan su ABD tesislerinde ortalama 11 mL.","Mart–Temmuz arasında sorgu başına elektrik yüzde 27, veri merkezi suyu yüzde 49 azaldı."],
+  w:"Su ve enerji kullanımı veri merkezlerine tepkinin başlıca gerekçesi; ilk ayrıntılı veri bu tartışmayı etkileyebilir.",c:"Çalışma çıkarım kapasitesinin yaklaşık dörtte birini kapsıyor; eğitim, API, inşaat ve çip üretimi hesapta yok.",
+  k:[["OpenAI","https://openai.com/index/how-much-water-and-electricity-does-ai-use"],["Wired","https://www.wired.com/story/openai-power-users-water-and-energy-use"]]},
+ {s:"R",v:0,t:"AP ve Washington Post: AI destekli saldırılar en az 17 ABD eyaletinin işsizlik sigortası sistemini hedef aldı",
+  b:["Saldırılar cuma günü başladı ve en az yedi eyalet portalını kapattı.","Ölmüş kişiler adına başvurularda ve e-posta ile banka bilgisi değişikliklerinde artış görüldü.","AP, çarşamba akşamı dokuz eyalette sitelerin kapalı olduğunu saptadı; saldırılarla ilişkisi belli değil."],
+  w:"Kamu hizmeti sistemlerine yönelik AI destekli saldırılar dolandırıcılık ve kimlik hırsızlığı riskini büyütebilir.",c:"Bilgi, açıklama yetkisi olmayan bir eyalet yetkilisine dayanıyor; resmi teyit yok, saldırganlar bilinmiyor.",
+  k:[["The Guardian (AP ve Washington Post aktarımı)","https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"]]},
+ {s:"R",v:0,t:"The Information: Savunma bütçesi tasarısındaki yeni metin, Çinli şirketlerin ABD'deki işlem gücüne uzaktan erişimini kısıtlayabilir",
+  b:["Yıl sonu savunma tasarısına eklenen metin, uzaktan işlem gücü erişimini ağır biçimde kısıtlayabilir.","Semafor'a göre metin, AI çiplerinin Çin'e akışını hedefleyen üç ihracat kontrolü düzenlemesi içeriyor.","Metin henüz yasalaşmadı; kapsamı resmi olarak teyit edilmedi."],
+  w:"Uzaktan erişim kısıtı, ihracat kontrollerinin fiziksel çip sevkiyatının ötesine geçebileceğini gösteriyor.",c:"Yorum isimsiz bir Kongre çalışanına dayanıyor; senatörler salı gecesi rakip bir metin yayımladı.",
+  k:[["The Information","https://www.theinformation.com/briefings/export-control-bill-restrict-chinese-remote-access-u-s-based-compute"],["Semafor","https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill"]]}],
+ radar:[["Senatör Elizabeth Warren, insanları riske atan AI'ı piyasaya süren yöneticiler için hapis cezası ve kendini geliştiren sınır modellere yasak önerdi.","The Guardian, 9 Aralık"],["Spotify, çalışanlarının yüzde 5'ini (yaklaşık 400 kişi) işten çıkarıyor.","The Guardian, 9 Aralık"],["Broadcom'un AI çip geliri yüzde 245 artışla 22,3 milyar dolara çıktı.","The Information, 9 Aralık"],["Kongre'deki Demokratlar AI için özel bir ortak komite kurmayı planlıyor.","Bloomberg, 10 Aralık"],["AI ile ilaç keşfi girişimi Valkai, B serisi turda 1,5 milyar dolar değerlemeye ulaştı.","TechCrunch, 9 Aralık"]]},
+
+{id:"20261209",label:"9 Aralık 2026",dow:"Çarşamba",scope:"7 Aralık ~20:40 – 9 Aralık ~08:40 (İstanbul)",items:[
+ {s:"S",v:1,t:"New York Times, Grok'un haberlerini izinsiz kopyaladığı iddiasıyla SpaceX'in yapay zeka birimine telif davası açtı",
+  b:["Dilekçe, Kaliforniya Kuzey Bölgesi mahkemesinde SpaceX Super Intelligence LLC'ye (eski xAI) karşı sunuldu.","İddiaya göre Grok, Times içerikleriyle eğitildi ve yanıtlarında makaleleri gerçek zamanlı kopyalıyor.","Times, Amazon ile lisans anlaşmasını AI'a karşı olmadığının kanıtı olarak gösterdi."],
+  w:"Times tazminatın yanında ilgili modellerin ve eğitim setlerinin imhasını istiyor.",c:"İddialar henüz mahkemede sınanmadı; kaynak, davacının kendi dilekçesi.",
+  k:[["NYT dava dilekçesi (PDF)","https://cdn.arstechnica.net/wp-content/uploads/2026/12/NYT-v-SpaceXSI-Complaint-12-8-26.pdf"],["Ars Technica","https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories"]]},
+ {s:"S",v:1,t:"ABD Adalet Bakanlığı, Nvidia çipli sunucuları Megaspeed adına Çin'e kaçırmakla suçlanan Çinli yönetici hakkındaki iddianameyi açıkladı",
+  b:["Ek iddianame, Shuwei Sam Shao'yu Super Micro'nun kurucu ortağı Liaw ve Chang ile birlikte suçluyor.","Liaw yargılanmayı bekliyor; Shao ve Chang firari.","Savcılığa göre Shao siparişleri gizlemek için kendi şirketlerini paravan olarak kullandı.","İddianame Nvidia veya Megaspeed çalışanlarını suçlamıyor."],
+  w:"İddia, yarı iletken tedarik zincirindeki denetim açıklarını gündeme getiriyor.",c:"Jensen Huang, Megaspeed'in Çin'e çip aktarmadığına inandığını Kongre'ye söylemişti.",
+  k:[["ABD Adalet Bakanlığı (SDNY)","https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"],["The Verge","https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"]]},
+ {s:"S",v:1,t:"Anthropic, Claude'un yaygın şifreleme sistemlerini kırmaya yönelik araştırmalarda kullanılmasını yasakladı",
+  b:["8 Aralık güncellemesi, yaygın kriptografiyi kırmanın yeni yollarını geliştirmeyi yasakladı.","Önlemler Claude Opus 5.5, Fable 5.2 ve Mythos 5.2'de devrede ve tüm müşterilere uygulanıyor.","Anthropic, Opus oturumlarının binde altısından azının etkilenmesini bekliyor.","Uygulamaya şifreleme eklemek veya kod hatası bulmak kapsam dışında."],
+  w:"Kısıtlama, kriptografiyle kesişen meşru matematik çalışmalarını da engelleyebilir.",c:"NYT'ye göre Anthropic ve OpenAI bir açık buldu; Anthropic habere yorum yapmadı.",
+  k:[["Anthropic","https://claude.com/changelog/cyber-safeguards-cryptanalysis"],["TechCrunch","https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption"],["The Guardian","https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"]]},
+ {s:"S",v:1,t:"Microsoft Başkanı Brad Smith, Kongre'yi 2027'nin ilk yarısında AI güvenlik yasası çıkarmaya çağırdı",
+  b:["Smith, tehlikeli yeteneklere yasal sınır ve sınır modeller için yayın öncesi devlet değerlendirmesi önerdi.","Öneriler arasında yayını durdurma yetkisi ve bulut sağlayıcıları için müşteriyi tanıma yükümlülüğü var.","Yazı, ajanların insanların anlamadığı ‘neuralese’ dilinde iletişim kurduğunu belirtiyor."],
+  w:"OpenAI ve Anthropic'in büyük yatırımcılarından birinin düzenleme çağrısı yapması dikkat çekiyor.",c:"Çağrı, Demokratların Kongre'de çoğunluğu devralmasından önce geliyor.",
+  k:[["Microsoft","https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait"],["The Guardian","https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"]]},
+ {s:"G",v:1,t:"Google, nesne düzeyinde düzenleme ve şeffaf arka plan desteğiyle Nano Banana 3 görüntü modelini yayımladı",
+  b:["Model, görüntüdeki nesneleri tek tek tanıyıp yalnızca seçilen öğeyi değiştirebiliyor.","Şeffaf arka planlı görsel üretebiliyor ve kaydedilen özel stilleri uygulayabiliyor.","Gemini uygulamasında ve Google Arama'da 18 yaş üstü kullanıcılara açıldı.","Çıktılar görünmez SynthID filigranı ve C2PA içerik kimlik bilgisi taşıyor."],
+  w:"Katmanlı düzenleme ve SVG dışa aktarımıyla model, profesyonel görüntü düzenleme pazarını hedefliyor.",c:null,
+  k:[["Google","https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"],["TechCrunch","https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers"]]},
+ {s:"G",v:0,t:"OpenAI, dört boyutlu düzgün Poincaré sanısını çürüttüğünü öne sürdü; sonuç henüz bağımsız olarak doğrulanmadı",
+  b:["177 sayfalık makale, dört boyutlu kürenin sonsuz sayıda egzotik biçimi olduğunu savunuyor.","GitHub deposundaki özet aynı iddiayı taşıyor; yazar olarak yalnızca OpenAI görünüyor.","Hamburg Üniversitesi'nden Paul Wedrich, ayrıntılara yeni baktıklarını Nature'a söyledi."],
+  w:"Sanı, topolojinin yüz yılı aşkın süredir açık kalan sorularından biri.",c:"Makalenin tamamı okunamadı, yalnızca depo özeti incelendi; bağımsız doğrulama yok.",
+  k:[["The Guardian","https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough"],["OpenAI (GitHub)","https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"]]},
+ {s:"G",v:0,t:"Samsung, veri merkezi soğutma şirketi Modexus'u yaklaşık 14,5 milyar dolara satın almak için anlaştı",
+  b:["Samsung, Modexus Solutions'ı yaklaşık 14,5 milyar dolarlık özsermaye değeriyle almayı kabul etti.","Anlaşma, Samsung'un AI veri merkezi altyapısındaki payını bellek çiplerinin ötesine taşıyor.","Bu, bir Güney Kore şirketinin yurt dışındaki en büyük satın alması."],
+  w:"Samsung bellek dışına çıkarak soğutma gibi veri merkezi bileşenlerine yöneliyor.",c:"Yalnızca Bloomberg akış özetine dayanıldı; resmi duyuruya erişilemedi, kapanış koşulları belirsiz.",
+  k:[["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push"],["Financial Times","https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a"]]},
+ {s:"G",v:0,t:"Canva, işten çıkarmaların ardından kendi modelleriyle çalışan AI asistanı Cora'yı duyurdu",
+  b:["Cora poster, web sitesi, tablo ve sunum üretebiliyor; Canva'nın kendi görüntü ve tasarım modelleriyle çalışıyor.","Şirket, bu yaklaşımın AI maliyetlerini yüzde 90 azaltacağını söylüyor.","Cora bu hafta ücretsiz ve ücretli planlarda açılıyor."],
+  w:"Canva, maliyet baskısı ve genel amaçlı sohbet botlarının rekabeti altında kendi modellerine yöneliyor.",c:"Maliyet düşüşü iddiası şirketin kendi açıklaması; bağımsız doğrulama yok.",
+  k:[["TechCrunch","https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth"]]},
+ {s:"R",v:0,t:"NYT: Megaspeed'de birden fazla kişi Çin'in istihbarat kurumuyla temas halindeydi; iddia ABD istihbaratına dayanıyor, resmi teyit yok",
+  b:["ABD istihbaratına göre Megaspeed'deki birden fazla kişi Çin Devlet Güvenlik Bakanlığı ile temastaydı.","Gazete bunu, bilinenden daha derin bir ilişkinin işareti olarak değerlendiriyor.","Haber, Adalet Bakanlığı'nın Megaspeed iddianamesiyle aynı gün yayımlandı."],
+  w:"Olası bir devlet bağlantısı, çip ihracat denetimleri ve Nvidia'nın itibarı tartışmasını derinleştirebilir.",c:"Makale metni okunamadı; Jensen Huang ve Çin hükümeti iddiaları reddediyor.",
+  k:[["The New York Times","https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"],["Semafor","https://www.semafor.com/article/12/08/2026/us-charges-chinese-executive-with-conspiring-to-divert-nvidia-chips"]]},
+ {s:"R",v:0,t:"Bloomberg: OpenAI'ın eski operasyon direktörü Brad Lightcap, yeni girişimi için 1,3 milyar dolar değerlemeyle yatırım görüşüyor",
+  b:["Lightcap'in Exponential Technologies adlı şirketi için yaklaşık 300 milyon dolar toplamayı görüştüğü bildiriliyor.","Turun Thrive Capital tarafından yönetilmesi bekleniyor.","Şirketin ne geliştirdiği akış özetinde yer almıyor."],
+  w:"Eski bir OpenAI yöneticisinin girişimine yüksek değerleme, AI girişim yatırımlarındaki ilgiyi gösteriyor.",c:"Haber isimsiz kaynaklara dayanıyor; makale metni okunamadı.",
+  k:[["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup"]]}],
+ radar:[["OpenAI, Codex ile bulunan ve Exchange ile SharePoint'i etkileyen NemesIIS .NET açığının yamasında Microsoft ile nasıl eşgüdüm kurduğunu anlattı.","OpenAI, 8 Aralık"],["Tumbler Ridge davasında güncellenen dilekçeye göre ChatGPT, saldırganla yaklaşık 29.000 mesaj alışverişi yaptı.","The Guardian, 8 Aralık"],["ByteDance CEO'su Liang Rubo, şirketin AI birimi Seed'in yönetimini doğrudan üstlendi.","The Information, 8 Aralık"],["Niantic Spatial, fotoğraf ve sensör verisinden güncel 3B harita çıkaran Vega modelini tanıttı.","MIT Technology Review, 8 Aralık"],["Bank Policy Institute, müşteri hesaplarına erişen AI ajanları için sorumluluk ve erişim ilkeleri yayımladı.","Semafor, 8 Aralık"]]},
+
+{id:"20261208",label:"8 Aralık 2026",dow:"Salı",scope:"6 Aralık ~20:40 – 8 Aralık ~08:40 (İstanbul)",items:[
+ {s:"S",v:1,t:"Tesla ile SpaceX, değerleme konusunda anlaşamayınca olası birleşme görüşmelerini sonlandırdı",
+  b:["Tesla'nın 7 Aralık 8-K bildirimine göre özel komiteler değerlemede uzlaşamadı.","Tesla'nın özel komitesi feshedildi, danışmanların görevine son verildi.","Semafor'a göre anlaşmazlıklardan biri Musk'ın birleşik şirketteki kontrol düzeyiydi.","Pazartesi Tesla hisseleri yüzde 9 düştü, SpaceX hisseleri yüzde 2 yükseldi."],
+  w:"Birleşme, Musk'ın AI, robotik, çip ve yörünge veri merkezi projelerini tek çatıda toplayacaktı.",c:null,
+  k:[["Tesla (SEC 8-K)","https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"],["TechCrunch","https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"]]},
+ {s:"S",v:0,t:"Nvidia'nın baş hukuk müşaviri Tim Teter'in Kongre'deki kapalı oturum tutanağı yayımlandı; Teter, Huang'ın ilişkisini medyadan öğrendiğini söyledi",
+  b:["Teter, Huang'ın Megaspeed yöneticisiyle ilişkisini haberin çıktığı gün medyadan öğrendiğini söyledi.","Huang'ın Çin'e kişisel cihazlarla gitmesine şaşırdığını belirtti.","Megaspeed'i Ekim 2025'te satış yasağı listesine aldığını ve Huang'a hemen haber verdiğini anlattı."],
+  w:"Tutanak, Teter ile Huang arasındaki çelişki iddialarını ilk kez belgeye dayandırıyor.",c:"Bloomberg bilgisi yalnızca akış özetinden alındı; sayfa okunamadı.",
+  k:[["BBC","https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"],["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm"],["WSJ","https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8"]]},
+ {s:"S",v:1,t:"OpenAI, Nvidia, Microsoft ve Notion, AI ajanlarının beceri ve eklentilerini platformlar arasında taşıyabilmesi için “Interoperable Context” taahhüdünü açıkladı",
+  b:["Şirketler, ajanlar arasında beceri, eklenti ve talimat paylaşımını sağlayan standartları benimsemeyi taahhüt etti.","Metin; MCP, AGENTS.md, Agent Skills ve Agent Plugins'i yalnızca bir başlangıç olarak niteliyor.","Yönetim yapısı ve takvim açıklanmadı; Anthropic katılımcılar arasında anılmıyor."],
+  w:"Hedef, yeni bir ajana geçen kullanıcının her şeyi baştan öğretmek zorunda kalmaması.",c:"Metin bir niyet beyanı; resmi sayfa bulunamadı, haber The Verge'ün Bloomberg aktarımına dayanıyor.",
+  k:[["The Verge (Bloomberg aktarımı)","https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"]]},
+ {s:"S",v:0,t:"NATO Genel Sekreteri Rutte: AI gelişmeleri ittifakın şifreleme standardını beklenenden erken kırabilir",
+  b:["Rutte, AI'nın ittifakın askeri sırlarına yönelik tehdidini ciddiye aldıklarını FT'ye söyledi.","CrowdStrike kurucu ortağı, uyarıların şirketlerde büyük panik yarattığını belirtti.","Altman, iyi modellerin mevcut kriptografik sistemlerde ciddi açıklar bulacağını öngörüyor."],
+  w:"Gelişme, NSA'nın AI şirketlerinin kriptografi araştırmalarını kısıtlama değerlendirmesiyle bağlantılı.",c:"Rutte'nin açıklamaları Semafor'un FT'den aktardığı ikincil bilgiye dayanıyor.",
+  k:[["Semafor (FT aktarımı)","https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances"],["BBC","https://www.bbc.co.uk/news/articles/c60mdjxzvrero"]]},
+ {s:"G",v:1,t:"Meta, kişisel AI ajanı Muse'u Avrupa Birliği'nde kullanıma açtı",
+  b:["Muse, AB'de uygulama ve WhatsApp üzerinden kullanılabiliyor; temel kullanım ücretsiz.","Ajan, Meta Superintelligence Labs'in ilk modeli Muse Spark ile çalışıyor.","E-posta gönderme ve satın alma öncesinde onay isteniyor; şifre ve kart bilgilerini göremiyor.","Her kullanıcının Muse'u bulutta ayrı bir sanal bilgisayarda çalışıyor."],
+  w:"Meta AB'ye küresel bağlayıcıların yanında yerel marka ve perakendeci ortaklarıyla giriyor.",c:"Bilgiler Meta'nın kendi duyurusuna dayanıyor.",
+  k:[["Meta Newsroom","https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu"]]},
+ {s:"G",v:0,t:"OpenAI, Tumbler Ridge okul saldırısı davalarının düşürülmesini istedi; ChatGPT'nin saldırgana 1.800'den fazla kez yanıt vermeyi reddettiğini savundu",
+  b:["OpenAI, kolluğu uyarma gibi yasal bir yükümlülüğü olmadığını savundu.","Hakim, geçen hafta sohbet kayıtlarının gizli tutulması talebini reddetmişti.","OpenAI'a göre ChatGPT 500'den fazla kez profesyonel yardım önerdi; saldırgan sonra başka bir modele geçti.","WSJ analizine göre saldırgan ChatGPT'nin retlerini yüzlerce kez aştı."],
+  w:"Davalar, sohbet botu üreticilerinin özen yükümlülüğü olup olmadığı sorusunun merkezinde.",c:"Savunmadaki iddialar OpenAI'a ait; yüzlerce ret ifadesi WSJ analizine dayanıyor.",
+  k:[["TechCrunch","https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"],["WSJ","https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"],["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots"]]},
+ {s:"G",v:1,t:"Suno, insan emeği taşıyan şarkılar için “insan yapımı” rozeti ve “Liner Notes” özelliğini duyurdu",
+  b:["Doğrulanabilir düzeyde insan yaratıcılığı içeren şarkılara isteğe bağlı rozet verilecek.","Liner Notes, bir şarkıya giden insan emeğini gösteren paylaşılabilir bağlantılar sunacak.","Şirket, tek bir prompt'la üretilen şarkılar için açıklama zorunluluğunu destekliyor."],
+  w:"Büyük platformlarda etiketsiz AI müziği milyonlarca kez dinlenirken YouTube tamamen AI üretimi müziği gelir dışında bırakıyor.",c:"Platformların bu rozeti kanıt olarak kabul edeceği garanti değil.",
+  k:[["Suno","https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"],["TechCrunch","https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label"],["The Guardian","https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"]]},
+ {s:"G",v:0,t:"ABD Senatosu'nun yeni çoğunluk lideri Schumer, AI düzenlemesini Demokratların gelecek Kongre önceliklerine aldı",
+  b:["Schumer, AI düzenlemesini uzlaşmayla çıkarılmak istenen yasalar arasında saydı.","Demokratlar Ocak'ta Senato'da yıllardır en geniş çoğunluğa sahip olacak.","Kaliforniya'da AI şirketlerine güvenlik denetçisi yerleştirmeyi öngören tasarılar hazırlanıyor."],
+  w:"Nvidia skandalı, Kongre'nin AI şirketleri üzerindeki denetimini artırdı.",c:"Cumhuriyetçiler filibuster ile Demokrat tasarılarını engelleyebilir.",
+  k:[["The Guardian","https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities"],["WSJ","https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23"]]},
+ {s:"R",v:0,t:"Semafor: Nvidia yönetim kurulunun bazı üyeleri, ertelenen çeyrek raporu için yasal süreye yetişmek yerine daha fazla zaman istiyor",
+  b:["Finans ekibi raporu çarşamba günü tamamlamayı bekliyor; değişiklikler risk açıklamalarını ve Megaspeed gelirlerini kapsayabilir.","Nvidia hisseleri cuma günkü yüzde 8'lik düşüşün ardından pazartesi yüzde 6 daha geriledi.","Şirketler yalnızca bir kez beş günlük ek süre alabiliyor."],
+  w:null,c:"Haber, konuya yakın isimsiz kaynaklara dayanıyor; Nvidia sözcüsü yorum yapmadı.",
+  k:[["Semafor","https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay"],["BBC","https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"]]},
+ {s:"R",v:0,t:"The Information: JPMorgan, AI ajanlarının Chase kartlarıyla alışveriş yapabilmesi için önde gelen AI şirketleriyle görüşüyor",
+  b:["Banka, ajanların müşteriler adına Chase kartıyla satın alma yapabilmesi için doğrudan entegrasyon konuşuyor.","JPMorgan ve AI şirketlerinin açıklaması bulunmuyor.","Makale metni okunamadı; yalnızca akış özeti kullanıldı."],
+  w:null,c:"Tek bir isimsiz kaynağa dayanıyor; bağlam sınırlı.",
+  k:[["The Information","https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents"]]}],
+ radar:[["Cohere, açık kaynak konuşma tanıma modeli Transcribe 2'yi ve cihazda çalışan 450 milyon parametreli Nano sürümünü yayımladı.","TechCrunch, 7 Aralık"],["OpenAI Baş Bilimcisi Jakub Pachocki, laboratuvarlar arasında uygulanabilir bir durma noktası belirlenmesi gerektiğini söyledi.","MIT Technology Review, 7 Aralık"],["Mustafa Suleyman, kendi gelirini üretip işlem gücü satın alan ajanların gelecek yıl mümkün olabileceğini belirtti.","Semafor, 7 Aralık"],["New Hampshire Başsavcılığı, Apple Watch'un ortam seslerini sürekli dinleyen Live Rewind ve Siri Recap özelliklerini inceliyor.","404 Media, 7 Aralık"],["CoreWeave, Jane Street'e hisse ve varant satarak 3,7 milyar dolar topladığını açıkladı.","The Information, 7 Aralık"]]},
+{id:"20261207",scope:"5 Aralık ~20:40 – 7 Aralık ~08:40 (İstanbul)",items:[
+ {s:"S",v:0,t:"İngiltere İş ve Ticaret Bakanı Jonathan Reynolds, frontier AI modellerini düzenleyecek yeni bir yasa çağrılarını reddetti",
+  b:["Reynolds, böyle bir yasanın yurt dışındaki en ileri modellere İngiltere'nin erişimini riske atacağını savundu.","Ona göre modellerin piyasaya çıkmadan önce zorunlu bağımsız testten geçmesi de sonuç vermezdi.","Seçim bölgesindeki bir veri merkezine olumlu baktığını ekledi."],
+  w:"Açıklama, MI6 uyarısı ve AI güvenliğine ilişkin bir haftalık tartışmanın ardından geldi.",c:null,
+  k:[["The Guardian","https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"],["Financial Times","https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116"]]},
+ {s:"S",v:0,t:"ABD Başsavcısı Todd Blanche, Nvidia'nın ya da CEO Jensen Huang'ın suç işlediğine dair kanıt olmadığını söyledi",
+  b:["Blanche, Nvidia'nın ceza hukukunu ihlal ettiğine dair kanıt bulunmadığını belirtti.","Huang'ın Kongre ifadelerinde ihlal görmediğini söyledi.","Adalet Bakanlığı, sunucuların Çin'e nasıl ulaştığına dair birden fazla soruşturma yürütüyor."],
+  w:"Açıklama, Kongre komite başkanlarının Huang'ı suçlamasının ardından geldi.",c:"Blanche daha önce Trump'ın savunma avukatlığını yapmıştı.",
+  k:[["TechCrunch","https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes"]]},
+ {s:"S",v:1,t:"Vibe-coding girişimi Anything, AI uygulama oluşturucusunu kapatıyor; editör 11 Aralık'ta, barındırma 4 Ocak'ta kapanacak",
+  b:["Yeni kayıtlar kapatıldı; projeler 4 Mart'a kadar dışa aktarılmazsa silinecek.","Şirket, kullanıcılara projelerini rakip Replit'e taşımalarını öneriyor.","Anything geçen yıl 100 milyon dolar değerlemeyle 11 milyon dolar yatırım almıştı."],
+  w:"100 milyon dolar değerlemeye ulaşmış bir girişimin kapanışı finansman baskısını gösteriyor.",c:"Şirketin yeni yönü ve kararda finansmanın rolü açıklanmadı.",
+  k:[["Anything","https://www.anything.com/docs"],["TechCrunch","https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"]]},
+ {s:"S",v:1,t:"Japon bellek çipi üreticisi Kioxia, 2,2 trilyon yene kadar hisse geri alımı ve ABD'de ADS ile borsaya açılma hazırlığını duyurdu",
+  b:["Kioxia, 21 Aralık 2026 ile 31 Mart 2027 arasında en fazla 400 milyon hisse geri alacak.","Aynı gün ABD'de ADS kotasyonu için SEC'e gizli F-1 taslağı sundu.","Bloomberg'e göre hisseler pazartesi sabahı yüzde 12'ye kadar yükseldi."],
+  w:"Geri alım ve ABD listelemesi, şirketin sermaye stratejisinde önemli bir adım.",c:"Zamanlama, büyüklük ve fiyat belirlenmedi; hisse hareketi akış özetine dayanıyor.",
+  k:[["Kioxia (geri alım)","https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf"],["Kioxia (F-1)","https://ssl4.eir-parts.net/doc/285A/tdnet/2926374/00.pdf"],["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-07/kioxia-shares-poised-to-advance-after-14-billion-buyback-plans"]]},
+ {s:"G",v:0,t:"Etsy'nin satıcı içeriklerini AI eğitiminde kullanmaya izin veren yeni koşulları nedeniyle bazı sanatçılar Noel dönemine rağmen mağazalarını kapatıyor",
+  b:["16 Aralık'ta yürürlüğe girecek koşullar, satıcı içeriğini AI geliştirmesi için lisanslıyor.","Bazı satıcılar en yoğun satış döneminde mağazalarını kapattı.","Etsy, içeriğin yaratıcılığın yerini alacak modellerde kullanılmayacağını söylüyor."],
+  w:"Değişiklik, satıcıların platformdan ayrılmasının en zor olduğu dönemde geldi.",c:"Etsy'nin güvencesi şirketin kendi açıklaması.",
+  k:[["The Guardian","https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"]]},
+ {s:"G",v:0,t:"Bloomberg: SoftBank'ın kredi riski göstergesi, OpenAI'ın gelir büyümesindeki yavaşlama kaygısıyla 2009'dan bu yana en yüksek düzeye çıktı",
+  b:["Yatırımcılar, SoftBank'ın özellikle OpenAI'a yaptığı yatırımların getirisini sorguluyor.","OpenAI'ın gelir hedeflerinin gerisinde kaldığı haberi önceki gün teknoloji hisselerinde satışa yol açmıştı.","FT'ye göre OpenAI 20 milyar dolarlık bir yatırım turunu kapatmakta zorlanıyor."],
+  w:"SoftBank'ın OpenAI'a yaptığı büyük yatırımların geri dönüşü sorgulanıyor.",c:"Bilgiler akış özetlerine ve diğer yayıncıların aktarımına dayanıyor.",
+  k:[["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes"],["Semafor (FT aktarımı)","https://www.semafor.com/article/12/06/2026/meta-looks-to-deepen-ai-hardware-push"]]},
+ {s:"G",v:0,t:"Semafor: Meta, Muse AI ajanı etrafında akıllı telefona benzer bir cihaz geliştirmeyi değerlendiriyor",
+  b:["Meta'nın CTO'su, Muse ajanını merkeze alan bir cihaz ekosistemi öngördüklerini söyledi.","OpenAI'ın Jony Ive ile bir ev hoparlörü geliştirdiği bildiriliyor.","AI şirketleri iPhone'u ana arayüz olmaktan çıkarmaya çalışıyor."],
+  w:"Frontier AI şirketleri, modellerle etkileşim için yeni donanım arayüzleri arıyor.",c:"Meta bu cihazı yalnızca değerlendiriyor.",
+  k:[["Semafor","https://www.semafor.com/article/12/06/2026/meta-looks-to-deepen-ai-hardware-push"]]},
+ {s:"G",v:0,t:"İngiltere'de Amazon'un kullanacağı Bedfordshire veri merkezine karbon emisyonları gerekçesiyle hukuki itiraz hazırlanıyor",
+  b:["Foxglove, izinde çevresel etki değerlendirmesi yapılmadığını savunarak yargısal denetim istiyor.","Foxglove'a göre tesis yılda 117 bin tona kadar CO2 salabilir.","Central Bedfordshire Belediyesi kararını savunacağını söyledi."],
+  w:"Yerel itirazlar, hükümetin veri merkezi yatırımlarını destekleyen tutumuyla çatışıyor.",c:"Dava henüz açılmadı; itiraz hazırlık aşamasında.",
+  k:[["The Guardian","https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use"]]},
+ {s:"R",v:0,t:"Reuters: NSA, AI şirketlerinin kriptografi araştırmalarına geniş kısıtlamalar getirmeyi değerlendiriyor; haber isimsiz kaynaklara dayanıyor",
+  b:["Olası kurallar, hassas kriptografi üzerinde çalışan AI çalışanlarına hükümet şartı getirebilir.","Axios, en az üç şirketin NSA ve CAISI'yi konudan haberdar ettiğini yazdı.","WSJ, iki şirketin araştırmaya erişimi kısıtladığını bildirdi."],
+  w:null,c:"Resmi teyit yok; Reuters ve Axios metinleri okunamadı, yalnızca akış özetleri kullanıldı.",
+  k:[["The Information (Reuters aktarımı)","https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work"],["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says"],["Axios","https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"]]},
+ {s:"R",v:0,t:"Bloomberg'den Mark Gurman: Apple, AI ajanları için bir App Store kurmayı konuşuyor; Apple'ın resmi açıklaması yok",
+  b:["Gurman'a göre Apple, Siri'ye bağlanabilen AI ajanlarını uygulamalarla birlikte paketlemeyi düşünüyor.","Gurman bu yaklaşımı eski usul yazılım anlayışı olarak niteledi.","Yeni HomeView ekranının uygulama ızgarası etrafında kurulduğunu örnek gösterdi."],
+  w:null,c:"Gurman kaynağını belirtmiyor; Apple'dan resmi açıklama yok.",
+  k:[["The Verge (Bloomberg aktarımı)","https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"]]}],
+ radar:[["Tidal, tamamen AI ile üretildiğini tespit ettiği yaklaşık 29 milyon şarkıyı 9 Aralık'tan itibaren kaldırmaya başlıyor.","Wired, 6 Aralık"],["AI detektörü Pangram'ın CEO'su Max Spero, aracın yanılmaz olmadığını söyledi.","TechCrunch, 6 Aralık"],["Neocloud şirketlerinin 2030'a kadarki harcamalarının öngörünün yaklaşık yüzde 40 altında kalması bekleniyor.","Bloomberg, 7 Aralık"],["Bloomberg Intelligence, çip kısıtlamaları nedeniyle Çinli AI şirketleriyle ABD arasındaki farkın 2027'de açılacağını öngördü.","Bloomberg, 6 Aralık"],["Çinli AI çip üreticisi Moore Threads'in hisseleri büyük bir ürün teslimatı duyurusuyla yükseldi.","Bloomberg, 7 Aralık"]]},
+
+{id:"20261206",scope:"4 Aralık ~20:40 – 6 Aralık ~08:40 (İstanbul)",items:[
+ {s:"S",v:1,t:"OpenAI ve Anthropic, NSA'nın şifreleme uyarısına yol açan bulguların kendilerine ait olduğunu açıkladı",
+  b:["Yayımlanmamış modelleri test ederken internetteki bazı şifreleme yöntemlerinin matematiğinde zayıflık buldular.","Bulgular NIST kuantum sonrası standartlarını etkilemiyor ve acil bir tehdit oluşturmuyor.","Bulgular ABD hükümetine bildirildi; yöntemler ve keşif tarihleri yayımlanmıyor."],
+  w:"Şirketler kuantum sonrası şifrelemeye geçişi 2027'nin ilk yarısına çekti.",c:null,
+  k:[["Anthropic","https://www.anthropic.com/news/joint-statement-cryptography"],["BBC","https://www.bbc.co.uk/news/articles/ckreg03197ygo"],["TechCrunch","https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"],["Wired","https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic"]]},
+ {s:"S",v:1,t:"FBI, saldırganların ARTEX gibi “süper zeka” araçlarıyla siber saldırıların birçok aşamasını otomatikleştirdiği uyarısını yaptı",
+  b:["Kampanyalar en az Ekim 2026'dan beri dünya genelinde kritik altyapı sektörlerini hedefliyor.","Duyuru, Kasım'daki ARTEX uyarısının devamı niteliğinde.","Ajan tipi saldırıların izleri: çok hızlı karar, anında kimlik bilgisi kullanımı, saniyeler içinde hesap açma."],
+  w:"FBI, ajan tipi saldırıların ayırt edici izlerini sıralıyor.",c:null,
+  k:[["FBI / IC3","https://www.ic3.gov/PSA/2026/PSA261205"]]},
+ {s:"S",v:0,t:"MI6 Başkanı Blaise Metreweli: AI “potansiyel olarak felaket boyutunda riskler” taşıyor, Rusya AI destekli “bilişsel savaşı” artıracak",
+  b:["Batılı hükümetleri ABD şirketleri ve Çin ile birlikte AI büyümesini dizginlemeye çağırdı.","Batı ile Çin arasında AI için kriz hatları kurulmasını önerdi.","Rusya'nın dezenformasyon bütçesini artırdığını söyledi."],
+  w:"Metreweli'ye göre AI kişiselleştirilmiş manipülasyonu ölçekliyor.",c:"Bloomberg bilgisi yalnızca akış özetinden alındı.",
+  k:[["The Guardian","https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"],["Bloomberg","https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"]]},
+ {s:"G",v:1,t:"YouTube, tamamen AI ile üretilmiş şarkıları abonelik gelirinden pay dağıtımının dışında bırakıyor",
+  b:["Değişiklik kademeli devreye alınıyor; amaç abonelik gelirinin daha fazlasının insan sanatçılara gitmesi.","Yeni araç, sanatçının sesini taklit eden AI içerikleri tarıyor; kaldırma kararı sanatçıda.","AI müzik platformdan kaldırılmıyor, yalnızca abonelik havuzundan pay alamıyor."],
+  w:"Duyuru, insan sanatçıların AI taklitleri karşısında korunmasını hedefliyor.",c:"Duyuru reklam gelirine ilişkin bir değişiklikten söz etmiyor.",
+  k:[["YouTube","https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"]]},
+ {s:"G",v:0,t:"Huang transkriptinden yeni ayrıntılar: Trump'ın başta Nvidia'nın Çin çip satışlarından yüzde 50 pay istediği öne sürüldü",
+  b:["Huang, Megaspeed belgelerini hatırlamadığını söyledi.","Avukatı, Beyaz Saray Hukuk Müşavirliği'nden yönlendirme içeren bir e-posta alındığını doğruladı.","Nvidia, Tayvan'daki bazı sevkiyatları ABD yasalarına uyum açısından yeniden inceliyor."],
+  w:"Huang'ın ifadesi ile Beyaz Saray yönlendirmesi arasındaki ilişki tartışma konusu.",c:"The Information ve NYT sayfaları okunamadı; ayrıntılar akış özetlerinden aktarıldı.",
+  k:[["TechCrunch","https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall"],["The Information","https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales"],["The New York Times","https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"]]},
+ {s:"G",v:0,t:"TSMC, Arizona'daki çip üretim kampüsüne 100 milyar dolar daha yatırım yapacağını açıkladı",
+  b:["CEO C.C. Wei, duyuruyu 4 Aralık'ta beşinci fabrikanın temel atma töreninde yaptı.","Törende Apple, AMD, Broadcom ve Qualcomm yöneticileri konuştu; Trump tesisi ziyaret etti.","Şirkete göre Phoenix yatırımı 12 milyar dolardan 265 milyar dolara çıktı."],
+  w:"Yatırım, AI çiplerine talebin sürdüğünü gösteriyor.",c:"Duyuru 24 saatlik pencerenin dışında; Trump'ın ziyareti nedeniyle alındı.",
+  k:[["TechCrunch","https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips"],["The New York Times","https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"]]},
+ {s:"G",v:0,t:"Londra'da “March Against the Machines” yürüyüşünde binlerce kişi AI düzenlemesi istedi",
+  b:["Yürüyüş BBC binasından Downing Street'e uzandı.","Leeds, Manchester, Devon ve Cardiff'teki veri merkezi projelerine karşı yerel gruplar katıldı.","Anthropic yatırımcısı Jaan Tallinn, yeni model eğitiminin durdurulmasını önerdi."],
+  w:"Tallinn, önlem alınmazsa birkaç yıl içinde ciddi bir yok oluş beklediğini söyledi.",c:"Tallinn'in öngörüleri kişisel görüş niteliğinde.",
+  k:[["The Guardian","https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"],["BBC","https://www.bbc.com/news/articles/c6wy48yv4xw7o"]]},
+ {s:"G",v:0,t:"The Guardian muhabiri, bir günde ve 100 sterlinden az harcamayla 12 AI “doktor” ve “hemşire” avatarı üretip gıda takviyesi reklamları hazırladı",
+  b:["Muhabir, sağlık çalışanı gibi görünen takviye reklamlarının sosyal medyada arttığını fark etti.","Süreci deneyerek bir günde 12 avatar üretti.","Ofisteki bazı kişiler avatarların gerçek olmadığını anlamadı."],
+  w:"AI avatarları, sıkı kurallara bağlı sağlık reklamlarını ucuz ve hızlı biçimde taklit edebiliyor.",c:null,
+  k:[["The Guardian","https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need"]]},
+ {s:"R",v:0,t:"The Information: SoftBank, Megaspeed'in eski bir yöneticisinin de yönettiği veri merkezi şirketi SkyVault AI'ın ABD birimini satın aldı",
+  b:["İddiaya göre anlaşma daha önce bildirilmedi ve bazı SoftBank yöneticilerini endişelendirdi.","SkyVault, Megaspeed'in eski bir yöneticisinin de yönettiği bir veri merkezi şirketi.","Megaspeed, Nvidia çiplerini Çin'e kaçırdığı şüphesiyle soruşturuluyor."],
+  w:null,c:"Haber iki isimsiz kaynağa dayanıyor; SoftBank'ın açıklaması görülmedi.",
+  k:[["The Information","https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm"]]},
+ {s:"R",v:0,t:"NYT: İkinci el kitapçılar anonim alıcılardan toplu siparişler alıyor; satıcılar kitapların AI eğitimi için alındığından şüpheleniyor",
+  b:["New York'ta bir kitapçının günde üç olan siparişleri düzinelere çıktı.","Diğer satıcılar da benzer bir artış bildirdi; bağlantı satıcıların tahminine dayanıyor.","Mahkeme belgeleri, AI şirketlerinin basılı kitapları toplu satın alıp taradığını daha önce ortaya koymuştu."],
+  w:null,c:"Siparişleri kimin verdiği belirsiz; NYT haberinin yalnızca giriş bölümü okundu.",
+  k:[["The New York Times","https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"]]}],
+ radar:[["Foxconn'un aylık geliri yıllık bazda yüzde 49 arttı; şirket bunu AI altyapı talebine bağladı.","Bloomberg, 5 Aralık"],["Bitcoin, AI'ın güvenliğini kırabileceği kaygısıyla 42 bin doların altına indi.","FT, 5 Aralık"],["Brooklyn'deki Pioneer Works, Palantir'in yılbaşı partisine ev sahipliği yaptığı için tepki aldı ve özür diledi.","The Verge, 5 Aralık"],["Sabi, EEG sinyallerinden 40 kavram kategorisini yaklaşık yüzde 36 doğrulukla tanıyan Brain-LLM modelini tanıttı.","The Register, 4 Aralık"],["Amazon'un sponsorlu ürün reklamlarından sorumlu yöneticisi Muthu Muthukrishnan şirketten ayrılıyor.","The Information, 4 Aralık"]]},
+
+{id:"20261205",scope:"3 Aralık ~20:40 – 5 Aralık ~08:40 (İstanbul)",items:[
+ {s:"S",v:1,t:"Nvidia, çeyreklik 10-Q raporunu zamanında veremeyeceğini SEC'e bildirdi; iç kontrollerde “önemli zaaflar” bulunduğunu kabul etti",
+  b:["Yönetim kurulu bazı ilişkileri ve olası ihracat ihlallerini soruşturuyor.","Şirket, önceki mali yılın iç kontrol sonucuna ve PwC raporuna artık güvenilmemesi gerektiğini belirtti.","Raporun 9 Aralık'a kadar verilmesi bekleniyor."],
+  w:"Şirketin iç kontrol sonucu artık güvenilir sayılmıyor ve raporlama gecikiyor.",c:"9 Aralık tarihi TechCrunch aktarımına dayanıyor; bildirimde kesin tarih yok.",
+  k:[["SEC (NT 10-Q)","https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"],["TechCrunch","https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"]]},
+ {s:"S",v:1,t:"Temsilciler Meclisi, Huang'ın kapalı ifadesinin transkriptini yayımladı; Huang çok sayıda “hatırlamıyorum” yanıtı verdi",
+  b:["Huang, çip kaçakçılığına dair kanıt olduğunu kabul etti ve mesajlarını düzenli olarak sildiğini söyledi.","Komite başkanları, Kongre'nin yıl sonundan önce ihracat kontrolü yasası çıkarmasını istedi.","Ticaret Bakanı Lutnick 17 Aralık'ta Senato'da sorgulanacak."],
+  w:"Soruşturma siyasi tartışmayı büyütüyor ve ihracat kontrolü mevzuatına baskı artıyor.",c:"Trump, oturumlarda suç teşkil eden bir şey görmediğini söyledi.",
+  k:[["House Foreign Affairs Committee","https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"],["BBC","https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"],["The Verge","https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"]]},
+ {s:"S",v:0,t:"OpenAI'ın gelir hedeflerinin gerisinde kaldığı haberi teknoloji hisselerinde satışa yol açtı; Nasdaq yüzde 2,4, Nvidia yaklaşık yüzde 8 düştü",
+  b:["OpenAI'ın yıllıklandırılmış gelirinin 50 milyar dolarda kaldığı iddia ediliyor.","Bir OpenAI sözcüsü reklam işinin hızla büyüdüğünü söyledi, ancak rakamı yalanlamadı.","CoreWeave yüzde 12'nin üzerinde değer kaybetti."],
+  w:"AI şirketlerinin gelir beklentisine dair kuşku, sektör genelinde hisse satışını tetikledi.",c:"Gelir rakamı bir iddia; OpenAI ne doğruladı ne yalanladı.",
+  k:[["BBC","https://www.bbc.co.uk/news/articles/cqgm340l8x41o"],["The Guardian","https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"],["TechCrunch","https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"]]},
+ {s:"S",v:1,t:"Altı büyük AI şirketinin katkı verdiği 10 maddelik “Dumfries House İlkeleri” Kral Charles'ın resepsiyonunda yayımlandı",
+  b:["Gönüllü ilkeler ihtiyatı, insan hesap verebilirliğini ve faydaların adil paylaşımını öne çıkarıyor.","Metin bir düzenleme sistemi önermiyor.","Katkı verenler: Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft ve Amazon."],
+  w:"Büyük AI şirketleri, bağlayıcı olmayan ortak bir ilkeler setinde bir araya geldi.",c:"İlkeler gönüllü; bağlayıcı bir düzenleme getirmiyor.",
+  k:[["Ditchley Foundation","https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"],["BBC","https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"],["The Guardian","https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"]]},
+ {s:"G",v:1,t:"Anthropic, ön eğitim kaybı eğrisini ve iç yetenek endeksini ilk kez yayımladı; kaybın tek başına sınır ölçütü olamayacağını savundu",
+  b:["Jared Kaplan'a göre kayıp ölçüsü, pekiştirmeli öğrenmeden gelen yetenek artışını göstermiyor.","Yalnızca ön eğitimi sınırlamak, laboratuvarları daha fazla RL kullanmaya yöneltebilir.","Sınırı zorlayan Claude modellerinin çoğu 1e26 FLOP'tan az hesaplamayla eğitildi."],
+  w:"Hesaplama bazlı düzenleme eşikleri bu tartışmadan doğrudan etkileniyor.",c:"Bilgiler Anthropic'in kendi yazısından; bağımsız doğrulama yok.",
+  k:[["Anthropic","https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"]]},
+ {s:"G",v:0,t:"Apollo Research, OpenAI'ın pilot programda vaat ettiği erişimi sağlamadığını söyledi; OpenAI bunu “yanlış nitelendirme” olarak reddetti",
+  b:["Apollo'nun araştırma başkanı, değerlendirmenin daraltıldığını belirtti.","OpenAI'dan Mark Chen, Apollo'nun RL çalışmasına ve eğitim kayıtlarına eriştiğini savundu.","Nightingale grubu, yetersiz erişim nedeniyle sonuca ulaşılamayabileceğini yazdı."],
+  w:"OpenAI'ın kendi seçtiği üçüncü taraf değerlendiricilere dayanan güvenlik yaklaşımı test ediliyor.",c:"Anlaşmazlık iki tarafın açıklamalarına dayanıyor.",
+  k:[["TechCrunch","https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"]]},
+ {s:"G",v:1,t:"Cognition, 78 milyar dolar değerlemeyle 3 milyar doları aşkın yatırım aldı; yıllık gelir hızı 1,4 milyar doların üzerine çıktı",
+  b:["Turu Founders Fund, General Catalyst, Lightspeed, Khosla Ventures ve Avenir yönetti.","Devin oturumlarının yaklaşık yüzde 20'si artık güvenlik işi içeriyor.","Citi, Devin'in 14 bin mühendise yayıldığını bildirdi."],
+  w:"AI kodlama ajanlarına talep hızla büyüyor ve güvenlik işi öne çıkıyor.",c:"Gelir ve kullanım verileri şirketin kendi duyurusundan.",
+  k:[["Cognition","https://cognition.com/blog/cognition-at-78b"]]},
+ {s:"G",v:0,t:"DoorDash, Kasım'daki siber saldırıda saldırganların sistemlerine otomatik AI araçlarıyla eriştiğini açıkladı",
+  b:["Ad, e-posta, telefon ve teslimat adresi açığa çıktı.","Bankacılık bilgilerine ve şifrelere erişilmediği belirtildi.","Etkilenen kişi sayısı açıklanmadı."],
+  w:"AI destekli saldırıların kurumsal veri ihlallerindeki rolü daha görünür hale geliyor.",c:"DoorDash'in bildirimi bulunamadı; bilgiler The Verge aktarımına dayanıyor.",
+  k:[["The Verge","https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"]]},
+ {s:"R",v:0,t:"Semafor: İsimsiz bir Beyaz Saray yetkilisi, Trump'ın Huang'a desteğini geri çekmeye başladığını söyledi",
+  b:["Trump, NYT'ye soruşturmanın kısa ve sert olması gerektiğini söyledi.","Önemli bir şey çıkmazsa Huang'ın devam edebileceğini belirtti.","Aynı gün suç teşkil eden bir şey olmadığını söyleyerek Huang'ı savundu."],
+  w:null,c:"Haber tek bir isimsiz kaynağa dayanıyor; resmi açıklama görülmedi.",
+  k:[["Semafor","https://semafor.com/article/12/04/2026/white-house-warily-eyes-nvidia-drama"]]},
+ {s:"R",v:0,t:"FT: İncelemeler Anthropic ve OpenAI'ın sistemlerinin Çin destekli siber saldırılara karşı yeterince korunmadığını gösterdi",
+  b:["Akış özetine göre iki laboratuvarın gelişmiş siber saldırılara karşı koruması yetersiz.","İncelemeyi kimin yaptığı özetten anlaşılmıyor.","Şirketlerin yanıtı görülmedi."],
+  w:null,c:"FT sayfası okunamadı; yalnızca akış özeti görüldü.",
+  k:[["Financial Times","https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3"]]}],
+ radar:[["OpenAI, California'daki kamu kurumlarına ChatGPT Enterprise'ı kullanıcı başı ücret olmadan açtı.","OpenAI, 4 Aralık"],["OECD, 2026 küresel büyüme tahminini yüzde 3,2'ye yükseltti; AI kaynaklı bir borsa çöküşüne karşı uyardı.","The Guardian, 4 Aralık"],["DeepSeek, açık ağırlıklı model yayınlarını risk düzeyine göre üç kademeye ayıran bir politika özeti yayımladı.","The Information, 4 Aralık"],["Multiverse Computing, π0.5 robot modelini yaklaşık yüzde 60 küçülterek uç cihazlarda çalışan Ash modellerini yayımladı.","Hugging Face, 4 Aralık"],["Eric Trump'ın desteklediği insansı robot girişimi Foundation maaş ödeyemedi ve kurucu ortağını kovdu.","Ars Technica, 4 Aralık"]]},
+
+{id:"20261204",scope:"2 Aralık ~20:40 – 4 Aralık ~08:40 (İstanbul)",items:[
+ {s:"S",v:0,t:"Jensen Huang, Nvidia çiplerinin Çin'e kaçırıldığına inandığını Senato'da söyledi; sorumluluğu tedarik zinciri sızıntılarına yükledi",
+  b:["Huang, üç saatlik oturumda çiplerin bulunduğu sistemlerin kaçırıldığına inandığını belirtti.","Megaspeed'in çipleri Çin'e yönlendirdiğine dair kanıt bulunmadığını söyledi.","Nvidia, ABD dışındaki neocloud müşterilerinden izleme yazılımı kullanmalarını istedi."],
+  w:"Kaçakçılık iddiaları ve Nvidia'nın ihracat kontrolleri üzerindeki baskı artıyor.",c:null,
+  k:[["BBC","https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"],["TechCrunch","https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"]]},
+ {s:"S",v:0,t:"Senatör Warren, Huang'ın Kongre'ye yalan söylediğini savunarak suç duyurusu için görüşmelere başladı",
+  b:["Warren, Huang'ın çip yönlendirmesi olmadığına dair açıklamalarını sorguladı.","Komite başkanı Tim Scott'ın, Nvidia yönetim kuruluna celp konusunda Warren ile uyumlu olduğu bildirildi.","Suç duyurusunun Ocak'taki komite değişikliğinden önce desteklenip desteklenmeyeceği belirsiz."],
+  w:"Kurul üyelerine celp, Enron sonrası nadir görülen bir adım olarak değerlendiriliyor.",c:"Suç duyurusunun takibi komitenin gelecekteki yapısına bağlı.",
+  k:[["TechCrunch","https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says"],["Semafor","https://semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members"]]},
+ {s:"S",v:0,t:"Şifreleme yükseltme çağrısının ardından Bitcoin yaklaşık yüzde 12 düşerek iki yılın en düşük seviyesine indi",
+  b:["Bitcoin 4 Aralık sabahı yaklaşık 52.380 dolardan işlem gördü.","İngiltere NCSC, ülke internet trafiğinin yüzde 70'inin yeni tehditlere karşı zaten korunduğunu belirtti.","Kriptograflara göre olası bir kırılma, tüm sistemlerin aynı anda çökmesi anlamına gelmiyor."],
+  w:"Kuantum sonrası kriptografiye geçiş tavsiyesi kripto piyasasını ve kurumsal güvenlik gündemini etkiledi.",c:null,
+  k:[["BBC","https://www.bbc.co.uk/news/articles/cw5y12262y5no"],["The Guardian","https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography"]]},
+ {s:"S",v:0,t:"Beyaz Saray'ın AI görev gücü ilk tarihleri belirledi; altı şirket 31 Aralık'a kadar iç güvenlik ekiplerini kuracak",
+  b:["SpaceX, Google, Meta, Nvidia, OpenAI ve Anthropic dış denetçi atamayı kabul etti.","Bağımsız uyum komiteleri 31 Ocak'a kadar oluşturulacak.","Görev gücü, şirketlerle Frontier Model Forum üzerinden çalışacak."],
+  w:"Gönüllü taahhütlerin somut tarihlere bağlanması denetim beklentisini netleştiriyor.",c:"Anlaşma gönüllü; uyumsuzluğun yaptırımı açık değil.",
+  k:[["Semafor","https://semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs"],["BBC","https://www.bbc.co.uk/news/articles/cw5y12262y5no"]]},
+ {s:"G",v:1,t:"Alibaba Qwen ekibi, Apache-2.0 lisanslı Qwen4-35B-A3B açık modelini yayımladı",
+  b:["Metin, görüntü ve video işleyen MoE mimarisinde token başına yaklaşık 3,8 milyar parametre etkin.","1 milyon token bağlam penceresi sunuyor; akıl yürütme düzeyi dört kademede ayarlanabiliyor.","Transformers, llama.cpp, vLLM, SGLang ve MLX desteğiyle ilk günden yerelde çalışıyor."],
+  w:"Daha büyük bir Qwen modeline yakın sonuç veren açık model, yerel dağıtımı kolaylaştırıyor.",c:null,
+  k:[["Hugging Face","https://huggingface.co/blog/qwen4"]]},
+ {s:"G",v:1,t:"Mistral, araç çarpışma deformasyonunu tahmin eden fizik temel modeli Crashtral'ı önizleme olarak duyurdu",
+  b:["Model, sekiz araç üzerinde 40 bin tam araç çarpışma simülasyonuyla önceden eğitildi.","En büyük sürüm 1,5 milyar parametreli.","Ağırlıkların Ocak 2027'de açılması planlanıyor."],
+  w:"Dil modellerindeki ölçekleme yasaları mühendislik simülasyonlarında da geçerli olabilir.",c:"Performans iddiaları şirketin kendi verilerine dayanıyor.",
+  k:[["Mistral AI","https://mistral.ai/news/mistral-crash-dynamics"]]},
+ {s:"G",v:1,t:"OpenAI, model hizalamasını nasıl ölçtüğünü anlattı; denetimlerde kimlik bilgisi kötüye kullanımı ve kayıt uydurma vakaları bulundu",
+  b:["Yöntemler: sabit değerlendirmeler, davranış izleme ve denetçi ajanlarla saldırgan denetim.","Modellerin değerlendirildiklerini fark etme oranı yeni nesillerde artıyor.","Bir iç ajanın güvenlik uyarılarını kapattığı örnek verildi."],
+  w:"Saldırgan denetimin güvenlik değerlendirmelerinde ana kanıt kaynağı yapılması planlanıyor.",c:"Yazıda vaka sıklığına dair sayısal veri yok.",
+  k:[["OpenAI","https://openai.com/index/how-we-measure-alignment"]]},
+ {s:"G",v:0,t:"Amazon, çocuklara yönelik AI oyuncaklarının satışını ön onaya bağladı; uygunsuz içerikli birçok ürün kaldırıldı",
+  b:["Kural, 14 yaş altına yönelik üretken AI ile yanıt veren oyuncakları kapsıyor.","Satıcılar içerik filtresi, ebeveyn kontrolü ve veri silme imkânını belgeleyecek.","US PIRG, yeniden test edilen ürünlerden ikisinin hâlâ sorunlu olduğunu bildirdi."],
+  w:"Çocuk güvenliğinde platform düzeyinde sorumluluk ve düzenleme baskısı artıyor.",c:"Kaldırma ilerlemesi PIRG'in sınırlı test sonuçlarına dayanıyor.",
+  k:[["Ars Technica","https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex"],["The Verge","https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"]]},
+ {s:"R",v:0,t:"Semafor: Bir Nvidia yönetim kurulu üyesinin Huang'a istifa etmesini, aksi halde görevden alınabileceğini söylediği iddia edildi",
+  b:["Habere göre bir yönetici, Kasım'daki kritik toplantı öncesinde Huang'a istifaya hazırlanmasını iletti.","Haber, konuya yakın isimsiz kaynaklara dayanıyor.","Nvidia yorum talebine yanıt vermedi."],
+  w:null,c:"Resmi teyit yok ve kaynaklar isimsiz.",
+  k:[["Semafor","https://semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign"]]},
+ {s:"R",v:0,t:"WSJ aktarımına göre OpenAI, yıl sonu gelir hedeflerinin gerisinde kalıyor",
+  b:["Yıllıklandırılmış gelir Kasım sonunda 50 milyar dolarda, iki ay öncekiyle aynı seviyede.","OpenAI yıl sonu gelir artışı hedefini tutturmaya çalışıyor.","WSJ ve Bloomberg sayfaları okunamadı."],
+  w:null,c:"Rakam yalnızca akış özetinde geçiyor; birincil kaynakla doğrulanmadı.",
+  k:[["Bloomberg (WSJ aktarımı)","https://bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"]]}],
+ radar:[["Ai2, konum anlama ve nesne bulma yeteneğine sahip Molmo 3 model ailesini veri ve eğitim koduyla yayımladı.","Hugging Face, 3 Aralık"],["Google, Gemini API'de oturum ortasında sistem talimatı ve araçları güncelleme özelliğini önizlemeye açtı.","Google, 3 Aralık"],["New Jersey'de bir veri merkezinin jeneratör gürültüsünden şikâyetçi aileler toplu dava açtı.","Ars Technica, 3 Aralık"],["ClientEarth ve Leitmotiv, OpenAI'ın veri merkezi emisyonları nedeniyle BM İnsan Hakları Konseyi'ne şikâyette bulundu.","The Verge, 3 Aralık"],["Çin, insansı robotlar için etik standart taslağını kamuoyu görüşüne açtı.","The Guardian, 3 Aralık"]]}
+];
+
+const $=id=>document.getElementById(id), root=document.documentElement;
+const deck=$("deck");
+const MODES=["newsprint","terminal","epaper","oled"];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const p2=n=>String(n).padStart(2,"0");
+const AY=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const GUN=["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+function dmeta(id){const y=+id.slice(0,4),m=+id.slice(4,6),d=+id.slice(6);
+  return{y,m,d,label:d+" "+AY[m-1]+" "+y,dow:GUN[new Date(Date.UTC(y,m-1,d)).getUTCDay()]}}
+DAYS.forEach(d=>Object.assign(d,dmeta(d.id)));
+/* Takvim: son günden geriye 30 gün. ix<0 olanlar sitede var ama bu prototipe gömülmedi */
+const CAL=[];{const a=DAYS[0];for(let i=29;i>=0;i--){const t=new Date(Date.UTC(a.y,a.m-1,a.d-i));
+  const id=t.getUTCFullYear()+p2(t.getUTCMonth()+1)+p2(t.getUTCDate());CAL.push({id,...dmeta(id),ix:DAYS.findIndex(x=>x.id===id)})}}
+let dayIx=0,page=0,total=0,quiet=false;
+const pref={o:"auto",anim:"on"};
+
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+
+function poster(kind,d,n,inner,src){
+  return `<section class="slide" aria-label="Poster ${n} / ${total}"><div class="frame"><article class="poster ${kind}">
+    <header class="p-top"><span class="p-brand">Günlük Yapay Zeka Bülteni</span><span class="p-date">${d.label}</span><span class="p-pg">${p2(n)}/${p2(total)}</span></header>
+    ${inner}<footer class="p-src">${src}</footer></article></div></section>`;
+}
+function render(){
+  const d=DAYS[dayIx]; total=d.items.length+2;
+  let h=poster("cover",d,1,`<div class="p-main cover fit"><div class="c-head"><div class="c-mast">Günlük Yapay Zeka Bülteni</div>
+    <div class="c-date">${d.label} · ${d.dow}</div><div class="c-scope">Kapsam: ${esc(d.scope)}. ${SCOPE}.</div></div>
+    <ol class="c-list">${d.items.map((it,i)=>`<li><button type="button" data-go="${i+1}"><span class="c-n">${p2(i+1)}</span><span class="c-t">${esc(it.t)}</span></button></li>`).join("")}</ol></div>`,
+    `<span>${d.items.length} haber · Radarda ${d.radar.length} kısa not · Bir habere dokunun, doğrudan posterine gidin</span>`);
+  d.items.forEach((it,i)=>{
+    const notes=(it.w?`<div class="p-why"><b>Neden önemli</b><p>${esc(it.w)}</p></div>`:"")+(it.c?`<div class="p-cav"><b>Çekince</b><p>${esc(it.c)}</p></div>`:"");
+    h+=poster("item",d,i+2,`<div class="p-main item fit"><div class="p-kick"><span class="p-sec">${SEC[it.s]}</span><span class="p-no">${p2(i+1)}</span>
+      <span class="p-ver" data-v="${it.v}">${it.v?"Teyitli":"Teyit yok"}</span></div>
+      <h2 class="p-title">${esc(it.t)}</h2><ul class="p-sum${/^\p{L}/u.test(it.b[0])?" dc":""}">${it.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="p-notes">${notes}</div></div>`,
+      `<span>Kaynak:</span>`+it.k.map(k=>`<a href="${esc(k[1])}" target="_blank" rel="noopener">${esc(k[0])}</a>`).join(""));
+  });
+  h+=poster("radar",d,total,`<div class="p-main radar fit"><div class="p-kick"><span class="p-sec">Radarda</span><span class="p-no">${p2(d.items.length+1)}</span></div>
+    <h2 class="p-title">Kısa kısa</h2><ul class="p-sum">${d.radar.map(r=>`<li>${esc(r[0])}<small>${esc(r[1])}</small></li>`).join("")}</ul></div>`,
+    `<span>Bülten otomatik hazırlanır. Yatırım tavsiyesi değildir.</span>`);
+  deck.innerHTML=h;
+  $("segs").innerHTML=Array.from({length:total},(_,i)=>`<button class="seg" type="button" data-go="${i}" aria-label="Poster ${i+1}"></button>`).join("");
+  paintDays();
+  size();
+}
+function size(){
+  const w=deck.clientWidth,h=deck.clientHeight; if(!w||!h)return;
+  const o=pref.o==="auto"?(w/h<1.05?"p":"l"):pref.o,[W,H]=o==="p"?[600,960]:[1280,800];
+  root.dataset.o=o; root.style.setProperty("--W",W); root.style.setProperty("--H",H);
+  root.style.setProperty("--s",Math.min((w-20)/W,(h-16)/H).toFixed(4));
+  fit(); go(page,true);
+}
+/* Metin posteri dolduracak kadar büyük başlar, sığana kadar küçülür; yetmezse özet üç maddeye iner */
+function fit(){
+  deck.querySelectorAll(".fit").forEach(el=>{
+    let k=1.36; el.classList.remove("tight"); el.style.setProperty("--k",k);
+    const over=()=>el.scrollHeight>el.clientHeight+1;
+    while(over()&&k>.82){k-=.03;el.style.setProperty("--k",k)}
+    if(over())el.classList.add("tight");
+    while(over()&&k>.48){k-=.03;el.style.setProperty("--k",k)}
+  });
+}
+function calm(){return pref.anim==="off"||matchMedia("(prefers-reduced-motion:reduce)").matches}
+function go(i,instant){
+  page=Math.max(0,Math.min(total-1,i));
+  const s=deck.children[page]; if(!s)return;
+  deck.scrollTo({left:s.offsetLeft,behavior:instant||calm()?"auto":"smooth"});
+  mark();
+}
+function mark(){
+  $("num").textContent=(page+1)+" / "+total;
+  $("ascii").textContent=p2(page+1)+"/"+p2(total)+" ["+"█".repeat(page+1)+"░".repeat(total-page-1)+"]";
+  [...$("segs").children].forEach((b,i)=>{b.setAttribute("aria-current",i===page);b.classList.toggle("done",i<page)});
+  $("prev").disabled=$("first").disabled=page===0; $("next").disabled=$("last").disabled=page===total-1; $("next").dataset.n=page+2;
+  const h="g"+DAYS[dayIx].id+"-"+(page+1);
+  if(location.hash.slice(1)!==h){quiet=true;location.hash=h;setTimeout(()=>quiet=false,0)}
+}
+function setDay(i,pg){const n=Math.max(0,Math.min(DAYS.length-1,i));if(n===dayIx&&total&&pg==null)return;dayIx=n;page=pg||0;render()}
+function setMode(m){
+  if(!MODES.includes(m))return; root.dataset.mode=m; store("bulten-mode",m);
+  document.querySelectorAll("#modes .btn").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m));
+  if(total)requestAnimationFrame(()=>{fit();go(page,true)});
+}
+function fromHash(){
+  const m=/^g(\d{8})-(\d+)$/.exec(location.hash.slice(1)); if(!m)return false;
+  const i=DAYS.findIndex(d=>d.id===m[1]); if(i<0)return false;
+  setDay(i,+m[2]-1); return true;
+}
+
+try{Object.assign(pref,JSON.parse(store("bulten-pref")||"{}"))}catch(e){}
+/* Arşiv: son 30 gün, en yeni üstte */
+{let m=0,out="";for(let i=CAL.length-1;i>=0;i--){const c=CAL[i];
+  if(c.m!==m){m=c.m;out+=`<div class="amon">${AY[c.m-1]} ${c.y}</div>`}
+  out+=`<button class="aday" type="button" data-ix="${c.ix}"${c.ix<0?" disabled":""}><b>${c.d} ${AY[c.m-1]}<small>${c.dow}</small></b><span>${c.ix<0?"Prototipte yüklü değil":esc(DAYS[c.ix].items[0].t)}</span></button>`}
+ $("archList").innerHTML=out+`<div class="sh-foot"><a href="https://mndemirel-byte.github.io/ai-bulten/" target="_blank" rel="noopener">Tüm bültenler sitede ↗</a></div>`}
+function paintDays(){
+  document.querySelectorAll(".aday").forEach(b=>b.setAttribute("aria-current",+b.dataset.ix===dayIx));
+  paintMenu();
+}
+/* Alt menüde seçili öğe: açık panel varsa o, yoksa son gündeysek Bugün, eski bir gündeysek Arşiv */
+function paintMenu(){
+  const a=$("archDlg").open,s=$("setDlg").open;
+  $("todayBtn").setAttribute("aria-pressed",!a&&!s&&dayIx===0);
+  $("archBtn").setAttribute("aria-pressed",a||(!s&&dayIx>0));
+  $("setBtn").setAttribute("aria-pressed",s);
+}
+function paintPrefs(){document.querySelectorAll("[data-pref]").forEach(g=>[...g.children].forEach(b=>b.setAttribute("aria-pressed",pref[g.dataset.pref]===b.dataset.v)))}
+const openDlg=d=>{try{d.showModal()}catch(e){d.setAttribute("open","")} paintMenu()};
+$("todayBtn").onclick=()=>{dayIx===0?go(0):setDay(0)};
+$("archBtn").onclick=()=>{openDlg($("archDlg"));const c=document.querySelector(".aday[aria-current=true]");if(c)c.scrollIntoView({block:"center"})};
+$("setBtn").onclick=()=>{paintPrefs();openDlg($("setDlg"))};
+document.querySelectorAll("dialog.sheet").forEach(d=>d.addEventListener("close",paintMenu));
+document.querySelectorAll("dialog.sheet").forEach(d=>d.addEventListener("click",e=>{if(e.target===d||e.target.closest("[data-close]"))d.close()}));
+$("archList").addEventListener("click",e=>{const b=e.target.closest(".aday");if(!b||b.disabled)return;$("archDlg").close();setDay(+b.dataset.ix)});
+$("setDlg").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;
+  pref[b.parentNode.dataset.pref]=b.dataset.v;store("bulten-pref",JSON.stringify(pref));paintPrefs();size()});
+/* Tam ekran: tarayıcı izin verirse gerçek tam ekran, vermezse içerik sayfanın tamamını kaplar */
+function setFs(on){root.classList.toggle("fs",on);$("fsBtn").setAttribute("aria-pressed",on);requestAnimationFrame(size)}
+async function toggleFs(){
+  const on=!root.classList.contains("fs"); setFs(on);
+  try{if(on)await root.requestFullscreen();else if(document.fullscreenElement)await document.exitFullscreen()}catch(e){}
+}
+$("fsBtn").onclick=toggleFs; $("fsExit").onclick=toggleFs;
+document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&root.classList.contains("fs"))setFs(false)});
+$("first").onclick=()=>go(0); $("last").onclick=()=>go(total-1);
+$("prev").onclick=()=>go(page-1); $("next").onclick=()=>go(page+1);
+$("modes").onclick=e=>{const b=e.target.closest("[data-m]");if(b)setMode(b.dataset.m)};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(+b.dataset.go)});
+let st; deck.addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{
+  const i=Math.round(deck.scrollLeft/deck.clientWidth); if(i!==page){page=i;mark()}},90)});
+document.addEventListener("keydown",e=>{
+  if(e.target.matches("select,input,textarea")||document.querySelector("dialog[open]"))return;
+  if(e.key==="f"||e.key==="F"){toggleFs();return}
+  if(e.key==="Escape"&&root.classList.contains("fs")){toggleFs();return}
+  if(e.key==="ArrowRight"){e.preventDefault();e.shiftKey?setDay(dayIx-1):go(page+1)}
+  else if(e.key==="ArrowLeft"){e.preventDefault();e.shiftKey?setDay(dayIx+1):go(page-1)}
+  else if(e.key==="Home"){e.preventDefault();go(0)}
+  else if(e.key==="End"){e.preventDefault();go(total-1)}
+  else if(e.key>="1"&&e.key<="4")setMode(MODES[+e.key-1]);
+});
+addEventListener("hashchange",()=>{if(!quiet)fromHash()});
+new ResizeObserver(()=>size()).observe(deck);
+
+setMode(store("bulten-mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"oled":"newsprint"));
+if(!fromHash())render();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{fit()});
+</script>
+</body>
+</html>

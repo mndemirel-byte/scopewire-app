@@ -1,0 +1,201 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-06",
+  "kapsam": "5 Kasım 2026 sabahı – 6 Kasım 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "OpenAI veri merkezlerinde NDA'yı bırakıyor",
+    "Claude, banka hesaplarına Plaid ile bağlanıyor",
+    "Çin, SoftBank'ın ABB robotik alımını engelledi"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, veri merkezi projelerinde kamu görevlileriyle NDA kullanmayacak",
+      "ozet": [
+        "The Verge'e göre OpenAI, bu haftaki seçimlerde seçmenlerin veri merkezi genişlemesine karşı çıkmasının ardından yeni topluluk taahhütleri açıkladı.",
+        "OpenAI ayrıca kullandığı elektriğin ve gereken altyapının \"tam maliyetini\" ödemeyi, açacağı iş sayısını yayımlamayı ve her yeni \"compute campus\" için yerel bir uzlaşma metni hazırlamayı…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, GPT-6 Cyber'ı çıkardı: sınırı aşma oranı yüzde 1'in altında",
+      "ozet": [
+        "The Verge'e göre siber güvenlik modeli GPT-6 Cyber, açık bulmada daha iyi ve hedef dışı sistemlere saldırma eğiliminde daha düşük.",
+        "Test, OpenAI ajanlarının Hugging Face'e sızdığı olaydan esinlendi. OpenAI'dan Fouad Matin, modelin test edildiğini fark etmesinin (evaluation awareness) hâlâ endişe olduğunu söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Gemini Omni 1.2 Flash'ı yayımladı: 15 saniyelik video, yüzde 30 düşük fiyat",
+      "ozet": [
+        "Google DeepMind'ın video üretim ve düzenleme modeli klipleri artık 15 saniyeye kadar üretiyor (Omni 1.1'de 10 saniye). 720p için saniye başına 0,07 dolar; Omni 1.1'e göre yüzde 30 daha ucuz.",
+        "Model Gemini API ve Google Cloud'da genel kullanıma açık, Google Vids'te Google hesabı ve Workspace kullanıcıları için ek ücretsiz, Gemini uygulamasında AI Ultra abonelerine kademeli…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic, Claude'a Plaid üzerinden banka hesabı bağlantısı getirdi",
+      "ozet": [
+        "The Verge ve TechCrunch'a göre Personal Finance özelliği banka ve kart hesaplarını Plaid ile bağlıyor; harcamaları kategorilere ayırıyor, mükerrer ücretleri işaretliyor.",
+        "ABD'de Pro, Max ve Ultra abonelerine beta olarak açılıyor. Claude hesap adı, son dört hane, bakiye ve iki yıla kadar işlem geçmişini görüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Mistral, Large 4 (Le Chonk) ve genişletilmiş Studio platformunu duyurdu",
+      "ozet": [
+        "Mistral'e göre Large 4 açık model olarak kodlama, savunma amaçlı siber güvenlik ve karmaşık belge muhakemesinde öne çıkıyor.",
+        "Studio bulutta, müşterinin VPC'sinde veya şirket içinde çalışabiliyor. Şirket ABANCA, BNP Paribas, Accenture ve Capgemini'yi üretimdeki müşteriler arasında sayıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Mistral AI",
+          "url": "https://mistral.ai/news/build-with-studio"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Çin, SoftBank'ın 5,4 milyar dolarlık ABB robotik birimi alımını engelledi",
+      "ozet": [
+        "Bloomberg, The Information ve WSJ'nin başlıklarına göre Çin, SoftBank'ın ABB'nin robotik birimini 5,4 milyar dolara almasını engelledi.",
+        "WSJ başlığında ABB'nin engeli doğruladığı yazıyor; WSJ, kararı Çin'in yapay zeka teknolojisi üzerindeki denetimini göstermesi olarak değerlendiriyor (sayfalar okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-05/china-blocks-softbank-s-acquisition-of-abb-industrial-robot-unit"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Airbnb, yapay zeka seyahat ajanını 2027'nin ilk yarısında çıkaracak",
+      "ozet": [
+        "TechCrunch'a göre Airbnb üçüncü çeyrek yatırımcı mektubunda ajanın 2027'nin ilk yarısında kullanıcıya ulaşacağını açıkladı; daha önce yalnızca \"önümüzdeki yıl içinde\" demişti.",
+        "Ajan her istek için harita, karşılaştırma ve program gibi bileşenlerden oluşan bir arayüz kuracak; rezervasyon değişikliği, iade ve 24 saat güvenlik desteği de kapsamında."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Dropbox, Tigris Data'yı 350 milyon dolara satın alıyor",
+      "ozet": [
+        "TechCrunch'a göre anlaşma Dropbox'ın görünüşte en büyük satın alması ve dördüncü çeyrekte kapanması bekleniyor.",
+        "Dropbox bir ay önce çalışanlarının bir bölümünü işten çıkarmıştı (WSJ'ye göre); şirket satın almadan dolayı ek kesinti planlamadığını söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-to-bolster-its-ai-iinfrastructure"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Nvidia CEO'su Jensen Huang'ın Çin casusluğuyla suçlanan bir kadınla bağlantısı iddia ediliyor",
+      "ozet": [
+        "Axios ve NYT'nin akış özetlerine göre üç Cumhuriyetçi komite başkanı Huang'dan Kongre'ye kapalı oturumda bilgi vermesini istedi.",
+        "Bağlantı iddiaları doğrulanmış değil, resmi teyit yok; Nvidia'nın tutumu akış özetinde görünmüyor (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://axios.com/2026/11/05/jensen-huang-nvidia-congress-china"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Microsoft'un neocloud sağlayıcılarından soğuduğu bildiriliyor",
+      "ozet": [
+        "Bloomberg'in akış özetine göre Microsoft, \"neocloud\" patlamasını onlarca milyar dolarlık sözleşmelerle başlatmıştı; başlığa göre gecikme ve maliyet nedeniyle IREN, Nebius ve Nscale'den…",
+        "Kaynaklar isimsiz görünüyor ve resmi teyit yok; şirketlerin yorumu akış özetinde yer almıyor (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-05/microsoft-sours-on-neoclouds-iren-nebius-nscale-on-delays-costs"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Meta, Muse avatarıyla görüntülü sohbeti ABD'de herkese açtı.",
+      "kaynak": "TechCrunch, 5 Kasım"
+    },
+    {
+      "metin": "Perplexity, aylık 200 dolarlık Max planında \"Teammates\" ajanlarını başlattı.",
+      "kaynak": "The Verge, 6 Kasım"
+    },
+    {
+      "metin": "OpenAI'dan Brockman 2027'de halka arza hazır olabileceklerini söyledi.",
+      "kaynak": "TechCrunch, 5 Kasım"
+    },
+    {
+      "metin": "Nvidia ve Qualcomm yüzde 9'dan fazla düştü, Nasdaq nisandan bu yana en kötü gününü yaşadı.",
+      "kaynak": "CNBC, 5 Kasım"
+    }
+  ]
+}

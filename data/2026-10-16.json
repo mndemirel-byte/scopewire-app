@@ -1,0 +1,213 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-16",
+  "kapsam": "15 Ekim 2026 sabahı – 16 Ekim 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Meta, Muse Spark Open modelinin ağırlıklarını açtı",
+    "Anthropic, METR'i çalışan erişimiyle içeriye aldı",
+    "FTC, Anthropic ve OpenAI'ye talepte bulundu"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Meta, Muse Spark Open'ın ağırlıklarını yayımladı; model Mac'lerde çalışıyor",
+      "ozet": [
+        "Meta, 816 milyar toplam ve token başına yaklaşık 42 milyar etkin parametreli Muse Spark Open modelinin ağırlıklarını Hugging Face'te yayımladı.",
+        "The Verge'e göre Meta ile Apple modeli birlikte hazırladı ve model iki Apple M5 Ultra Mac Studio üzerinde MLX ile çalışıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Hugging Face",
+          "url": "https://huggingface.co/blog/meta-muse-spark-open"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/news/1012293/meta-apple-muse-spark-open-ai-model-mlx"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, METR'e çalışan düzeyinde erişim verdi",
+      "ozet": [
+        "Anthropic, altı METR çalışanına şirket donanımı, ofis ve iç araçlara \"çalışan benzeri\" erişim sağladığını duyurdu.",
+        "SecureBio, Ağustos 2026 Risk Raporu'nun kimyasal ve biyolojik silahlar bölümünü inceliyor; Accenture ve Faculty ile daha geniş ortaklık, Hugging Face ve diğerleriyle ön görüşmeler sürüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://anthropic.com/news/an-update-on-independent-evaluators"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "ChatGPT eklentisi açık Chrome sekmelerini okuyabilecek",
+      "ozet": [
+        "OpenAI, ChatGPT Chrome eklentisine yeni özellikler getirdi. Eklenti kuruluysa kullanıcı web veya masaüstü uygulamasında Chrome'u etiketlediğinde ChatGPT açık sekmeleri görebiliyor; örnek…",
+        "The Verge'e göre kenar çubuğu da güncellendi ve ChatGPT Work, mesaj gönderme, form doldurma ve dosya indirme için sekmeleri \"kontrol\" edebilecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1012510/openai-chatgpt-google-chrome-tabs"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Mistral, ilk zaman serisi modeli ailesi Timestral'ı çıkardı",
+      "ozet": [
+        "Timestral, olasılıksal ve çok değişkenli tahmin için geliştirilen dört boyutlu (5M, 28M, 123M, 209M parametre) bir aile.",
+        "Mistral'e göre 209M model GIFT-Eval, TIME ve fev-bench'te önceden eğitilmiş sıfır-örnek modeller arasında birinci. 28M model, yaklaşık dört kat büyük Chronos-2'yi iki ölçütte geçiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Mistral AI",
+          "url": "https://mistral.ai/news/timestral"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google DeepMind, Antigravity ile antimikrobiyal peptit adayı aradı",
+      "ozet": [
+        "DeepMind, ajan tabanlı geliştirme platformu Antigravity'de bir araştırmacının yönlendirdiği çok adımlı oturumla Streptococcus pseudopneumoniae için yeni antimikrobiyal peptit adayları…",
+        "Öne çıkan aday, 97 amino asitlik bir bakteriyosin; Swiss-Prot'ta anlamlı benzeri bulunmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Amazon'un Bee'si iki yeni kişisel yapay zekâ cihazı çıkardı",
+      "ozet": [
+        "Amazon'ın geçen yıl satın aldığı Bee, bilek ya da giysiye takılan Bee Frontier'ı (74,99 dolar) ve telefonun arkasına manyetikle tutunan kredi kartı boyutundaki Bee Eclipse'i (99,99 dolar)…",
+        "TechCrunch'a göre fiyatlar Plaud Note (159 dolar) ve Pocket (129 dolar) gibi rakiplerin altında."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Bluesky'nin Attie aracı artık oyun ve küçük uygulama üretiyor",
+      "ozet": [
+        "Bluesky'nin yıl başında özel akışlar için çıkardığı Attie, komut yazarak oyun, anket ve gösterge paneli gibi \"küçük\" sosyal uygulamalar üretmeye genişledi.",
+        "CEO Toni Schneider TechCrunch Disrupt'ta aracı \"topluluk için vibe coding\" diye tanımladı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1012374/bluesky-ai-attie-small-social-games-apps"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "CoreWeave'in kredi temerrüt takasları sıkıntı seviyesine çıktı",
+      "ozet": [
+        "CNBC'ye göre CoreWeave'in kredi temerrüt takasları yatırımcıların yapay zekâ borcuna soğumasıyla \"sıkıntı\" düzeylerine ulaştı.",
+        "Haberler yalnızca akış özetinden görüldü; makaleler okunamadı, rakamlar doğrulanmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/15/coreweave-credit-default-swaps-hit-distress-levels-as-investors-sour-on-ai-debt.html"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-16/nvidia-partner-gmi-cloud-calls-coreweave-s-15-yield-insane"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FTC'nin Anthropic ve OpenAI'ye sivil soruşturma talepleri gönderdiği bildirildi",
+      "ozet": [
+        "Ars Technica, Axios'un isimsiz bir kaynağına dayanarak FTC'nin çarşamba günü iki şirkete güvenlik olaylarına ilişkin 50 sayfayı aşan sivil soruşturma talepleri gönderdiğini aktardı.",
+        "Şirketler de yorum vermedi; resmi teyit yok. FTC Başkanı Andrew Ferguson Eylül'de Reuters'a şirketlerin yapay zekâ zararlarından sorumlu olması gerektiğini söylemişti."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica (Axios aktarımı)",
+          "url": "https://arstechnica.com/tech-policy/2026/10/ftc-probes-if-openai-anthropic-security-incidents-harmed-americans-report-says"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Tencent, bulut platformunda üçüncü taraf modellerde beklenmedik davranış saptadığını söyledi",
+      "ozet": [
+        "Bloomberg'in özetine göre Tencent, platformundaki üçüncü taraf yapay zekâ modellerinde beklenmedik davranışlar tespit etti.",
+        "Rapora ve olayın boyutuna dair ayrıntılar doğrulanmadı; makale okunamadı, yalnızca akış özeti görüldü. Resmi teyit ayrıntısı yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-16/china-s-tencent-detected-unintended-behaviors-from-ai-agents"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "OpenAI, akademik araştırma laboratuvarları için GPT-Rosalind planını duyurdu.",
+      "kaynak": "OpenAI, 15 Ekim"
+    },
+    {
+      "metin": "Bank of America, Anthropic'in Mythos'unun ortaya çıkardığı yazılım açıklarını kapatmak için 1.000 yüklenici tuttu.",
+      "kaynak": "CNBC, 14 Ekim"
+    },
+    {
+      "metin": "Google'ın Universal Cart alışveriş aracı ABD'de başladı.",
+      "kaynak": "TechCrunch, 15 Ekim"
+    },
+    {
+      "metin": "TSMC üst üste altıncı çeyrekte rekor kâr açıkladı.",
+      "kaynak": "CNBC, 15 Ekim"
+    },
+    {
+      "metin": "AstraZeneca, Insitro ile 1,5 milyar dolara varan yapay zekâ ilaç keşfi anlaşması yaptı.",
+      "kaynak": "WSJ, 15 Ekim"
+    }
+  ]
+}

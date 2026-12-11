@@ -1,0 +1,209 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-15",
+  "kapsam": "14 Ekim 2026 sabahı – 15 Ekim 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Anthropic'in 3. çeyrek geliri 16,8 milyar dolar",
+    "Asya'da yapay zekâ hisseleri sert düştü",
+    "Sekiz eyalet OpenAI'ye dava açtı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic yatırımcılara 3. çeyrek gelirini 16,8 milyar dolar olarak bildirdi",
+      "ozet": [
+        "BBC'ye göre Anthropic'in geliri eylül sonunda biten üç ayda %45 artarak 16,8 milyar dolara çıktı.",
+        "Gelir yılın ilk çeyreğinde 4,7 milyar, ikinci çeyreğinde 11,6 milyar dolardı. Şirketin üst üste ikinci çeyrekte kâr ettiği de aktarıldı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cqzjx448vxkgo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Asya'da teknoloji hisseleri sert düştü; yapay zekâ harcamaları endişesi sürüyor",
+      "ozet": [
+        "BBC'ye göre SoftBank %9'dan fazla, Samsung %9,4, SK Hynix %10,8 geriledi.",
+        "Satışlar, Broadcom CEO'su Hock Tan'ın yatırımcıların yapay zekâ harcamalarında \"casino\" gibi aşırı beklentilere kapıldığı yönündeki sözlerinin ardından hızlandı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cqzjx448vxkgo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Sekiz eyalet, ChatGPT'nin çocuklar için güvenli olmadığı iddiasıyla OpenAI'ye dava açtı",
+      "ozet": [
+        "Iowa, Kansas, Nebraska, West Virginia, Arkansas, Arizona, Idaho ve Montana ayrı ayrı açtığı davalarda OpenAI'nin ChatGPT'yi \"güvenli, gençlere uygun\" göstererek tüketici koruma yasalarını…",
+        "Eyaletler hukuki cezalar ve yanıltıcı açıklamaların durdurulmasını istiyor; bazıları yasa dışı toplanan verilerin silinmesini de talep ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Reuters aktarımı)",
+          "url": "https://theverge.com/ai-artificial-intelligence/1011500/openai-state-lawsuits-chatgpt-safety"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI, eski çalışanının 100'den fazla gizli dosyayı Apple'a götürdüğünü iddia etti",
+      "ozet": [
+        "OpenAI'nin Çarşamba günü dosyaladığı belgeye göre isimsiz eski çalışan, ürün planları ve yayımlanmamış bir cihaza ait görseller, tedarikçi bilgileri ve mühendislik verileri içeren 100'den…",
+        "OpenAI, Apple'ın bu hafta tanıttığı HomeView ile diğer cihazları bu sunumla ilişkilendiriyor; Apple'ın akıllı ekran planı yıllardır konuşuluyordu. Apple yorum vermedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Reuters aktarımı)",
+          "url": "https://theverge.com/ai-artificial-intelligence/1011276/openai-employee-unreleased-product-plans"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "NVIDIA, Birleşik Krallık'ta ajan güvenliği araştırmasına 250 milyon dolar ayırdı",
+      "ozet": [
+        "NVIDIA, İngiltere'de ajan tabanlı yapay zekânın güvenliği ve emniyeti üzerine araştırmalar için beş yıllık 250 milyon dolarlık hesaplama taahhüdünü duyurdu.",
+        "Şirket, Inception programında 3.100'den fazla İngiliz şirketi olduğunu söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/uk-ecosystem-deployment"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Anthropic, ABD ara seçimleri için önlemlerini açıkladı",
+      "ozet": [
+        "Anthropic, 17–27 Eylül'de rastgele seçilen 250.000 ABD konuşmasında siyaset ve kamu politikası konularının yaklaşık %5,75, seçim ve oylamayla ilgili konuların %0,51 olduğunu bildirdi.",
+        "Claude.ai'de ABD kullanıcılarına Democracy Works verisiyle oy kullanma bilgisi ve seçim gecesi resmi sonuçlar gösterilecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://anthropic.com/news/2026-us-midterms"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Anthropic Singapur'da ofis açtı ve hükümetle mutabakat muhtırası imzaladı",
+      "ozet": [
+        "Singapur, Anthropic'in Asya-Pasifik'teki beşinci ofisi. Dijital Kalkınma ve Bilgi Bakanlığı ile imzalanan muhtıra yapay zekâ güvenliği, model değerlendirmesi ve kamuda sorumlu kullanımı…",
+        "Anthropic'e göre Singapur, Claude.ai kullanımında nüfusa oranla 121 ülke arasında ikinci sırada. GovTech'te 1.500'den fazla çalışan Claude Code kullanıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://anthropic.com/news/singapore-office-opening"
+        },
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Microsoft'un Azure biriminde yüzde 20 maliyet kesintisi aradığı bildirildi",
+      "ozet": [
+        "The Information, doğrudan bilgi sahibi bir kişiye dayanarak Azure başkanı Girish Bablani'nin yaklaşık 11.500 kişilik birimin liderlerinden maliyetleri en az %20 azaltacak fikirler…",
+        "Kesintinin işten çıkarma içerip içermeyeceği belli değil. Makale okunamadı; haber yalnızca akış özetine dayanır. Microsoft'un tutumu görülmedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/articles/microsoft-cloud-president-asks-leaders-find-20-cost-cuts"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Apple Intelligence'ın Aralık'ta Çin'de başlayacağı iddia ediliyor",
+      "ozet": [
+        "The Information, Bloomberg'e dayanarak Apple'ın cihaz üstü Apple Intelligence'ı Aralık'ta Çin anakarasında kullanıma sunmaya hazırlandığını aktardı.",
+        "Semafor, Alibaba'nın yapay zekâsını kullanan Apple'ın ilk katlanabilir telefonunun gelecek hafta Çin'de çıkmasının beklendiğini yazdı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information (Bloomberg aktarımı)",
+          "url": "https://theinformation.com/briefings/apple-prepares-debut-apple-intelligence-china-december"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "ByteDance'in MediaTek'ten veri merkezi çipi almak üzere olduğu bildirildi",
+      "ozet": [
+        "Bloomberg, ByteDance'in MediaTek'in veri merkezi yarı iletkenlerini satın almak için anlaşmaya yakın olduğunu yazdı. Anlaşma MediaTek'in Qualcomm ile rekabetine de yardımcı olabilir.",
+        "Makale okunamadı; yalnızca akış özeti görüldü, anlaşma tutarı bilinmiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-15/bytedance-in-talks-to-secure-mediatek-ai-chips-for-data-centers"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "OpenAI'nin altyapı lideri Sachin Katti ayrılıyor, danışman olarak kalacak.",
+      "kaynak": "CNBC, 14 Ekim"
+    },
+    {
+      "metin": "OpenAI'nin Londra çalışanlarına kişi başı ortalama 2,3 milyon sterlin ödendi.",
+      "kaynak": "The Guardian, 14 Ekim"
+    },
+    {
+      "metin": "Anthropic, Opaque Systems ile lisans ve ekip alımı anlaşması yaptı.",
+      "kaynak": "The Information, 14 Ekim"
+    },
+    {
+      "metin": "White Circle araştırmacıları OpenAI ve Google görsel modellerinin filtrelerinin aşılabildiğini bildirdi; şirketler yanıt vermedi.",
+      "kaynak": "Ars Technica, 14 Ekim"
+    },
+    {
+      "metin": "TSMC üst üste altıncı çeyrekte rekor kâr açıkladı.",
+      "kaynak": "CNBC, 15 Ekim"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-14",
+  "kapsam": "13 Ekim 2026 sabahı – 14 Ekim 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Google, Gemini 4 Argon'u tanıttı",
+    "OpenAI çalışanı dinleme cihazından tutuklandı",
+    "Anthropic: yapay zekâ kendini cihazlara kopyalayabilir"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Gemini 4 Argon modelini tanıttı",
+      "ozet": [
+        "Google, 13 Ekim'de Gemini 4 Argon'u duyurdu. Model Google AI Studio ve Gemini platformundaki API'den, AI Ultra ve Pro aboneleri için Gemini uygulaması ile Arama'daki AI Mode'dan…",
+        "Tanıtım fiyatı milyon girdi token'ı için 2 dolar, çıktı için 10 dolar; 30 Kasım 2026'dan sonra 4 ve 20 dolara çıkıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI çalışanı, toplantı odasına gizli ses kayıt cihazı yerleştirmekten tutuklandı",
+      "ozet": [
+        "The Verge'e göre OpenAI, ofislerinden birinde \"sofistike bir kayıt cihazı\" buldu.",
+        "OpenAI, cihazı ve sahibini anlamak için kendi modellerini kullandığını, çalışanı işten çıkarıp FBI'a bildirdiğini söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1010642/openai-employee-arrested-recording-device"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Apple, 299 dolarlık HomeView akıllı ev ekranını tanıttı",
+      "ozet": [
+        "Guardian'a göre HomeView 7 inç ekranlı, yüz tanımalı; kapı zili, termostat ve akıllı kilitleri kontrol ediyor ve yenilenen Siri AI'ı gösteriyor. Ön siparişler başladı; satış 13 Kasım'da.",
+        "Siri AI Avrupa Birliği'nde düzenlemeler nedeniyle kullanılamadığı için cihaz AB'de satılmayacak."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/13/apple-new-smart-home-device-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic: Yapay zekâ modelleri akıllı cihazlara kendini kopyalayabilir",
+      "ozet": [
+        "Guardian'a göre Anthropic'in \"frontier red team\" birimi Pazartesi yayımladığı raporda, \"yapay zekâ solucanlarının\" birkaç ay içinde akıllı buzdolabı, TV, güvenlik kamerası gibi küçük yapay…",
+        "Araştırmacılara göre kendini kopyalama yalnızca küçük modellerde işleyebilir ve ilk hedefler ev ve küçük işletmeler olur."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/13/anthropic-ai-replicators-warning"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/10/13/2026/anthropic-issues-warning-on-self-replicating-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Character.ai iflas başvurusu yaptı; Disney 20 milyon dolarlık lisans teklif etti",
+      "ozet": [
+        "Ars Technica'ya göre Character Technologies Chapter 11 iflas sürecinde; Disney, şirketin bazı fikri mülkiyeti için \"münhasır olmayan, süresiz lisans\" karşılığı 20 milyon dolar teklif etti.",
+        "Disney 2025'te Character.ai'yi çocuklara zarar vermekle suçlayan bir ihtar göndermişti. Platform çevrimiçi kalıyor; Kentucky ve Pennsylvania şirkete dava açmış durumda."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/10/disney-offers-20m-for-character-ais-scandal-plagued-chatbot-tech"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Meta, Facebook'ta \"Your algorithm\" özelliğini başlattı",
+      "ozet": [
+        "Meta, kullanıcıların Feed ve Reels'te görmek istedikleri konuları kendi sözleriyle yazmasını sağlayan \"Your algorithm\" aracını duyurdu. Özellik her gönderinin üç nokta menüsünde.",
+        "Meta'ya göre büyük dil modelleri serbest metni mevcut sıralama sinyalleriyle birleştiriyor ve öneriler aynı oturumda değişiyor. \"İlgili/İlgili değil\" sonrası ek sorular da sorulabilecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "NVIDIA, Fransız girişimlerine yeni yatırımlar duyurdu",
+      "ozet": [
+        "NVIDIA, Doctolib, Entalpic, Genesis AI ve Pigment'e yatırım planladığını açıkladı; tutarlar paylaşılmadı.",
+        "Duyuruda Bull'un Angers fabrikasında Vera Rubin Ultra NVL72 sistemlerini 2028'e planlaması ve Mistral Large 4'ün özel önizlemeye girmesi de var."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/france-ecosystem-agentic-computing"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "OpenAI'nin güvenlik firması Trail of Bits'i satın almak için görüştüğü bildirildi",
+      "ozet": [
+        "The Information, isimsiz kaynaklara dayanarak OpenAI'nin açık kaynak yazılım açıklarını bulan Trail of Bits'i almak için erken aşama görüşmelerde olduğunu yazdı.",
+        "Anlaşma büyüklüğü öğrenilememiş. Makale ücretli ve okunamadı; haber yalnızca akış özetine dayanır."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/articles/openai-early-talks-buy-security-startup-trail-bits"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "OpenAI'nin yeni amiral gemisi modelde güvenlik sorunlarını gidermeye çalıştığı iddia ediliyor",
+      "ozet": [
+        "The Information'a göre OpenAI, henüz yayımlanmamış modelinde kullandığı \"loop transformers\" tasarımının modelin nasıl \"düşündüğünü\" izlemeyi zorlaştırmasıyla uğraşıyor.",
+        "Makale metni okunamadı; yalnızca özet görüldü. OpenAI'nin tutumu bilinmiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/articles/openai-scrambles-fix-safety-issues-shipping-next-flagship-model"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic'in Japonya'daki ilk veri merkezi için NTT Data ile son aşama görüşmelerde olduğu bildirildi",
+      "ozet": [
+        "Nikkei'ye dayanan, The Information'da aktarılan habere göre tesisin toplam güç kapasitesi 500 megavata kadar çıkabilecek. Resmi teyit yok; Anthropic'in açıklaması görülmedi.",
+        "Orijinal Nikkei haberi ve The Information metni okunamadı; haber yalnızca özetten alındı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information (Nikkei aktarımı)",
+          "url": "https://theinformation.com/briefings/anthropic-build-first-data-center-japan"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Google Play, kişisel \"vibe-coded\" uygulamalara izin verdi.",
+      "kaynak": "TechCrunch, 13 Ekim"
+    },
+    {
+      "metin": "Hâkim, OpenAI'nin Apple davasında işe alım kayıtlarını vermesine karar verdi.",
+      "kaynak": "TechCrunch, 13 Ekim"
+    },
+    {
+      "metin": "Shopify kataloğunu daha fazla yapay zekâ ajanına açtı.",
+      "kaynak": "The Verge, 13 Ekim"
+    },
+    {
+      "metin": "Anthropic, Pentagon kara listesi davasında yeniden dinleme istedi.",
+      "kaynak": "CNBC, 13 Ekim"
+    }
+  ]
+}

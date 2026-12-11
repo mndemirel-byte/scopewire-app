@@ -1,0 +1,283 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-26",
+  "kapsam": "25 Kasım 2026 ~08:00 – 26 Kasım 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "S&P, Nvidia'yı not indirimi izlemesine aldı",
+    "FCC'den SpaceX'e 1 milyon uydulu veri merkezi onayı",
+    "42 eyalet Character.AI'ın sohbet satışına itiraz etti"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "S&P Global, Nvidia'nın AA notunu \"yönetim ve kurumsal yönetişim riskleri\" gerekçesiyle negatif izlemeye aldı",
+      "ozet": [
+        "TechCrunch'ın aktardığı S&P açıklamasına göre kuruluş, Huang'ın görevden ayrılıp geri dönmesinin \"zayıf üst yönetim denetimi ve veraset planı yokluğu\" ile \"kilit kişi riskini\" ortaya…",
+        "Semafor'un WSJ'den aktardığına göre yetkililer çarşamba günü Kongre personeline verdikleri gizli brifingde, Alice Huang'ın ilişki sırasında Çin istihbaratıyla temasta olduğunu doğruladı…",
+        "Semafor'a göre Huang önümüzdeki salı (1 Aralık) üç Temsilciler Meclisi komitesiyle kapalı kapılar ardında görüşecek; aynı gün Nvidia'nın Capitol'e üç kilometreden yakın mesafedeki…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/s-p-global-puts-nvidia-creditwatch-negative-due-governance-risks"
+        },
+        {
+          "ad": "Semafor (WSJ aktarımı)",
+          "url": "https://semafor.com/article/11/25/2026/us-intelligence-suggests-jensen-affair-was-actually-amorous"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/25/2026/jensen-huang-to-face-questioning-on-capitol-hill"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "FCC Uzay Bürosu, SpaceX'in \"Starmind\" adlı 1 milyon uyduluk yörünge veri merkezi takımyıldızına koşullu onay verdi: ilk uydu 2033'e, tamamı 2040'a kadar",
+      "ozet": [
+        "25 Kasım tarihli karara (DA 26-1273) göre SpaceX, 500–1.002 km arasındaki altı yörünge kabuğunda 1 milyon uyduyu \"uzayda veri merkezi\" olarak işletebilecek; onay yalnızca yedek ve acil…",
+        "Büro, 600 km altında çalışacak uyduların yörünge çöpü planını kurallara uygun buldu; SpaceX'in 600 km üstündeki uyduları atmosfere geri sokmak yerine Dünya veya Güneş çevresindeki \"imha…",
+        "FCC Başkanı Carr kararın \"Amerika'nın liderliğini ve büyümesini besleyecek bilişim altyapısı için cesur yeni bir sınır açtığını\" söyledi; Musk \"Amerika ve dünya için büyük bir varlık…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "FCC (DA 26-1273)",
+          "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
+        },
+        {
+          "ad": "CBS News",
+          "url": "https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "New York, AI sohbet botu içeren oyuncakların üretimi, dağıtımı ve satışını beş yıl yasakladı: günlük 15 bin dolara kadar ceza, yürürlük 90 gün sonra",
+      "ozet": [
+        "Vali Hochul'un duyurusuna göre S.9408A/A.11144B sayılı yasa, internet üzerinden çocukla sohbet eden peluş hayvan, bebek ve robot gibi yapay zeka sohbet botu gömülü oyuncakları kapsıyor…",
+        "Common Sense Media'nın 24 Kasım tarihli raporuna göre enstitü Grem, Lovi, Meemo Bear, BubblePal Panda ve Tavlshero AI Puppy'ye 600'den fazla istem gönderdi: beşi de kullanıcıyı sevdiğini…",
+        "Guardian'a göre New York, Kaliforniya'nın dört yıllık moratoryumundan sonra yasak getiren ikinci eyalet; Hochul geçen ay reşit olmayanlara dönük sohbet botu kısıtlamalarını da imzalamıştı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "New York Valiliği",
+          "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+        },
+        {
+          "ad": "Common Sense Media",
+          "url": "https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI, ChatGPT'de Chat ve Work sekmelerini birleştirmeye başladı",
+      "ozet": [
+        "OpenAI'ın yardım sayfasına göre birleşik kullanım hakkı aralıkta başlayacak, küçük bir grup değişikliği geri bildirim için daha erken görecek; kullanım token olarak ölçülecek, gelişmiş…",
+        "TechCrunch'a göre ürün yöneticisi Thibault Sottiaux salı günü birleşik Chat ve Work deneyiminin önce Pro abonelerinden küçük bir gruba açıldığını duyurdu; OpenAI sözcüsü en yoğun…",
+        "Bazı aboneler sosyal medyada ve OpenAI topluluk forumunda aynı ücreti ödeyerek gelişmiş akıl yürütme modellerine daha az erişecekleri kaygısını dile getirdi, forumda sekmelerin ayrı…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI Yardım Merkezi",
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "42 eyalet başsavcısı, iflas sürecindeki Character.AI'ın 21 milyondan fazla ABD hesabının (2,1 milyonu reşit değil) özel sohbet geçmişini",
+      "ozet": [
+        "Kaliforniya Başsavcısı Bonta'nın 24 Kasım duyurusuna göre iki partili koalisyon iflas mahkemesinden satış koşullarını reddetmesini, Smirks and Pangs Acquisition LLC'yi baz teklif sahibi…",
+        "Connecticut Başsavcısı Tong'un duyurusuna göre alıcı Character.AI'ın gizlilik politikasına bağlı olmayacak, silme ve vazgeçme taleplerini yerine getirmek zorunda kalmayacak, veriyi…",
+        "TechCrunch'a göre Character.AI ekimde Konkordato (Chapter 11) başvurusu yapmıştı; Disney'in şirketin fikri mülkiyetine (sohbetler hariç) 20 milyon dolarlık lisans anlaşmasına da benzer bir…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Kaliforniya Başsavcılığı",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+        },
+        {
+          "ad": "Connecticut Başsavcılığı",
+          "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-challenges-plan-to-auction-off-character-ai-private-chats"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Amodei, Axios'un \"Anthropic insan iradesini AI'a devretmeyi savunuyor\" haberine \"saçma\" dedi: \"Meşruiyeti ve öz-yönetimi verimlilik ya da güvenlik sunağında kurban etmemeliyiz\"",
+      "ozet": [
+        "TechCrunch'a göre Axios çarşamba sabahı, isimsiz kaynaklara dayanarak OpenAI ve Meta dahil üst düzey AI yöneticilerinin Anthropic içindeki \"insanlık karar yetkisinin bir kısmını süper…",
+        "Amodei X'teki uzun yazısında, yazılarını ve röportajlarını dikkatle okuyan kimsenin \"farklı bir şeye inandığı sonucuna makul biçimde varamayacağını\", otokrasiye karşı argümanın AI…",
+        "TechCrunch gerilimi, Anthropic'in kendi araştırma ve geliştirmesini giderek otomatikleştirmesine bağlıyor: METR'in kasım değerlendirmesine göre Anthropic modelleri tarihsel hızının…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd"
+        },
+        {
+          "ad": "Axios",
+          "url": "https://axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Bloomberg: ABD'nin yeni çip ihracat kuralları Asya'daki AI veri merkezi finansmanını durdurdu",
+      "ozet": [
+        "Semafor'un Bloomberg'den aktardığına göre geçen hafta açıklanan kurallarla bu beş ülkedeki şirketler ABD çipi satın almak için hükümet lisansı almak zorunda; Çinli firmalara zaten bilişim…",
+        "Barclays analistleri kuralın \"ABD yarı iletken kontrollerinde, gelişmiş çiplerin fiziksel olarak nereye gittiğini düzenlemekten\" uzaklaşan \"önemli bir değişim\" olduğunu ve Asya…",
+        "Semafor'un ayrı haberine göre ASML CEO'su Fouquet, ihracat kontrollerinin Çin'i tamamen kesmeyi hedeflememesi gerektiğini, bunun Pekin'i kendi geliştirmesine itip \"geri tepeceğini\"…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor (Bloomberg aktarımı)",
+          "url": "https://semafor.com/article/11/25/2026/new-us-export-rules-threaten-asian-ai-buildout"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-25/billions-in-data-center-deals-grind-to-halt-after-ai-chip-curbs"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Teknoloji satışı çarşamba da sürdü: Nasdaq sert gün içi dalgalanmanın ardından yüzde 0,6 düştü, Nvidia, Alphabet, Oracle ve SpaceX'in kredi temerrüt takasları (CDS) rekor kırdı",
+      "ozet": [
+        "Semafor'a göre Huang'ın dönüşüyle gelen pazartesi rallisi tamamen söndü, bir analist \"CEO'yu geri getirebilirsin ama havayı getiremezsin\" dedi; yüksek kaldıraçlı \"neocloud\" şirketlerine…",
+        "Bloomberg'in akışına göre JPMorgan, şirketlerin 2027'de AI yatırımlarını finanse etmek için yüksek dereceli tahvil piyasasından 450 milyar dolar toplayacağını, ardından bir büyüme platosu…",
+        "FT'nin akışına göre Güney Kore Merkez Bankası, AI çip patlaması sürerken yılın üçüncü çeyrek puanlık artışıyla politika faizini yüzde 3,25'e yükseltti (okunamadı)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/25/2026/tech-selloff-extends-on-ai-neocloud-jitters"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-25/stomach-churning-swings-rock-wall-street-as-ai-doubts-creep-in"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/705eb84c-801d-4a96-b908-e366511e886a"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Fortune: Amazon ve Meta, Muse ajanının Amazon'da alışveriş yapmasını engelleyen iki aylık ablukayı kaldırmak için görüşüyor",
+      "ozet": [
+        "Fortune'un çarşamba günkü özel haberine göre taraflar birden fazla kez görüştü, görüşmeler \"akışkan\" ve anlaşmanın olup olmayacağı ya da ne zaman olacağı belirsiz; herhangi bir anlaşma iki…",
+        "Fortune'a göre Amazon, Muse'un sitedeki reklamları atlayarak yıllık gelirinin yaklaşık yüzde 10'unu oluşturan 68,6 milyar dolarlık reklam işini zedelemesinden, ürün arama sonuçlarının…",
+        "Dünkü bültende aktardığımız gibi Muse Birleşik Krallık'ta açıldı, Instagram DM'lerine girdi ve Walmart'ın Black Friday indirimlerine bağlandı; Fortune'a göre Zuckerberg alışverişin Muse'un…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Fortune",
+          "url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Ses modelleri ve ajanları geliştiren ElevenLabs, 2027'de 33 milyar dolar hedef değerlemeyle yatırım turu için erken aşamada görüşüyor",
+      "ozet": [
+        "Bloomberg'in 25 Kasım tarihli akış özetine göre görüşmeler erken aşamada ve hedef değerleme 33 milyar dolar; yatırımcı adları, tur büyüklüğü ve önceki değerlemeyle kıyas özetten…",
+        "Bağlam: Haber, Anthropic hissesinin arz fiyatının altına indiği ve The Information'ın \"özel finansmanda da halka arzlarda olduğu gibi büyük şirketler egemen\" dediği haftaya denk geliyor…",
+        "The Information'ın özetine göre OpenAI, iş müşterilerine veri analizi yapan ajanının doğruluğunu artırmak için \"Athena\" adlı bir veri aracı hazırlıyor; haber şirketin planlarına aşina…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-25/elevenlabs-in-early-talks-for-2027-funding-at-33-billion-value"
+        },
+        {
+          "ad": "The Information (Athena)",
+          "url": "https://theinformation.com/articles/openai-preps-athena-data-tool-make-agents-accurate"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Guardian'a konuşan Meta çalışanları, içerik denetiminde insan moderatörlerin yerini alan AI sistemlerinin nüansı kaçırıp siyasi anlarda toplu hesap kapatmalarına yol açtığını söyledi, Repro Uncensored 2026'nın ilk yarısında Meta'da 657…",
+      "kaynak": "The Guardian, 25 Kasım; isimsiz çalışanlar"
+    },
+    {
+      "metin": "EA, 2023'te ölen spiker John Motson'un sesini eşi ve oğlunun izniyle eski kayıtlar ve üretken AI ile yeniden üretip FC 27'ye ekledi, oyun 26 Kasım'da; Save Our Voices Now \"yaşarken onay vermedi\" diye eleştirdi.",
+      "kaynak": "BBC, 25 Kasım"
+    },
+    {
+      "metin": "Google'ın geçen mayıs başvurduğu \"My Channel\" patenti, kullanıcının demografisi ve izleme geçmişine göre LLM istemleri üretip kullanıcıyı başrole koyan AI videolar öneriyor; patent reddedildi, Google itiraz edebilir.",
+      "kaynak": "The Verge, 25 Kasım"
+    },
+    {
+      "metin": "Trump 4 Aralık'ta TSMC'nin Arizona fabrika genişlemesinin temel atma törenine katılacak.",
+      "kaynak": "The Information, Bloomberg aktarımı, 26 Kasım; okunamadı"
+    },
+    {
+      "metin": "ABD mahkemesi Huawei'yi dolandırıcılıktan suçlu buldu.",
+      "kaynak": "Semafor, 25 Kasım"
+    },
+    {
+      "metin": "Bloomberg'e göre Huawei yeni nesil HBM bellek çipinin ayrıntılarını açıklamaya hazırlanıyor, Xpeng insansı robotunun elektrikli araç fiyatına satılacağını söyledi.",
+      "kaynak": "Bloomberg, 26 Kasım; okunamadı"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-06",
+  "kapsam": "4 Aralık 2026 ~20:40 – 6 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "OpenAI ve Anthropic şifreleme açıklarını üstlendi",
+    "FBI: Saldırganlar AI ile saldırıları otomatikleştiriyor",
+    "MI6 şefi AI'ın felaket risklerine karşı uyardı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI ve Anthropic, NSA'nın şifreleme uyarısına yol açan bulguların kendilerine ait olduğunu açıkladı",
+      "ozet": [
+        "Yayımlanmamış modelleri test ederken internetteki bazı şifreleme yöntemlerinin matematiğinde zayıflık buldular.",
+        "Bulgular NIST kuantum sonrası standartlarını etkilemiyor ve acil bir tehdit oluşturmuyor.",
+        "Bulgular ABD hükümetine bildirildi; yöntemler ve keşif tarihleri yayımlanmıyor."
+      ],
+      "neden": "Şirketler kuantum sonrası şifrelemeye geçişi 2027'nin ilk yarısına çekti.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+        },
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "FBI, saldırganların ARTEX gibi “süper zeka” araçlarıyla siber saldırıların birçok aşamasını otomatikleştirdiği uyarısını yaptı",
+      "ozet": [
+        "Kampanyalar en az Ekim 2026'dan beri dünya genelinde kritik altyapı sektörlerini hedefliyor.",
+        "Duyuru, Kasım'daki ARTEX uyarısının devamı niteliğinde.",
+        "Ajan tipi saldırıların izleri: çok hızlı karar, anında kimlik bilgisi kullanımı, saniyeler içinde hesap açma."
+      ],
+      "neden": "FBI, ajan tipi saldırıların ayırt edici izlerini sıralıyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "FBI / IC3",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "MI6 Başkanı Blaise Metreweli: AI “potansiyel olarak felaket boyutunda riskler” taşıyor, Rusya AI destekli “bilişsel savaşı” artıracak",
+      "ozet": [
+        "Batılı hükümetleri ABD şirketleri ve Çin ile birlikte AI büyümesini dizginlemeye çağırdı.",
+        "Batı ile Çin arasında AI için kriz hatları kurulmasını önerdi.",
+        "Rusya'nın dezenformasyon bütçesini artırdığını söyledi."
+      ],
+      "neden": "Metreweli'ye göre AI kişiselleştirilmiş manipülasyonu ölçekliyor.",
+      "cekince": "Bloomberg bilgisi yalnızca akış özetinden alındı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "YouTube, tamamen AI ile üretilmiş şarkıları abonelik gelirinden pay dağıtımının dışında bırakıyor",
+      "ozet": [
+        "Değişiklik kademeli devreye alınıyor; amaç abonelik gelirinin daha fazlasının insan sanatçılara gitmesi.",
+        "Yeni araç, sanatçının sesini taklit eden AI içerikleri tarıyor; kaldırma kararı sanatçıda.",
+        "AI müzik platformdan kaldırılmıyor, yalnızca abonelik havuzundan pay alamıyor."
+      ],
+      "neden": "Duyuru, insan sanatçıların AI taklitleri karşısında korunmasını hedefliyor.",
+      "cekince": "Duyuru reklam gelirine ilişkin bir değişiklikten söz etmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "YouTube",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Huang transkriptinden yeni ayrıntılar: Trump'ın başta Nvidia'nın Çin çip satışlarından yüzde 50 pay istediği öne sürüldü",
+      "ozet": [
+        "Huang, Megaspeed belgelerini hatırlamadığını söyledi.",
+        "Avukatı, Beyaz Saray Hukuk Müşavirliği'nden yönlendirme içeren bir e-posta alındığını doğruladı.",
+        "Nvidia, Tayvan'daki bazı sevkiyatları ABD yasalarına uyum açısından yeniden inceliyor."
+      ],
+      "neden": "Huang'ın ifadesi ile Beyaz Saray yönlendirmesi arasındaki ilişki tartışma konusu.",
+      "cekince": "The Information ve NYT sayfaları okunamadı; ayrıntılar akış özetlerinden aktarıldı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "TSMC, Arizona'daki çip üretim kampüsüne 100 milyar dolar daha yatırım yapacağını açıkladı",
+      "ozet": [
+        "CEO C.C. Wei, duyuruyu 4 Aralık'ta beşinci fabrikanın temel atma töreninde yaptı.",
+        "Törende Apple, AMD, Broadcom ve Qualcomm yöneticileri konuştu; Trump tesisi ziyaret etti.",
+        "Şirkete göre Phoenix yatırımı 12 milyar dolardan 265 milyar dolara çıktı."
+      ],
+      "neden": "Yatırım, AI çiplerine talebin sürdüğünü gösteriyor.",
+      "cekince": "Duyuru 24 saatlik pencerenin dışında; Trump'ın ziyareti nedeniyle alındı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Londra'da “March Against the Machines” yürüyüşünde binlerce kişi AI düzenlemesi istedi",
+      "ozet": [
+        "Yürüyüş BBC binasından Downing Street'e uzandı.",
+        "Leeds, Manchester, Devon ve Cardiff'teki veri merkezi projelerine karşı yerel gruplar katıldı.",
+        "Anthropic yatırımcısı Jaan Tallinn, yeni model eğitiminin durdurulmasını önerdi."
+      ],
+      "neden": "Tallinn, önlem alınmazsa birkaç yıl içinde ciddi bir yok oluş beklediğini söyledi.",
+      "cekince": "Tallinn'in öngörüleri kişisel görüş niteliğinde.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Guardian muhabiri, bir günde ve 100 sterlinden az harcamayla 12 AI “doktor” ve “hemşire” avatarı üretip gıda takviyesi reklamları hazırladı",
+      "ozet": [
+        "Muhabir, sağlık çalışanı gibi görünen takviye reklamlarının sosyal medyada arttığını fark etti.",
+        "Süreci deneyerek bir günde 12 avatar üretti.",
+        "Ofisteki bazı kişiler avatarların gerçek olmadığını anlamadı."
+      ],
+      "neden": "AI avatarları, sıkı kurallara bağlı sağlık reklamlarını ucuz ve hızlı biçimde taklit edebiliyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: SoftBank, Megaspeed'in eski bir yöneticisinin de yönettiği veri merkezi şirketi SkyVault AI'ın ABD birimini satın aldı",
+      "ozet": [
+        "İddiaya göre anlaşma daha önce bildirilmedi ve bazı SoftBank yöneticilerini endişelendirdi.",
+        "SkyVault, Megaspeed'in eski bir yöneticisinin de yönettiği bir veri merkezi şirketi.",
+        "Megaspeed, Nvidia çiplerini Çin'e kaçırdığı şüphesiyle soruşturuluyor."
+      ],
+      "neden": null,
+      "cekince": "Haber iki isimsiz kaynağa dayanıyor; SoftBank'ın açıklaması görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "NYT: İkinci el kitapçılar anonim alıcılardan toplu siparişler alıyor; satıcılar kitapların AI eğitimi için alındığından şüpheleniyor",
+      "ozet": [
+        "New York'ta bir kitapçının günde üç olan siparişleri düzinelere çıktı.",
+        "Diğer satıcılar da benzer bir artış bildirdi; bağlantı satıcıların tahminine dayanıyor.",
+        "Mahkeme belgeleri, AI şirketlerinin basılı kitapları toplu satın alıp taradığını daha önce ortaya koymuştu."
+      ],
+      "neden": null,
+      "cekince": "Siparişleri kimin verdiği belirsiz; NYT haberinin yalnızca giriş bölümü okundu.",
+      "kaynaklar": [
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Foxconn'un aylık geliri yıllık bazda yüzde 49 arttı; şirket bunu AI altyapı talebine bağladı.",
+      "kaynak": "Bloomberg, 5 Aralık"
+    },
+    {
+      "metin": "Bitcoin, AI'ın güvenliğini kırabileceği kaygısıyla 42 bin doların altına indi.",
+      "kaynak": "FT, 5 Aralık"
+    },
+    {
+      "metin": "Brooklyn'deki Pioneer Works, Palantir'in yılbaşı partisine ev sahipliği yaptığı için tepki aldı ve özür diledi.",
+      "kaynak": "The Verge, 5 Aralık"
+    },
+    {
+      "metin": "Sabi, EEG sinyallerinden 40 kavram kategorisini yaklaşık yüzde 36 doğrulukla tanıyan Brain-LLM modelini tanıttı.",
+      "kaynak": "The Register, 4 Aralık"
+    },
+    {
+      "metin": "Amazon'un sponsorlu ürün reklamlarından sorumlu yöneticisi Muthu Muthukrishnan şirketten ayrılıyor.",
+      "kaynak": "The Information, 4 Aralık"
+    }
+  ]
+}

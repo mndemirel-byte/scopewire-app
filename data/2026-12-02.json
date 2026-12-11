@@ -1,0 +1,222 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-02",
+  "kapsam": "30 Kasım 2026 ~20:40 – 2 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Huang Kongre'de 12 saat sorgulandı",
+    "GPT-6.2 Astra, AISI'nin en zor siber testini çözdü",
+    "Amazon ilk açık ağırlıklı modeli Ergo'yu çıkardı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Jensen Huang, Temsilciler Meclisi'nin Dış İlişkiler ve Çin komitelerinde yaklaşık 12 saat kapalı oturumda sorgulandı",
+      "ozet": [
+        "Huang'ın beş sayfalık ifadesinde Alice Huang'ın Çin istihbaratı için çalıştığını düşünmediğini, ABD hükümetinden onunla ilgili \"savunma amaçlı istihbarat brifingi\" almadığını, Nvidia'nın…",
+        "Bloomberg ve FT'nin akış başlıklarına göre Huang Nvidia çiplerinin Çin'e yönlendirildiğini kabul etti; Bloomberg'e göre Adalet Bakanlığı son haftalarda kaçakçılık soruşturmaları için…"
+      ],
+      "neden": "BBC ve Semafor'a göre Dış İlişkiler Komitesi Başkanı Brian Mast en sık duyulan yanıtların \"hatırlamıyorum\" ve \"bilmiyorum\" olduğunu söyledi; Çin Komitesi Başkanı John Moolenaar…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/01/2026/lawmakers-fault-nvidia-ceos-evasions-in-marathon-testimony"
+        },
+        {
+          "ad": "The Verge (ifade metni)",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "İngiltere'nin AI Security Institute'u (AISI): OpenAI'ın GPT-6 Astra ve GPT-6.2 Astra modelleri",
+      "ozet": [
+        "AISI'nin raporuna göre GPT-6.2 Astra 12 denemenin 12'sinde, GPT-6 Astra tamamlanan 11 denemenin 11'inde başarılı oldu; GPT-5.6 Sol hiçbirinde çözemedi."
+      ],
+      "neden": "AISI sonuçların OpenAI'ın iki modelin \"Critical\" siber yetenek eşiğini aştığı değerlendirmesini desteklediğini, bulguların \"tavan değil taban\" olarak okunması gerektiğini yazıyor.",
+      "cekince": "Modeller siber güvenlik önlemleri kapalı halde test edildi; menzilde aktif savunma ekibi yok ve bir yapılandırma hatası modellerin başlangıçta amaçlanandan fazla iç…",
+      "kaynaklar": [
+        {
+          "ad": "AISI (blog)",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Amazon, re:Invent'te kendi geliştirdiği ilk açık ağırlıklı model Ergo'yu duyurdu",
+      "ozet": [
+        "Amazon'un re:Invent sayfasına göre Ergo, kurumsal ajanlar ve yazılım geliştirme için \"en hızlı ve en düşük maliyetli\" model olarak konumlanıyor ve Kiro'da kullanıma açıldı.",
+        "AWS–OpenAI duyurusuna göre GPT-6 Cyber, Daybreak üzerinden Bedrock'ta uygun müşterilere açıldı; OpenAI temel hizmet sektörlerindeki müşterilere toplam 25 milyon dolarlık AWS kredisi…"
+      ],
+      "neden": "TechCrunch'a göre Amazon, Ergo'yu istem ve verilerini model şirketlerine vermek istemeyen kurumlar için ABD yapımı bir seçenek olarak sunuyor; Diamant, Amazon ekiplerinin bazı işlerde…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Amazon (re:Invent duyuruları)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+        },
+        {
+          "ad": "Amazon (AWS–OpenAI)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Nvidia, SpaceX ile birlikte yörüngede çalışacak şekilde yeniden tasarlanan Vera Rubin NVL72 sistemi Kyber Galaxy'yi tanıttı",
+      "ozet": [
+        "NVIDIA'nın blog yazısına göre Ian Buck, GTC Washington'da roket içine sığması için ağır kablo kartuşlarının tek bir devre kartı ara panelle değiştirildiğini, radyasyona dayanıklı…",
+        "Buck aynı konuşmada Cerebras ile ayrıştırılmış çıkarım ortaklığını, Foxconn'un Houston'da ilk DSX POD konteynerlerini üreteceğini ve Vera Rubin'in her büyük bulut sağlayıcısına ulaştığını…"
+      ],
+      "neden": "The Verge'e göre FCC onayı alan Starmind, 1 milyona kadar AI veri merkezi uydusundan oluşan bir takımyıldız planlıyor; Amerikan Astronomi Derneği uyduların yansıtıcılığının gökyüzü…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA (blog)",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "İflas eden Character.AI, 21 milyon ABD hesabına ait sohbetler, IP adresleri ve konum verileri dahil kullanıcı verisini 10 milyon dolara",
+      "ozet": [
+        "TechCrunch'a göre tek açıklanan teklif sahibi Smirks and Pangs Acquisition LLC; başka bir alıcıya satış olursa 350 bin dolar cayma bedeli alacak."
+      ],
+      "neden": "Jackson ve 41 başsavcı, satışın ardından alıcının Character.AI'ın gizlilik politikasına uymak zorunda kalmayacağı gerekçesiyle itiraz etmişti.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Sekiz eyaletten veliler, Google'ın Gemini AI teknolojisinin eğitim ürünlerinden \"kaldırılması\" için Teksas'ta federal toplu dava açtı",
+      "ozet": [
+        "Guardian'a göre dava tazminat istemiyor, yalnızca Gemini'nin Google'ın eğitim ürünlerinden çıkarılmasını talep ediyor."
+      ],
+      "neden": "Davaya göre dünyada 150 milyondan fazla öğrenci Google ürünlerini kullanıyor, Chromebook'lar ABD sınıflarının yaklaşık yüzde 80'inde.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google DeepMind, insan hücrelerinin ilaç, bağışıklık sinyali ve genetik müdahalelere tepkisini tahmin eden açık temel model CellGemma'yı yayımladı",
+      "ozet": [
+        "DeepMind'ın duyurusuna göre Gemma 4 E4B mimarisi üzerine kurulan model 564 milyondan fazla hücre durumuyla eğitildi ve tek bir iş istasyonu GPU'sunda çalışabiliyor."
+      ],
+      "neden": "DeepMind'a göre CellGemma, geçen yılki 27 milyar parametreli modelinin altıda biri büyüklüğünde olmasına karşın basit istatistiksel ortalamadan yaklaşık yüzde 50 daha fazla gerçek…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind (blog)",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "AI güvenlik girişimi Gray Swan, 17 ölçütü izleyen bağımsız \"Frontier Hazard Tracker\"ı başlattı",
+      "ozet": [
+        "TechCrunch'a göre GPT-6.2 Astra 25 senaryoda yüzde 0,8 ile en düşük ödül hilesi oranına sahip; Claude Fable 5.2 ve Opus 5.5 yüzde 4,1'de."
+      ],
+      "neden": "Model güvenliğine ilişkin kamuya açık verilerin çoğu geliştiricilerin kendi değerlendirmelerinden geliyor; Gray Swan'ın kurucu ortağı Zico Kolter, kendi modelini barındıran şirketlerin…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: OpenAI'ın nakit yakımının 2026'da 45 milyar dolara, 2027'de 40 milyar dolara ulaşması bekleniyor; bu, yılın başındaki projeksiyonun yaklaşık yüzde 80 üzerinde",
+      "ozet": [
+        "İddia: The Information'ın akış özetine göre OpenAI'ın harcamaları yılın ikinci yarısında belirgin hızlandı; yayın bunu yükselen Anthropic'le rekabetin zorluğuna bağlıyor."
+      ],
+      "neden": null,
+      "cekince": "İsimsiz kaynaklı haber; makale ödeme duvarı nedeniyle okunamadı, OpenAI'ın açıklaması görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Business Insider (The Verge aktarımı): Google'ın 2027 ve sonrası için iç yol haritası",
+      "ozet": [
+        "İddia: The Verge'ün aktardığına göre Arama başkanı Liz Reid belgede Google Arama algısını \"kişisel yaşam sorularına\" yardım eden bir şeye \"temelden kaydırmak\" istediğini yazıyor; Arama'nın…"
+      ],
+      "neden": null,
+      "cekince": "Haber, Business Insider'ın gördüğü bir iç belgeye dayanıyor; belgenin tam metni yayımlanmadı ve Google'ın yorumu aktarılmıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Business Insider aktarımı)",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Meta'nın Muse ajanıyla eşleşen cep boyutlu AI cihazı Muse Charm 299 dolardan satışa çıktı; 12 ay Verizon 5G hizmeti içeriyor.",
+      "kaynak": "The Verge, 1 Aralık"
+    },
+    {
+      "metin": "Anthropic, ücretsiz dahil tüm planlarda sesli komutla çalışan Claude Apple Watch uygulamasını yayımladı.",
+      "kaynak": "TechCrunch, 1 Aralık"
+    },
+    {
+      "metin": "Mistral, 53 dili destekleyen konuşma tanıma modelleri Voxtral Transcribe 3'ün teknik ayrıntılarını paylaştı; Mini sürümü dakikası 0,003 dolar.",
+      "kaynak": "Mistral AI, 1 Aralık"
+    },
+    {
+      "metin": "NYT'ye göre bir vergi beyannamesi, OpenAI Foundation'ı 167 milyar dolarlık varlıkla ABD'nin en büyük hayır kurumu yapıyor.",
+      "kaynak": "NYT, 1 Aralık; okunamadı"
+    },
+    {
+      "metin": "Semafor'a göre Baidu'nun yeni AI pazar yerinde izinsiz listelenen OpenAI ve Google modelleri kaldırıldı.",
+      "kaynak": "Semafor, 1 Aralık"
+    }
+  ]
+}

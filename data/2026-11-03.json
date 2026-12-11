@@ -1,0 +1,201 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-03",
+  "kapsam": "2 Kasım 2026 sabahı – 3 Kasım 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Anthropic'in üç aylık geliri 17 milyar dolara yaklaştı",
+    "Anthropic halka arz belgesinde RSI uyarısı yaptı",
+    "OpenAI, eski ABD Kara Kuvvetleri Bakanı'nı işe aldı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic'in üçüncü çeyrek geliri 17 milyar dolara yaklaştı, büyüme yavaşladı",
+      "ozet": [
+        "The Information'ın akış özetine göre Anthropic eylülde biten çeyrekte yaklaşık 17 milyar dolar gelir bildirdi; bu, ikinci çeyreğe göre yüzde 47 artış.",
+        "Haber, bu ay beklenen halka arz öncesi gelir artış hızının yavaşladığına işaret ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/anthropics-revenue-surged-17-billion-q3-swung-back-operating-loss"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic halka arz belgesinde \"özyinelemeli kendini geliştirme\" yaklaşımına işaret etti",
+      "ozet": [
+        "TechCrunch'a göre Anthropic'in güncellenmiş S-1/A belgesi, şirketin Sorumlu Ölçekleme Politikası'ndaki hızlanma eşiğine yakında ulaşabileceğini söylüyor.",
+        "Anthropic, geçmişte hız artışını sonradan fark ettiğini ve ileride de fark etmeyebileceğini yazıyor; Claude'un öncü modelleri insan gözetimi olmadan tasarlamasını güvenli bulmadığını…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, eski ABD Kara Kuvvetleri Bakanı Dan Driscoll'ı danışman olarak aldı",
+      "ozet": [
+        "FT'nin akış özetine göre Driscoll, OpenAI'a \"ulusal güvenlik modernizasyonu\" konusunda kıdemli danışman olarak katılıyor.",
+        "Hamle, ABD ordusunun yapay zeka kullanımını genişletme çabasıyla aynı dönemde geldi. Görev ayrıntıları okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/e6b8fd40-ef92-46e8-aeaf-f98dade55a67"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "New York Times ve üç gazete, Brave'e yapay zeka kazıması nedeniyle dava açtı",
+      "ozet": [
+        "The Verge'e göre New York Times ve ayrı bir dilekçeyle Daily News, Chicago Tribune ve Orlando Sentinel, Brave Software'e Manhattan'daki federal mahkemede dava açtı.",
+        "TechCrunch'a göre Brave'in indeksi 30 milyardan fazla sayfa içeriyor ve yayıncılar tarayıcısını engelleyemiyor. Times tazminat ve ihtiyati tedbir istiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI, Georgia'daki veri merkezinde \"Grid Protectors\" programını deniyor",
+      "ozet": [
+        "The Verge'e göre OpenAI, Effingham County'deki (Georgia) veri merkezinde aşırı hava olaylarında ve acil durumlarda 1.000 megavata kadar gücü şebekeye bırakmayı vaat ediyor; bu, yaklaşık…",
+        "Program, veri merkezlerine karşı artan tepkinin ortasında geliyor. OpenAI veri merkezlerini artık \"compute campus\" olarak adlandırıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (OpenAI duyurusu aktarımı)",
+          "url": "https://theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Marvell, Lumentum'u hisse karşılığı satın alıyor",
+      "ozet": [
+        "The Information'a göre Marvell, lazer üreticisi Lumentum'u yaklaşık 80 milyar dolarlık tamamen hisse takasıyla alıyor.",
+        "Taraflar anlaşmayı yapay zeka veri merkezlerinde kullanılan optik ağ teknolojisinde bir hamle olarak sunuyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/92322fad-f293-48b8-a14b-00506d78eb3b"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "NCSC: Yapay zekâlı kötü amaçlı yazılım 2028'e kadar İngiltere altyapısına karşı kullanılacak",
+      "ozet": [
+        "The Guardian'a göre GCHQ'ya bağlı NCSC, yıllık değerlendirmesinde 2028'e kadar kritik altyapıya yönelik bir fidye yazılımı saldırısında yapay zekâlı kötü amaçlı yazılım kullanılmasını…",
+        "NCSC Başkanı Richard Horne'un Salı günkü konuşmasında \"önümüzdeki aylarda siber olaylarda benzeri görülmemiş bir artış\" olasılığına dikkat çekmesi bekleniyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/03/ai-powered-malware-artificial-intelligence-hacking-critical-uk-infrastructure"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic, Claude Code'a mevcut oyunları yeniden yapmayı engelleyen kural ekledi",
+      "ozet": [
+        "Ars Technica'ya göre Claude Code'un istemine 27 Ekim civarında, belirli bir oyunun kopyasını yapmayı reddeden bir kural eklendi.",
+        "Ars, yapay zekayla oyun kopyalama ve taşıma dalgasının tek bir model üreticisinin önlemiyle durmayacağını yazıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Salesforce'un Cresta'yı 2,7 milyar dolara aldığı bildiriliyor",
+      "ozet": [
+        "The Information'a göre Salesforce Pazartesi günü yapay zekâlı çağrı merkezi yazılımı sağlayıcısı Cresta'yı satın alacağını duyurdu; ancak fiyat açıklanmadı.",
+        "Haber tek kaynaklı; Salesforce'un rakama yorumu akış özetinde yer almıyor. Sayfa okunamadı (akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/exclusive-salesforce-acquires-startup-cresta-2-7-billion"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "OpenAI'ın ChatGPT'deki boş reklam alanı için Magnite ve PubMatic ile anlaştığı iddia ediliyor",
+      "ozet": [
+        "The Information, OpenAI'ın boş ChatGPT reklam alanını doldurmak için Magnite ve PubMatic ile anlaşma imzaladığını \"üç kişiye\" dayandırarak yazıyor.",
+        "Haber tek kaynaklı ve şirketlerin yorum yapıp yapmadığı akış özetinde görünmüyor. Sayfa okunamadı (akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/exclusive-openai-sign-deals-magnite-pubmatic-fill-unused-chatgpt-ad-space"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "OpenAI güvenlik açığı ödüllerini artırdı.",
+      "kaynak": "OpenAI, 2 Kasım"
+    },
+    {
+      "metin": "OpenAI, Pando adlı Git uyumlu altyapısını anlattı.",
+      "kaynak": "OpenAI, 2 Kasım"
+    },
+    {
+      "metin": "Güney Kore rekor bütçeyle \"dünyanın en yüksek performanslı\" egemen yapay zeka modelini hedefliyor.",
+      "kaynak": "CNBC, 2 Kasım"
+    },
+    {
+      "metin": "Elon Musk, Grok kullanım sınırlarını maliyet gerekçesiyle sıkılaştırdı.",
+      "kaynak": "TechCrunch, 2 Kasım"
+    }
+  ]
+}

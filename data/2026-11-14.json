@@ -1,0 +1,254 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-14",
+  "kapsam": "13 Kasım 2026 sabahı – 14 Kasım 2026 sabahı (İstanbul saati); Nvidia ve Microsoft kesintisi dünkü bülten bağlamıyla, LangChain turu dünkü radar notunun devamı olarak ele alındı",
+  "one_cikanlar": [
+    "OpenAI, ajanların ödeme yapması için ChatGPT Wallet'ı açtı",
+    "Bessent Nvidia çipleri için Ticaret Bakanlığı'nı suçladı",
+    "Fed raporu: yapay zeka en çok anılan finansal risk"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, Dots ajanlarının kullanıcı adına ödeme yapması için ChatGPT Wallet'ı sınırlı kullanıma açtı",
+      "ozet": [
+        "TechCrunch ve The Verge'e göre OpenAI 13 Kasım'da ChatGPT Wallet'ı duyurdu: kullanıcı kartını bir kez cüzdana ekliyor, Dots ajanı alışverişi tamamlarken kart yerine bir ödeme token'ı…",
+        "Dağıtım, ABD'de 18 yaş üstü ve ABD fatura adresli az sayıda ChatGPT Pro abonesiyle başlıyor; The Verge'e göre uygun kartlar ABD'de verilmiş American Express, Chase, Mastercard ve Visa.",
+        "TechCrunch, DoorDash'in ajanlardan yalnızca birkaç yüz sipariş aldığını, Uber'in ajanla yolculuk talebini \"neredeyse sıfır\" diye nitelediğini aktarıyor; Meta'nın Muse ajanı ise 10 milyonu…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Bessent, Megaspeed'in kara listeye alınmamasından Lutnick'in bakanlığını sorumlu tuttu; Lutnick 10 Aralık'ta Senato'da ifade verecek",
+      "ozet": [
+        "Hazine Bakanı Scott Bessent 13 Kasım'da CNBC'ye birkaç kurumun Megaspeed'i \"aylardır\" varlık listesine almak istediğini, ancak \"kalemin Ticaret Bakanlığı'nda\" olduğunu söyledi: \"İç…",
+        "CNBC'nin NBC News'ten aktardığına göre Senato Bankacılık Komitesi Başkanı Tim Scott 12 Kasım akşamı Huang'ı 3 Aralık, Lutnick'i 10 Aralık'ta ayrı oturumlara çağırdı; Lutnick'in sözcüsü…",
+        "Dünkü bültende Wyden ve Neal'ın mektubunu yazmıştık; BBC'ye göre ikili H200'lerin Tayvan'dan ABD'ye getirilip yüzde 25 vergiyle Çin'e satılmasını mümkün kılan düzenlemeyi \"ulusal güvenliği…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2d1eg7zro"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/13/nvidia-scandal-sparks-us-national-security-concerns-china"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/13/2026/bessent-knocks-lutnick-on-megaspeed"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nvidia 4 trilyon doların altına indi, altı haftalık düşüş 2012'den bu yana en uzun seri; kurul \"henüz arama firması seçilmedi\" dedi",
+      "ozet": [
+        "CNBC'ye göre hisse 13 Kasım'da yüzde 2 düşerek Temmuz 2025'ten bu yana ilk kez 4 trilyon dolar piyasa değerinin altında kapandı; haftalık kayıp yüzde 13 ile Nisan 2025'ten bu yana en…",
+        "Kurul CNBC'ye \"Nvidia CEO rolü için bir arama firması seçme sürecindeyiz\" ve \"resmi olarak hiçbir potansiyel adayla temasa geçmedik\" dedi; tekil isimler üzerine spekülasyonu \"erken\" olarak…",
+        "TechCrunch'ın WSJ'den aktardığına göre Huang yazın finans ekibiyle bir toplantıda Kress'i \"farların önündeki geyik\" diye tanımlamış ve stratejide kendisine yardım edemeyeceğini söylemiş…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/13/nvidia-stock-jensen-affair-ai.html"
+        },
+        {
+          "ad": "CNBC (kurul açıklaması)",
+          "url": "https://www.cnbc.com/2026/11/13/nvidia-huang-ceo-replacement-search.html"
+        },
+        {
+          "ad": "TechCrunch (WSJ aktarımı)",
+          "url": "https://techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Microsoft 365 kesintisi yaklaşık 24 saat sonra büyük ölçüde giderildi; şirket nedeni ağ kapasitesi yükseltmesine bağladı, siber saldırı ve yapay zekayı dışladı",
+      "ozet": [
+        "Wired'a göre 12 Kasım öğle saatlerinde (ABD doğu) Outlook şikayetleriyle başlayan kesinti 70'ten fazla ülkeye yayıldı; 13 Kasım öğleden sonra Microsoft durum sayfasında hizmetlerin \"büyük…",
+        "Dünkü bültende Microsoft'un kesintiyi önce altyapı yüküne, sonra bir çekirdek sürecin aşırı yüklenmesine bağladığını yazmıştık; bugünkü açıklama kök nedeni ağ değişikliğine indirgiyor.",
+        "Wired'a göre Japonya'dan ABD'ye hükümetler, havayolları, kolluk ve acil servisler ile hastaneler aksama bildirdi; toplam etki bilinmiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Fed'in Finansal İstikrar Raporu: yapay zeka en çok anılan risk, veri merkezi borçlanması 2023'ün beş katına çıktı",
+      "ozet": [
+        "13 Kasım tarihli raporun piyasa anketinde (New York Fed, Eylül–Ekim, 23 katılımcı) yapay zeka ilk kez en çok anılan şok oldu; katılımcılar yüksek hisse değerlemeleri, yapay zeka destekli…",
+        "\"Veri merkezi inşasında kaldıraç\" kutusuna göre ileri bilişim altyapısı için borç ihracı Ekim 2026'ya kadar 680 milyar doları aştı; 2023'ün tamamında 130 milyar dolardı.",
+        "Rapor, GPU üreticilerinin GPU teminatına kalıntı değer garantisi vererek ve hiper ölçekli şirketlerin kiralamalarla zayıf kredili geliştiricilerin finansmanını desteklediği yapıyı…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-13/fed-sees-risks-tied-to-elevated-asset-prices-partly-driven-by-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic halka arzında talep güçlü kaldı: Bloomberg'e göre altı kat fazla talep, roadshow JPMorgan merkezinde sürdü",
+      "ozet": [
+        "Semafor'un Bloomberg'den aktardığına göre Anthropic'in halka arzı, Nasdaq'ın Ekim'de bir yılı aşkın sürenin en büyük aylık kaybını yaşamasına ve Nvidia'daki yönetim krizine rağmen altı kat…",
+        "11 Kasım'da yazdığımız gibi fiyat aralığı hisse başına 70–78 dolar, kod \"ANT\"; CNBC'ye göre işlemler 19 Kasım civarında başlayacak.",
+        "Talep ve değerleme rakamlarının hiçbiri Anthropic ya da aracı kurumlarca açıklanmış değil; güncellenmiş S-1 ya da fiyat aralığı değişikliği bu bülten hazırlanırken görülmedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor (Bloomberg aktarımı)",
+          "url": "https://www.semafor.com/article/11/13/2026/investors-are-hungry-for-anthropics-ipo-despite-tech-pullback"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/inside-anthropics-lavish-roadshow-event-j-p-morgans-headquarters"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "LangChain, CapitalG öncülüğünde 300 milyon dolar toplayıp 3 milyar dolar değerlemeye ulaştı",
+      "ozet": [
+        "CEO Harrison Chase'in 13 Kasım tarihli duyurusuna göre C serisi turu mevcut yatırımcı CapitalG yönetti; GIC ve DFJ Growth yeni, IVP ve Sapphire Ventures mevcut yatırımcı olarak katıldı…",
+        "Şirket LangSmith'i çerçeveden bağımsız ajan çalıştırma, iyileştirme ve yönetişim platformu olarak konumluyor; 7.000'den fazla kuruluş kullanıyor, müşteriler arasında Harvey, Rippling…",
+        "TechCrunch, 2022'de açık kaynak proje olarak başlayan LangChain'in, laboratuvarlar arama ve araç çağırma gibi yetenekleri kendi ürünlerine gömdükçe ajan yönetimine kaydığını yazıyor…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "LangChain",
+          "url": "https://www.langchain.com/blog/series-c"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "llama.cpp ve ggml 1.0.0 sürümüne ulaştı: C API için anlamsal sürümleme ve kararlılık sözü",
+      "ozet": [
+        "ggml-org ekibinin 13 Kasım tarihli yazısına göre yerel çıkarım kütüphanesi libllama ile tensör kütüphanesi libggml ilk kez 1.0.0 olarak etiketlendi; ilk commit'ten bu yana 3,5 yıl geçti.",
+        "Yerel model çalıştıran uygulamaların çoğunun temelini oluşturan proje için bu, ona bağımlı geliştiricilere ilk resmi kararlılık taahhüdü.",
+        "Ekip, Hugging Face'in Buckets ve Jobs altyapısıyla CI kapasitesini artırdığını; Nvidia, AMD, Qualcomm, Arm, IBM ve Intel'in kendi barındırdıkları test koşucuları sağladığını belirtiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "ggml-org (Hugging Face)",
+          "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT: Nvidia kurulu Arm CEO'su Rene Haas'a yaklaştı; kurul \"hiçbir adayla resmi temas yok\" diyor",
+      "ozet": [
+        "Financial Times'ın konuya yakın kişilere dayandırdığı habere göre Nvidia kurulu CEO koltuğu için Arm CEO'su Rene Haas'la temas kurdu.",
+        "Kurul aynı gün CNBC'ye arama firmasının henüz seçilmediğini, hiçbir adayla resmi temas kurulmadığını ve aday spekülasyonunun \"erken\" olduğunu söyledi; bu, FT'nin haberiyle doğrudan…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC (FT aktarımı)",
+          "url": "https://www.cnbc.com/2026/11/13/nvidia-huang-ceo-replacement-search.html"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/2a64f698-46dd-4178-a3f4-4c5f4c0a0926"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Reuters: Amazon, internetteki tüm ürünleri indeksleyen \"World Product Graph\" planlıyor; Amazon belgeyi \"güncelliğini yitirmiş taslak\" diye niteledi",
+      "ozet": [
+        "The Verge'ün Reuters'tan aktardığına göre Amazon'un iç belgesi, Amazon'da satılmayanlar dahil internetteki her ürün için bir veri deposu kurmayı ve bunu kendi sitesinde sunmayı tasarlıyor…",
+        "Belgeye göre Alexa for Shopping'in (eski adıyla Rufus) \"pek çok yanıtı hatalı ya da eksik\" ve pahalı; daha fazla veriyle doğruluğun artması ve daha ucuz modellerin kullanılması umuluyor.",
+        "Amazon Reuters'a yaptığı açıklamada \"güncelliğini yitirmiş taslak belgelerin eksik bir tablo çizdiğini\" ve beyin fırtınası belgesinin \"mevcut planlarımızı yansıtması gerekmediğini\" söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Reuters aktarımı)",
+          "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "CoreWeave, Meta sözleşmeleri teminatlı 4 milyar dolarlık krediyi Morgan Stanley ve MUFG aracılığıyla yaklaşık yüzde 7,5 faizle sendikasyona çıkardı; şirketin teminatsız tahvilleri yakın dönemde yüzde 16'ya yakın getiriyle işlem görmüştü…",
+      "kaynak": "Semafor, 13 Kasım"
+    },
+    {
+      "metin": "Beyaz Saray yapay zeka görev gücü ikinci toplantısında siber tehditleri ve kritik altyapıyı ele aldı; Clayton sektör standartları çalışmasını, Lutnick ve Cairncross NIST'teki yayın öncesi model testlerini anlattı, Nvidia konusu gündeme…",
+      "kaynak": "Semafor, 13 Kasım"
+    },
+    {
+      "metin": "OpenAI Foundation kurul üyesi Paul Christiano Toronto'daki konferansta en hızlı senaryoda yapay zekanın kontrolü ele geçirmesinin \"yazı tura\" olasılığında olduğunu ve 6–12 ay içinde \"anlamlı risk\" bulunduğunu söyledi; nicel bir modeli…",
+      "kaynak": "Ars Technica, 13 Kasım"
+    },
+    {
+      "metin": "The Information'a göre SpaceX'in yapay zeka birimi Grok Imagine video üretim ekibinin büyük bölümünü dağıttı.",
+      "kaynak": "yalnızca başlık/özet; The Information, 13 Kasım"
+    },
+    {
+      "metin": "ElevenLabs, toplantı notu, dikte ve ajan entegrasyonunu birleştiren ElevenAI uygulamasını erken erişimle duyurdu, 90'dan fazla dil destekleniyor.",
+      "kaynak": "TechCrunch, 13 Kasım"
+    },
+    {
+      "metin": "Milltown Partners anketine göre Z kuşağının yüzde 73'ü yapay zeka hakkında kararsız, yüzde 46'sı her gün kullanıyor, yüzde 30'u kullanırken suçluluk hissediyor.",
+      "kaynak": "Semafor, 13 Kasım"
+    }
+  ]
+}

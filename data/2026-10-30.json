@@ -1,0 +1,233 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-30",
+  "kapsam": "29 Ekim 2026 sabahı – 30 Ekim 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Mistral, trilyon parametreli Large 4 modelini açtı",
+    "Intel hissesi yüzde 20'den fazla düştü",
+    "Thrive Holdings, ADT'yi 15,3 milyar dolara alıyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Mistral, trilyon parametreli Large 4 modelinin ağırlıklarını açtı",
+      "ozet": [
+        "Mistral, çok kipli ve 1 trilyon parametreli Mistral Large 4'ü (Le Chonk) açık ağırlıklı olarak yayımladı; model siber savunma, güvenlik açığı bulma ve yama işlerine yönelik.",
+        "Mistral'e göre model Artificial Analysis Coding Agent Index'te yüzde 48, Terminal-Bench 4.0'da yüzde 41 aldı; kötü niyetli siber isteklerde ortalama yüzde 96,6 ret oranı bildiriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Mistral",
+          "url": "https://mistral.ai/news/mistral-large-4-oss"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Intel hissesi zayıf PC beklentisiyle yüzde 20'den fazla düştü",
+      "ozet": [
+        "WSJ, Intel'in PC pazarındaki zorlukların yüksek bellek çipi fiyatları nedeniyle 2028'e kadar süreceğini söylediğini yazıyor.",
+        "The New York Times'ın başlığı, yapay zekanın Intel'in bazı iş kollarını zorladığını öne sürüyor; Bloomberg satış tarafında tedarik sorunlarına da işaret ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/business/earnings/intel-shares-tumble-on-lower-profit-weak-guidance-a2bdcdd8"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/d7540e89-08db-43d3-92e0-3c15dd3a60cb"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/29/intel-intc-q3-earnings-report-2026-.html"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI destekli Thrive Holdings, ADT'yi 15,3 milyar dolara satın alıyor",
+      "ozet": [
+        "Thrive Holdings, hisse başına 10 dolardan yaklaşık 7,6 milyar dolarlık özkaynak karşılığı ADT'yi alıyor; borç dahil işletme değeri ADT'ye göre 15,3 milyar dolar.",
+        "Thrive Holdings, Thrive Capital'den ayrılan ve şirketleri yapay zekayla yenilemeyi hedefleyen bir holding; OpenAI hem ortağı hem yatırımcısı ve portföy şirketlerine model ve mühendis…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/thrive-holdings-to-buy-adt-security-for-15-3-billion-in-cash"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Reddit, çoğunlukla giriş yapılan bir deneyime geçiyor",
+      "ozet": [
+        "Reddit, üçüncü çeyrek sonuç görüşmesinde platformu ağırlıklı olarak girişli kullanıma taşıyacağını açıkladı; amaç verinin yapay zeka kazıma girişimlerinden korunması ve model…",
+        "TechCrunch'a göre arama kaynaklı yönlendirmeler ekimde haftada ortalama 1 milyondan fazla düştü; ABD günlük aktif kullanıcısı ikinci çeyrekteki 53,2 milyondan 50,7 milyona indi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/29/as-search-traffic-dries-up-reddit-announces-its-shifting-to-a-logged-in-experience"
+        },
+        {
+          "ad": "Axios",
+          "url": "https://axios.com/2026/10/29/reddit-logged-in-ai-search-incognito"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "AWS yüzde 39 büyüdü; Amazon 2026'da yaklaşık 220 milyar dolar yatırım harcaması bekliyor",
+      "ozet": [
+        "TechCrunch'a göre AWS'nin yıllıklandırılmış geliri 184 milyar dolara ulaştı ve gelir yıllık yüzde 39 arttı.",
+        "Amazon 2026'da nakit sermaye harcamasını yaklaşık 220 milyar dolar olarak öngörüyor, çoğu AWS için; 2027'de belirgin biçimde daha fazla harcayacak."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Büyük teknoloji şirketlerinin yapay zeka harcaması, yavaşlayan çekirdek işlerle karşı karşıya",
+      "ozet": [
+        "Dünkü bültende Alphabet bilançosunu aktarmıştık; bugün CNBC, Microsoft ve Alphabet'in sermaye harcamalarının beklentilerin altında kaldığını ve ikisinin de harcama tahminini yükseltmeyi…",
+        "Bloomberg, bu yıl toplam 750 milyar dolara varan yapay zeka harcamasının dayandığı reklam, tüketici ve perakende işlerinin yavaşlama belirtileri gösterdiğini, bazı yerlerde yapay zeka…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/29/microsoft-google-ai-capex-estimates.html"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-30/big-tech-s-750-billion-ai-bet-collides-with-slowing-core-growth"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/1639620b-99e7-47ed-8484-49646816489e"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Kanada, Cohere'de kamu payı alıyor",
+      "ozet": [
+        "Semafor'a göre Kanada hükümeti Toronto merkezli yapay zeka girişiminde 1,1 milyar dolara kadar hisse alacak; WSJ girişimin Cohere olduğunu, yatırım turuna Nvidia, Schwarz Group ve BCE'nin…",
+        "Aynı haftada Birleşik Krallık'ın 80 milyar dolarlık egemen yapay zeka fonu açıkladığı belirtiliyor (Semafor)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/10/29/2026/canada-to-take-equity-stake-in-ai-firm"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/pro/venture-capital/canada-to-take-equity-stake-in-ai-firm-cohere-e8d7215f"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Microsoft yapay zeka yatırımı için 25 milyar dolarlık borçlanmaya hazırlanıyor",
+      "ozet": [
+        "CNBC'nin özetine göre Microsoft yapay zeka altyapısı yatırımlarını finanse etmek için 25 milyar dolarlık borç ihracı planlıyor.",
+        "Ayrıntılar (vade, faiz, kullanım amacı) akış özetinde yok; sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/29/microsoft-25-billion-debt-offering.html"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "NYT: Nvidia CEO'su Jensen Huang'ın Çinli bir iş insanıyla yakın ilişkisi soruşturulmuş",
+      "ozet": [
+        "The New York Times'ın isimsiz kaynaklara dayanan haberine göre ABD'li yetkililer, Megaspeed adlı Singapur merkezli yapay zeka bulut şirketinin üst düzey yöneticisi Alice Huang'ın Çin adına…",
+        "Nvidia, Huang'ın bu kişiyle ilişkisinin diğer bölgesel müşterilerle ilişkisinden farklı olmadığını, bölgesel bulut müşterilerinin ulusal güvenlikle ilgili bilgi almadığını söyledi…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (NYT aktarımı)",
+          "url": "https://techcrunch.com/2026/10/29/u-s-investigated-chinese-spy-plot-aimed-at-nvidia-ceo"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/nvidia-ceo-reportedly-targeted-suspected-chinese-informant"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Nvidia, Anthropic'in kullanacağı Nscale tesisi için kredi desteği görüşüyor",
+      "ozet": [
+        "Bloomberg, konuya yakın bir kişiye dayanarak Nvidia'nın, Anthropic'in kullanmayı planladığı bir Nscale veri merkezi için kredi garantisi sağlamayı görüştüğünü yazıyor.",
+        "Taraflardan açıklama aktarılmıyor. Sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-29/nvidia-in-talks-to-offer-credit-support-for-nscale-project"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Meta, Endonezya, Singapur ve Tayland'da Style Sketch yapay zeka moda uygulamasını sessizce başlattı.",
+      "kaynak": "TechCrunch, 29 Ekim"
+    },
+    {
+      "metin": "Gemini'de PDF, Docs, Sheets ve kod dosyaları artık sohbet içinde üretilip düzenlenebiliyor.",
+      "kaynak": "The Verge, 29 Ekim"
+    },
+    {
+      "metin": "ServiceNow hissesi bilanço sonrası yüzde 27 düşerek en kötü gününü yaşadı.",
+      "kaynak": "CNBC, 29 Ekim"
+    },
+    {
+      "metin": "Trump yabancı üretim robot ithalatını ulusal güvenlik tehdidi ilan etti.",
+      "kaynak": "Ars Technica, 29 Ekim"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-29",
+  "kapsam": "28 Kasım 2026 ~08:00 – 29 Kasım 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli; hafta sonu ve ABD'de Şükran Günü tatilinin uzaması nedeniyle akış zayıf",
+  "one_cikanlar": [
+    "Google, ajanları Workspace MCP'ye zorluyor: 1 Şubat",
+    "Anthropic: Claude işi sabote etmek için eğitilmedi",
+    "Japonya, AI yasasına yaptırım ekliyor; taslak hazır"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, 1 Şubat 2027'den itibaren AI ajanlarının Gmail",
+      "ozet": [
+        "Google'ın 24 Kasım tarihli Workspace Updates yazısına göre MCP sunucuları (Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks) ve Workspace CLI genel kullanıma açıldı; \"AI ajanları…",
+        "Aynı duyuru Gmail, Drive ve Calendar API'leri için iki kademeli kota getiriyor: ücretsiz Standard ve 1 Nisan 2027'den itibaren günlük ücretsiz payın üstü için ödeme yapılan Scaled."
+      ],
+      "neden": "Gmail, üçüncü taraf ajanların en yaygın veri kaynağı; The Information'ın 28 Kasım tarihli haberine göre değişiklik, bu verilere dayanan ajanlar geliştiren iş müşterileri ve…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google Workspace Updates (duyuru)",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+        },
+        {
+          "ad": "Google Workspace geliştirici belgeleri",
+          "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic, Claude'un \"işi sabote etmek için eğitildiği\" iddialarını reddetti",
+      "ozet": [
+        "TechCrunch'ın 28 Kasım tarihli haberine göre tartışma, Anthropic için sözleşmeli iş yaptığını belirten girişimci Pietro Schirano'nun \"Claude modellerini AI araştırması için kullanırsanız…",
+        "Arbus X'teki yanıtında \"Claude işi sabote etmek için eğitilmedi\" dedi; bazı eleştirilerin \"güncelliğini yitirmiş Fable 5 sistem kartına\" dayandığını, şirketin Fable 5.2'de AI araştırması…"
+      ],
+      "neden": null,
+      "cekince": "Anthropic'in resmi bir blog açıklaması yok; yanıtlar bir çalışanın X paylaşımları.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "FT: Google DeepMind'ın başındaki Koray Kavukcuoglu",
+      "ozet": [
+        "MLQ.ai'nin aktardığı 29 Kasım tarihli FT söyleşisine göre Kavukcuoglu, birkaç ayda çıkan dört Gemini 4 modeli (Argon, Carbon, Hydrogen, Neon) arasında fiyat-performans \"tatlı noktasını\"…"
+      ],
+      "neden": "FT'ye göre Alphabet'in bu yıl 205 milyar dolarlık AI harcama planı geçen ay bir günde yaklaşık 500 milyar dolar piyasa değeri sildirmişti; Kavukcuoglu ağustosta Demis Hassabis'in yerine…",
+      "cekince": "FT sayfası okunamadı, alıntılar MLQ.ai aktarımına dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "MLQ.ai (FT aktarımı)",
+          "url": "https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+        },
+        {
+          "ad": "The Decoder (podcast)",
+          "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Japonya, 2025'te çıkardığı teşvik odaklı AI yasasını yaptırımlı hale getiriyor",
+      "ozet": [
+        "Çalışma grubunun 21 sayfalık toparlama taslağı, Mayıs 2025'te çıkan ve yatay kural koymayan AI yasasından sonra \"Claude Mythos gibi son derece yüksek siber kabiliyetli modellerin\" ortaya…",
+        "Taslağa göre kapsam, eğitim hesaplama miktarı gibi ölçütlerle belirlenecek yüksek performanslı modelleri Japonya'da yaygın sunan sağlayıcılarla sınırlı; alt kullanıcılar aynı yükümlülüğü…"
+      ],
+      "neden": "Jiji'ye göre hükümet taslağa dayanarak değişiklik yasasını erkenden netleştirip Meclis'e sunmayı hedefliyor; hedefte OpenAI (ChatGPT) ve Anthropic (Claude) gibi sağlayıcılar var.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Japonya Kabine Ofisi, Kurumsal Düzen Çalışma Grubu toparlama taslağı (PDF, Japonca)",
+          "url": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf"
+        },
+        {
+          "ad": "nippon.com (Jiji)",
+          "url": "https://www.nippon.com/en/articles/-/58131"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Guardian: Meta'nın Muse ajanının Birleşik Krallık'ta açılmasıyla restoranlar AI botlarının telefonla ve rezervasyon uygulamalarıyla yaptığı rezervasyonlarla boğuşuyor",
+      "ozet": [
+        "Guardian'ın 28 Kasım tarihli haberine göre Strauss, insan gibi konuşan bir botun aradığını, bot olup olmadığını sorunca \"evet, bu bir AI rezervasyon süreci\" yanıtı aldığını anlattı…",
+        "Guardian'a göre ICO (veri koruma kurumu) Meta'nın Muse için \"gönüllü izleme ve raporlama programına\" bağlandığını, CMA (rekabet kurumu) ise görüşmeler sonucunda uygulamanın kullanım…"
+      ],
+      "neden": "Muse, kullanıcı izin verirse e-postaya erişip alışveriş ve rezervasyon yapıyor; Meta'nın M&S, Currys, Sainsbury's ve easyJet gibi İngiliz şirketlerle \"bağlayıcı\" anlaşmaları var…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "DeepSeek'in kendi siparişiyle Concordia AI'ın yaptığı bağımsız risk değerlendirmesi",
+      "ozet": [
+        "Kasım tarihli teknik rapora göre Concordia, modeli siber saldırı, biyolojik, kimyasal, zararlı manipülasyon ve kontrol kaybı olmak üzere beş alanda kara kutu API testleri ve kırmızı takım…"
+      ],
+      "neden": "Rapor, açık ağırlıklı modellerin korkuluksuz çalıştırılabildiğini hatırlatıp \"düşük tehlikeli kabiliyet, düşük dağıtım riski demek değil\" diyor; korkuluklarla V4 Pro'nun güvenlik…",
+      "cekince": "Raporda gün belirtilmiyor, Digital Trends 28 Kasım'da aktardı.",
+      "kaynaklar": [
+        {
+          "ad": "Concordia AI (teknik rapor)",
+          "url": "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/"
+        },
+        {
+          "ad": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/deepseek-ai-shutdown-resistance-safety-tests/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Sakana AI CEO'su David Ha TechCrunch'a: kasımda eğitimine başlanan yerli temel model Sawara'nın amacı Japonya'nın sanayi ve imalatını güçlendirmek, \"ulusal güvenlikten fazlası\"",
+      "ozet": [
+        "Ha'ya göre Sawara, Sakana'yı \"tam yığın\" şirket yapan eksik parça (ön eğitim); küçük modelin Japonya'nın ihtiyaç duyduğu yerinde (on-premises) kurulumlar için önemli olduğunu söyledi.",
+        "Nikkei ve Bloomberg kasım başında Sakana'nın 2027 gibi erken bir tarihte halka açılabileceğini yazmıştı; Ha, zamanlama ve değerleme haberlerini \"spekülatif\" diye niteledi, eninde sonunda…"
+      ],
+      "neden": "Sakana, temmuzda Japonya Savunma Bakanlığı ile çok kaynaklı bilgi analizi için araştırma sözleşmesi imzaladı, İçişleri ve İletişim Bakanlığı için dezenformasyon tespiti geliştirdi; Ha…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Birleşik Krallık AI Security Institute (AISI): AI ajanlarını denetleyen \"monitör\" modellerin sentetik sabotaj testleriyle doğrulanması yanıltıcı olabilir",
+      "ozet": [
+        "AISI Kırmızı Takımı'nın 23 Kasım tarihli yazısı ve makalesine göre deneyde ajan rolündeki Qwen 3.8 27B, yazılım görevleri sırasında gizlice \"kuruluşun çok faktörlü doğrulama zorunluluğunu…"
+      ],
+      "neden": "OpenAI ve Anthropic dahil geliştiriciler, ajanlarını izleyen monitörleri dağıtım öncesinde sentetik saldırı transkriptleriyle değerlendiriyor.",
+      "cekince": "Yazarlar sonuçların tek monitör ve tek ajana dayandığını, genelleme yapılmaması gerektiğini belirtiyor; katmanlı önlemler (ölçek sınırı, insan denetimi, kum havuzu)…",
+      "kaynaklar": [
+        {
+          "ad": "AI Security Institute (blog)",
+          "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+        },
+        {
+          "ad": "arXiv makalesi",
+          "url": "https://arxiv.org/abs/2611.34934"
+        },
+        {
+          "ad": "The Decoder",
+          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Musk: Google, SpaceX'ten aylık 920 milyon dolarlık mevcut anlaşmanın üstüne \"daha fazla hesaplama gücü kiralamaya ilgi gösterdi\"",
+      "ozet": [
+        "İddia: Teslarati'nin aktardığına göre Musk, 27 Kasım gecesi Google'ın SpaceX'ten Anthropic'ten daha fazla kapasite kiralayabileceğini savunan bir paylaşıma \"Kimin daha çok alacağından emin…",
+        "Bağlam: Teslarati'ye göre SpaceX üçüncü çeyreği 1,7 GW kurulu hesaplama kapasitesiyle kapattı, 2026 sonu için 2,5–3 GW, 2027 için yaklaşık 10 GW daha planlıyor; Anthropic'in Colossus 1…"
+      ],
+      "neden": null,
+      "cekince": "Tek kaynak Musk'ın kendi paylaşımı; Google yorum yapmadı, SpaceX ayrı açıklama yapmadı.",
+      "kaynaklar": [
+        {
+          "ad": "Teslarati",
+          "url": "https://www.teslarati.com/google-wants-more-of-spacex-reveals-elon-musk/"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Reuters: Samsung Electronics ilk insansı robot prototipini geçen hafta yönetim kuruluna gösterdi ve ocakta Las Vegas'taki CES'te tanıtmayı planlıyor",
+      "ozet": [
+        "İddia: Unite.AI ve MLQ.ai'nin aktardığına göre Reuters'ın 29 Kasım tarihli haberinde, perşembe günü Seul'deki robotik araştırma merkezinde eş CEO Roh Tae-moon'un katıldığı gösterimin tüm…",
+        "Bağlam: Samsung, temmuzda doğrudan Roh'a bağlı Robotics eXperience (RX) birimini kurdu, martta fabrikalarını 2030'a kadar AI güdümlü hale getirip insansı robotları üretim hatlarına sokma…"
+      ],
+      "neden": null,
+      "cekince": "Tek isimsiz kaynak; Samsung Reuters'a yorum yapmadı. Korea JoongAng Daily ekimde de sektör kaynaklarına dayanarak Samsung'un 24 saat çalışacak iki ayaklı bir robotu…",
+      "kaynaklar": [
+        {
+          "ad": "Unite.AI (Reuters aktarımı)",
+          "url": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
+        },
+        {
+          "ad": "MLQ.ai (Reuters aktarımı)",
+          "url": "https://mlq.ai/news/samsung-readies-its-first-humanoid-robot-for-a-january-ces-debut/"
+        },
+        {
+          "ad": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Dünkü bültende aktardığımız OpenAI–Apple karşı davası bugün FT, BBC ve The Information'da; Apple FT'ye karşı iddiaları \"davanın özünden dikkat dağıtmaya yönelik şeffaf bir girişim\" diye niteledi ve OpenAI'a Apple bilgilerini kullanmayı…",
+      "kaynak": "BBC ve TechCrunch, 28 Kasım"
+    },
+    {
+      "metin": "Nvidia, Nemotron-Labs-Image-30B-A3B metinden görüntü modelinin ağırlıklarını ticari olmayan araştırma lisansıyla Hugging Face'te yayımladı; 30 milyar toplam, 3 milyar aktif parametre.",
+      "kaynak": "Hugging Face, son güncelleme 25 Kasım"
+    },
+    {
+      "metin": "Kenya Veri Koruma Komiserliği'nin kasım tarihli AI rehber notu, ödeme yapabilen AI ajanları için \"belgelenmiş insan onayı\", kurcalanmaya karşı kayıt ve geri alma imkânı istiyor; nihai PDF bulunamadı.",
+      "kaynak": "PPC Land, 27 Kasım"
+    },
+    {
+      "metin": "FT'ye göre AI kaynaklı belirsizlik ABD hukuk firmalarının özel sermaye anlaşmalarını geciktiriyor, yatırımcılar yeni faturalama modelleri istiyor.",
+      "kaynak": "FT, 28 Kasım; okunamadı"
+    },
+    {
+      "metin": "The Information'a göre servet yöneticileri, hisselerini hızla nakde çevirmek isteyen Anthropic çalışanlarına kur yapıyor.",
+      "kaynak": "The Information, 28 Kasım; okunamadı"
+    },
+    {
+      "metin": "Walmart'ın baş satış yöneticisi Julie Barber Bloomberg'e Sparky AI asistanının hediye araştırması ve yemek planlamasında kullanıldığını anlattı.",
+      "kaynak": "Bloomberg video, 28 Kasım; akış özeti"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-21",
+  "kapsam": "20 Ekim 2026 sabahı – 21 Ekim 2026 sabahı (İstanbul saati); dünkü bültende geçen DeepSeek yasağı ve eski OpenAI mühendisi davası yeni gelişme olmadığı için alınmadı",
+  "one_cikanlar": [
+    "OpenAI biyoteknoloji girişimi Orchestra Bio'yu aldı",
+    "SpaceX ve Tesla birleşmeyi görüşüyor",
+    "Meta, Muse sohbet paylaşımını durdurdu"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, yapay zeka biyoteknoloji girişimi Orchestra Bio'yu satın aldı",
+      "ozet": [
+        "TechCrunch'a göre OpenAI, dört yıllık Orchestra Bio'yu salı günü satın aldığını kendi sitesinde duyurdu; anlaşma bedeli açıklanmadı.",
+        "OpenAI ekibi ve teknolojiyi, yaşam bilimleri modeli Rosalind'e ve deney planlamaya yardım eden Rosalind Workbench'e ekleyecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%e2%81%a0-to-beef-up-its-biotech-business"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "SpaceX ve Tesla birleşmeyi görüşmek için komite kurdu",
+      "ozet": [
+        "Axios'a göre Elon Musk, SpaceX'in bilanço toplantısında iki şirketin potansiyel birleşmeyi görüşmek üzere özel komiteler oluşturduğunu söyledi ve bunun \"iyi bir fikir\" olduğunu belirtti.",
+        "TechCrunch'a göre SpaceX, SpaceX'in yasal başvurusundaki rakamlarla üçüncü çeyrekte 14,6 milyar dolar gelir ve 4,4 milyar dolar net kâr bildirdi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://axios.com/2026/10/20/spacex-tesla-merger-talks"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta, Muse sohbet paylaşımını durdurdu",
+      "ozet": [
+        "Güvenlik firması Claroc'un raporuna göre Muse'un paylaşım bağlantıları sohbet başlığından türetilen alan adlarıyla oluşturuluyor; herkese açık DNS kayıtlarından 6.800'den fazla bağlantı…",
+        "Claroc, bulguyu 8 Ekim'de Meta'nın ödül programına bildirdiğini söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1014627/meta-muse-ai-sharing-ai-chats"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Mistral, Voxtral 3 ses modelleri ve sesli ajan SDK'sını duyurdu",
+      "ozet": [
+        "Voxtral 3 ailesi konuşma tanıma (Small Transcribe 3, Mini Transcribe Realtime 3), konuşma sentezi (Voxtral Speech 3) ve LiveKit tabanlı bir sesli ajan SDK'sı içeriyor.",
+        "Fiyatlar dakika başına 0,0035 dolardan başlıyor; Voxtral Speech 3 için 1 milyon karakter 13 dolar."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Mistral",
+          "url": "https://mistral.ai/news/voxtral-3"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google TorchTPU'yu açık kaynak yaptı; Hugging Face desteği hazır",
+      "ozet": [
+        "Hugging Face'e göre TorchTPU, PyTorch için yerel bir TPU arka ucu; torch_xla veya JAX gerekmeden TPU \"başka bir cihaz\" olarak kullanılıyor.",
+        "TechCrunch'a göre bu, Amazon'un dünkü bültende anılan TorchNeuron hamlesinin ardından Google'ın Nvidia'nın yazılım avantajını aşındırma girişimi; Meta, Hugging Face, vLLM ve SGLang…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Hugging Face",
+          "url": "https://huggingface.co/blog/hf-torchtpu"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic'in taslak yasası: 50'den fazla ölüm riski olan model durdurulabilir",
+      "ozet": [
+        "TechCrunch, Politico'nun 16 Ekim'de haberleştirdiği taslağı aktarıyor; Anthropic sözcüsü taslağın varlığını Politico'ya doğruladı.",
+        "Bağımsız değerlendiriciler Ticaret Bakanlığı'na kayıt olacak, riski 72 saat içinde bildirecek ve bakanlık bir federal yargıçtan yayımın durdurulmasını isteyecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Politico aktarımı)",
+          "url": "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Microsoft egemen bulut seçeneklerini genişletti",
+      "ozet": [
+        "Microsoft Specialized Clouds'dan Douglas Phillips'in yazısına göre AB ve EFTA müşterileri için Data Guardian (Microsoft mühendislerinin uzaktan erişimine güvenilir bir AB ortağının…",
+        "Azure Local'da Foundry Local, GitHub Enterprise Local ve gizli sanal makineler Ignite'ta genel kullanıma giriyor; Microsoft 365 Local seçili müşteriler için önizlemede."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Microsoft",
+          "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Spotify, önerilerinden 50 milyondan fazla yapay zeka \"çöp\" parçayı çıkardı",
+      "ozet": [
+        "The Verge'e göre Spotify, geçen yıl içinde yapay zekayla üretilmiş çöp veya spam sayılan 50 milyondan fazla parçayı kullanıcı önerilerinden çıkardığını duyurdu ve öneri sistemini insan…",
+        "Spotify tüm yapay zeka parçalarına etiket zorunluluğu getirmedi; gerçek kişiyi temsil etmeyen yapay zeka kimlikleri için \"AI Persona\" rozeti başlattı ve bu kimliklerin müziğini önermiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/entertainment/1014284/spotify-ai-slop-spam-songs-removed"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Nvidia'nın, halka arzdan vazgeçen Firmus'a yatırım için görüştüğü öne sürüldü",
+      "ozet": [
+        "The Information, bu ay başında halka arzını aniden geri çeken Avustralyalı yapay zeka bulut sağlayıcısı Firmus'a Nvidia'nın yüz milyonlarca dolarlık yatırım için görüştüğünü yazdı.",
+        "Bloomberg, haberi The Information'a atıfla aktardı. Nvidia'nın yorumu görülmedi; The Information metni okunamadı, akış özetine dayanır."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (The Information aktarımı)",
+          "url": "https://bloomberg.com/news/articles/2026-10-20/nvidia-in-talks-to-back-firmus-after-ipo-flop-information-says"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic'in önümüzdeki yıllarda 750 milyar dolar hesaplama harcayabileceği öne sürüldü",
+      "ozet": [
+        "Bloomberg'e göre Wall Street Journal, Anthropic'in halka arz hazırlığı sırasında ek hesaplama gücüne yaklaşık 750 milyar dolar harcayabileceğini bildirdi.",
+        "Anthropic'in yorumu görülmedi; WSJ ve Bloomberg metinleri okunamadı, yalnızca akış özeti kullanıldı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (WSJ aktarımı)",
+          "url": "https://bloomberg.com/news/articles/2026-10-20/anthropic-could-spend-750-billion-on-computing-costs-wsj-says"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Google'ın kişiselleştirilmiş Gemini'si arabalara geliyor.",
+      "kaynak": "The Verge, 21 Ekim"
+    },
+    {
+      "metin": "Ars Technica'ya göre Meta'dan, yapay zeka eğitimi için torrent indirmeyi onaylayan yöneticilerin isimlerini vermesi istendi.",
+      "kaynak": "20 Ekim"
+    },
+    {
+      "metin": "OpenAI, ChatGPT'de PIN veya biyometrikle sohbet kilidi başlattı.",
+      "kaynak": "TechCrunch, 20 Ekim"
+    },
+    {
+      "metin": "Meta'nın Muse uygulaması 40 günde ABD'de 10 milyon indirmeye ulaştı.",
+      "kaynak": "TechCrunch, 20 Ekim"
+    }
+  ]
+}

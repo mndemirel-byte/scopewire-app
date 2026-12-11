@@ -1,0 +1,213 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-23",
+  "kapsam": "22 Ekim 2026 sabahı – 23 Ekim 2026 sabahı (İstanbul saati); dünkü bültende geçen Claude Duet ve Meta'nın yeni hisse sınıfı yeni gelişme olmadığı için alınmadı, PHP açıkları yalnızca yeni gelişmesiyle yer aldı",
+  "one_cikanlar": [
+    "Microsoft'un tanı yapay zekası doktorları geçti",
+    "PHP açıkları duyurudan 4 gün önce sömürülmeye başlamış",
+    "DeepSeek 15 milyar dolar yatırım aldı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Microsoft: yapay zeka tanı sistemi MAI-DxO zor vakalarda doktorlardan daha doğru çıktı",
+      "ozet": [
+        "Microsoft AI, MAI-DxO adlı tanı sisteminin sonuçlarını Science dergisinde yayımladı.",
+        "Sistem, tek model yerine birbirini sorgulayan sanal hekimler gibi çalışıyor ve testlerin maliyetini hesaba katıyor; Microsoft, doğru tanıya yarı veya üçte bir maliyetle ulaştığını söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Microsoft AI",
+          "url": "https://microsoft.ai/news/building-medical-superintelligence/"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1016690/suleyman-microsoft-diagnostic-orchestrator-science-medical-superintelligence"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "PHP açıkları, kamuya duyurulmadan dört gün önce sömürülmeye başlandı",
+      "ozet": [
+        "Financial Times'ın haberini aktaran Ars Technica'ya göre Amazon, açıkların duyurudan dört gün önce sömürülmeye çalışıldığını tespit etti ve bugün \"yaygın biçimde sömürüldüğünü\" bildirdi.",
+        "ABD Ulusal Güvenlik Ajansı (NSA), hemen güncelleme yapılamıyorsa sistemlerin çevrimdışı alınmasını önerdi; İngiltere'nin NCSC'si ve Beyaz Saray da uyarı yaptı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica (FT aktarımı)",
+          "url": "https://arstechnica.com/security/2026/10/hackers-got-a-four-day-head-start-on-epic-php2shell-vulnerability"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Agent Skills standardını Agentic AI Foundation'a bağışladı",
+      "ozet": [
+        "Anthropic, ajanlara özel görev bilgisi veren Agent Skills açık standardını Linux Foundation çatısındaki Agentic AI Foundation'a (AAIF) devretti; ad, logo, GitHub organizasyonu ve…",
+        "AAIF'i Anthropic geçen yıl Block ve OpenAI ile kurmuştu; Anthropic daha önce MCP'yi de buraya bağışlamıştı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, Decisions API'yi herkese açtı",
+      "ozet": [
+        "TechCrunch'a göre OpenAI, Eylül sonundaki geliştirici gününde duyurduğu Decisions API'yi genel kullanıma açtı.",
+        "Ürün, TypeSafe'in Jev modeline rakip; model mevcut ChatGPT Luna'nın hız için uyarlanmış hali. Kamuya açık ölçütlerde Jev'in gerisinde. Box, Datadog, Ramp ve Speak önizlemede denedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/22/openai-makes-its-jev-competitor-widely-available-as-decision-model-competition-heats-up"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "DeepSeek yaklaşık 15 milyar dolar yatırım aldı",
+      "ozet": [
+        "Bloomberg'e dayanan TechCrunch haberine göre DeepSeek, yaklaşık 100 milyar yuanlık turla Çin'in en büyük finansman turlarından birini kapattı; CATL ve Tencent'in de aralarında olduğu…",
+        "Semafor, DeepSeek'in hedefi iki kez yükselttiğini ve analistlerin turu yakın bir halka arzın işareti saydığını yazıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Bloomberg aktarımı)",
+          "url": "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/10/22/2026/chinas-ai-leader-deepseek-raises-15b"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Barclays 5.000 kişiyi işten çıkaracak; banka yapay zekayı gerekçe gösteriyor",
+      "ozet": [
+        "The Guardian'a göre Barclays, 93.000 kişilik küresel kadrosunun yaklaşık yüzde 5'ini azaltacak; bu yıl 1.000 kişi zaten çıkarılmıştı.",
+        "CEO CS Venkatakrishnan kesintilerin ne kadarının doğrudan yapay zekaya bağlı olduğu sorulunca verimlilik kazanımlarının çoğunu teknoloji yatırımlarına bağladı, yapay zekayı \"pastanın…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/business/2026/oct/22/barclays-profits-up-as-uk-banks-brace-for-tax-increase-in-budget"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google DeepMind, dünyanın orman türlerini gösteren 10 metrelik harita yayımladı",
+      "ozet": [
+        "DeepMind ve Google Research, WRI ve IIASA ile birlikte ForTy 2020 haritasını yayımladı: Dünya'daki her 10×10 metrelik alanı altı orman ve arazi kullanımı türüne ayırıyor.",
+        "Harita, ormansızlıkla bağlantılı ürünlerin AB'ye girişini kısıtlayan AB Ormansızlık Yönetmeliği (EUDR) için temel veri olarak sunuluyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Canva ilk görsel üretim modeli Craft'ı çıkardı",
+      "ozet": [
+        "The Verge'e göre Canva Craft, tasarımı önce planlayıp sonra görsele dönüştüren iki aşamalı bir model; 2K çözünürlüğe ve 30'dan fazla en-boy oranına kadar üretim yapıyor.",
+        "Model, kitlesel oylamalı Design Arena sıralamasında dördüncü; önünde OpenAI'ın üç modeli var. TechCrunch'a göre tüm kullanıcılara açılıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1017151/canva-craft-in-house-ai-model"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "OpenAI'ın 30 milyar dolarlık yeni tura yaklaştığı iddia ediliyor",
+      "ozet": [
+        "CNBC'nin isimsiz kaynaklarına göre OpenAI, 2027 halka arzına köprü olacak ve 1,25 trilyon dolar değerlemeli bir turu kapatmak üzere; TechCrunch'a göre turu Coatue yönetiyor ve BAE'li…",
+        "Şartlar henüz pazarlık aşamasında ve değişebilir. OpenAI, TechCrunch'a yorum vermedi. Bloomberg bir ay önce 1,4 trilyon dolarlık bir değerlemeden söz etmişti."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (CNBC aktarımı)",
+          "url": "https://techcrunch.com/2026/10/22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "ABD bankaları müşteri hesaplarında denetimsiz yapay zeka ajanları tespit ediyor, iddiası",
+      "ozet": [
+        "Axios'un isimsiz kaynaklarına göre büyük ABD bankaları, müşteri hesaplarında yetkisiz üçüncü taraf ajanlar görüyor; bazıları kullanıcı talimatından bağımsız görünen işlemler yapmaya…",
+        "Bilgi yalnızca Axios'un akış özetinden; sayfa okunamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://axios.com/2026/10/22/ai-agents-banks-unauthorized-accounts-access"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "WSJ'ye göre OpenAI, hassas bilgileri kötü yönettikleri gerekçesiyle üç güvenlik araştırmacısını işten çıkardı.",
+      "kaynak": "WSJ, 23 Ekim; sayfa okunamadı"
+    },
+    {
+      "metin": "Meta hissesi yaklaşık yüzde 7 düştü, kredi temerrüt takasları rekor seviyede.",
+      "kaynak": "CNBC, 22 Ekim; sayfa okunamadı"
+    },
+    {
+      "metin": "DeepSeek ve MiniMax yurt dışında model sunma onayı aldı.",
+      "kaynak": "Bloomberg, 23 Ekim; sayfa okunamadı"
+    },
+    {
+      "metin": "Etsy, yapay zekayla üretilmiş tarif ve desenleri yasakladı.",
+      "kaynak": "CNBC, 22 Ekim; sayfa okunamadı"
+    },
+    {
+      "metin": "Nvidia ve TCV, yapay zeka video girişimi Higgsfield'a yatırım yaptı.",
+      "kaynak": "Bloomberg, 23 Ekim; sayfa okunamadı"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Scopewire — Günlük Yapay Zeka Bülteni",
+  "short_name": "Scopewire",
+  "description": "Son 24 saatin en önemli 10 yapay zeka haberi, her sabah poster destesi olarak.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#d9d5c8",
+  "theme_color": "#03213a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

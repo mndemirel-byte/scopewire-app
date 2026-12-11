@@ -1,0 +1,205 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-04",
+  "kapsam": "3 Kasım 2026 sabahı – 4 Kasım 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Google, yapay zekasız okullarda Arama'yı kapatıyor",
+    "Binance soygununda sahte iş görüşmesi kullanıldı",
+    "AMD veri merkezi gelirini neredeyse ikiye katladı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Google, yapay zekayı reddeden okullarda Arama'yı tümüyle kapatıyor",
+      "ozet": [
+        "Google'ın eğitim güncellemesine göre Gemini, Gemini Notebook, Gemini in Classroom ve Google Search, yöneticiler açıkça etkinleştirmedikçe K-12 öğrenci hesaplarında kapalı olacak.",
+        "Yapay zeka özellikleri Arama'dan ayrı kapatılamıyor. Google'ın eğitimden sorumlu başkan yardımcısı Chris Phillips, New York Times'a \"Arama ve yapay zeka derinlemesine entegre\" dedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1025411/google-turn-off-search-ai-features"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Binance: Soygun sahte iş görüşmesi, kötü amaçlı yazılım ve iç yapay zeka aracıyla yapıldı",
+      "ozet": [
+        "The Guardian'a göre Binance'in salı günü yayımladığı güncelleme, 6,34 milyar dolarlık soygunun haziranda bir mühendisin yanlışlıkla indirdiği kötü amaçlı yazılımla başladığını söylüyor.",
+        "Saldırgan 20 Ekim'de ele geçirilen bilgisayarı ve şirketin iç yapay zeka aracını kullanarak iki cüzdan geliştiricisinin sistemini kontrol etti; 29 Ekim'de saldırıyı başlattı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/business/2026/nov/03/hackers-63bn-binance-heist-malware-bogus-job-interviews-cryptocurrency"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "AMD, yapay zeka çiplerinin etkisiyle beklentileri aştı",
+      "ozet": [
+        "CNBC'nin akış özetine göre AMD üçüncü çeyrekte beklentilerin üzerinde sonuç açıkladı; hisse yüzde 8 yükseldi ve veri merkezi geliri neredeyse ikiye katlandı.",
+        "Sonuç, yapay zeka çiplerinde Nvidia'nın rakibi olan şirkete talebin sürdüğüne işaret ediyor. Ayrıntılı rakamlar okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/11/03/amd-amd-q3-earnings-report-2026-.html"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Apple, Siri AI'ı üçüncü taraf uygulamalara açıyor",
+      "ozet": [
+        "The Verge'e göre iOS 27.3 güncellemesiyle geliştiriciler Siri AI'ın yeni özelliklerini \"tüm uygulamalara\" entegre edebiliyor.",
+        "Güncelleme Geliştirici Önizlemesi olarak çıkıyor ve geliştiricilerin birden çok işi tek eyleme bağlayan \"app skills\" oluşturmasına izin veriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1025694/apple-siri-ai-third-party-apps"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Oracle, Tencent ile 7 milyar dolarlık yapay zeka anlaşmasını iptal etti",
+      "ozet": [
+        "Financial Times'ın başlığına göre Oracle, Trump yönetiminin baskısı altında Tencent'e çip kiralama anlaşmasından çekildi. Bloomberg, haberi FT'ye atıfla aktardı.",
+        "Haber, Çinli teknoloji şirketleriyle çalışan ABD yapay zeka altyapı gruplarının artan gerginliğini gösteriyor. Metin okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (FT aktarımı)",
+          "url": "https://bloomberg.com/news/articles/2026-11-04/oracle-scraps-7-billion-deal-to-lease-chips-to-tencent-ft-says"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Canva çalışanlarının yüzde 22'sini etkileyen yeniden yapılanma açıkladı",
+      "ozet": [
+        "The Guardian'a göre Canva 1.271 kişiyi etkileyen bir yeniden yapılanmaya gidiyor: roller değişecek, bazı çalışanlar merkezlere taşınacak, bir kısmı işten çıkarılacak.",
+        "Guardian, yazılım şirketlerinin hem ucuz yapay zeka rakiplerine karşı rekabet ettiğini hem de kendi ürünlerine yapay zeka eklediğini not ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/australia-news/2026/nov/04/canva-layoffs-job-cuts-restructure"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic, yapay zeka modelinin kimliğini kanıtlayan FlashProve sistemini duyurdu",
+      "ozet": [
+        "TechCrunch'a göre Anthropic, bir çıktıyı hangi modelin ürettiğini kriptografik olarak doğrulayan açık kaynaklı FlashProve üzerinde çalışıyor.",
+        "Sistem, bir şirketin gizlice daha ucuz bir modele geçmesini engelleyebilir."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Nvidia'nın bulut müşterilerine Çin işini azaltmalarını söylediği bildiriliyor",
+      "ozet": [
+        "The Information, Nvidia'nın bazı bulut müşterilerine Çinli şirketlere bağımlılığı azaltmalarını söylediğini \"konuya yakın üç kişiye\" dayandırarak yazıyor.",
+        "İsimsiz kaynaklara dayanıyor; resmi teyit yok. Nvidia'nın yorum yapıp yapmadığı akış özetinde görünmüyor (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/nvidia-tells-cloud-clients-take-less-china-business"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic yatırımcılarının halka arzda 1,5 trilyon dolara yakın temkinli değerleme istediği bildiriliyor",
+      "ozet": [
+        "WSJ'nin akış özetine göre halka arza katılmayı planlayan kurumsal yatırımcılar, teknoloji hisselerindeki satışın ardından temkinli bir değerleme istiyor.",
+        "Haber yatırımcı kaynaklarına dayanıyor; Anthropic'ten resmi teyit yok. Metin okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/finance/stocks/anthropic-investors-push-for-cautious-valuation-closer-to-1-5-trillion-2f2df9cf"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic'in yatırımcılara Claude'un çip tasarımında zaman kazandırdığını söylediği bildiriliyor",
+      "ozet": [
+        "The Information'a göre Anthropic, halka arz öncesi yatırımcılara kendi yapay zeka çiplerinin tasarımında Claude modellerini kullandığını ve mühendislik süresini kısalttığını anlattı.",
+        "Bilgi isimsiz kaynaklara ve yatırımcı sunumlarına dayanıyor; resmi teyit yok. Sayfa okunamadı (akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/articles/anthropic-touts-claudes-chip-design-skills-ipo-investors"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Fal, 16 milyar dolar değerlemeyle 1,3 milyar dolar topladı.",
+      "kaynak": "TechCrunch, 3 Kasım"
+    },
+    {
+      "metin": "Meta 20–25 milyar dolarlık tahvil satışı planlıyor.",
+      "kaynak": "CNBC, 3 Kasım"
+    },
+    {
+      "metin": "Ukrayna saldırıları sonrası Rusya veri merkezlerini yer altına taşımayı planlıyor.",
+      "kaynak": "Ars Technica, 3 Kasım"
+    },
+    {
+      "metin": "Veri merkezleri güç beklerken eski jet motorlarına yöneliyor.",
+      "kaynak": "TechCrunch, 3 Kasım"
+    },
+    {
+      "metin": "CPS savcısı yüksek mahkemede yapay zekanın uydurduğu bir davaya atıf yaptı.",
+      "kaynak": "The Guardian, 3 Kasım"
+    }
+  ]
+}

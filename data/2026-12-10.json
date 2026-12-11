@@ -1,0 +1,275 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-10",
+  "kapsam": "8 Aralık 2026 ~20:40 – 10 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Nvidia geciken raporunda maddi ceza riskini açıkladı",
+    "Nscale, Anthropic veri merkezi inşaatını durdurdu",
+    "Açık ağırlıklı Kimi, siber testte Mythos 5'i yakaladı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nvidia geciken çeyrek raporunu sundu: ihracat ihlalleri için maddi ceza uyarısı yaptı, Jensen Huang'ın maaşını 1 dolara indirdi",
+      "ozet": [
+        "10-Q'da 11 risk başlığı var; önceki çeyrekte üç başlık vardı.",
+        "Bir müşteriye yapılan Tayvan teslimatları inceleniyor; ihracat cezalarının maddi olabileceği belirtildi.",
+        "Megaspeed ile ilgili büyük jüri celbi Aralık 2025'te alındı; ilk kez açıklandı.",
+        "Huang'ın taban maaşı 2028 mali yılı sonuna kadar 1 dolar; prim ve yeni hisse ödülü yok."
+      ],
+      "neden": "İhracat kontrolü riskleri ve yönetim ücretindeki değişiklik, şirketin uyum ve yönetişim durumunu gösteriyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nscale, Anthropic için yaptığı veri merkezinin inşaatını durdurdu ve 1,65 milyar dolarlık Anyscale satın almasından vazgeçti",
+      "ozet": [
+        "Batı Virginia'daki 45 milyar dolarlık Anthropic veri merkezi projesinin inşaatı duruyor.",
+        "Duraklama, şirket bu proje için finansman ararken geldi.",
+        "Nvidia ile kurulan kredi güvencesinde gecikme yaşandı; halka arz ertelendi.",
+        "Nscale ve Anyscale, satın almanın iptalini çarşamba günü birlikte duyurdu."
+      ],
+      "neden": "Altyapı finansmanındaki baskı ve büyük bir projenin durması, sektörün sermaye ihtiyacına dair işaret veriyor.",
+      "cekince": "Makale metinleri okunamadı; yalnızca Bloomberg, FT ve The Information akış özetleri kullanıldı.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/nscale-calls-anyscale-acquisition"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI, ChatGPT'ye şiddet riski taşıyan konuşmalar için uyarı, sohbeti sonlandırma ve 24 saatlik hesap duraklatma ekledi",
+      "ozet": [
+        "Önce sohbet içi uyarı, ardından konuşmanın kapatılması, davranış sürerse 24 saatlik duraklatma uygulanıyor.",
+        "Bağlı genç hesaplarında ebeveynlere bildirim gidebiliyor.",
+        "Korumaların açık olduğu hesaplar yüzde 43 daha az riskli mesaj gönderdi.",
+        "Önlemler Moonshot ile geliştirildi ve kademeli olarak açılıyor."
+      ],
+      "neden": "Hesap kapatmayı gerektirmeyen durumlarda da erken müdahale yapılıyor; güvenlik politikasında yeni bir eşik.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Workspace'e Gemini ajanını ve kendi e-posta hesabı olan mini ajanları getirdi",
+      "ozet": [
+        "Gemini ajanı Gmail, Chat, Docs, Sheets ve Slides içinde çok adımlı işleri yürütüyor.",
+        "MCP üzerinden Jira, Microsoft 365, Salesforce ve Slack gibi araçlara bağlanıyor.",
+        "Mini ajanlar kendi Workspace hesabı, e-posta adresi, Drive alanı ve takvimiyle çalışıyor.",
+        "Kurumsal hesaplarda ekip minisi oluşturma varsayılan olarak kapalı."
+      ],
+      "neden": "Rol odaklı ajanlar, kurumsal iş akışlarında doğrudan bir çalışan hesabı gibi davranmaya yaklaşıyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google Workspace",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "İngiltere AI Security Institute: açık ağırlıklı Kimi K3.1 Pro, siber saldırı testlerinde Claude Mythos 5 ile aynı düzeyde",
+      "ozet": [
+        "Kimi K3.1 Pro, bu düzeye ulaşan ilk açık ağırlıklı model oldu.",
+        "Küçük kurumsal ağ simülasyonunu 10 denemenin 3'ünde baştan sona ele geçirdi; Mythos 5 ise 2'sinde.",
+        "Kimi hiçbir siber görevi reddetmedi; başarılı denemeler ortalama 42 dolara mal oldu.",
+        "Kurum, Haziran 2026'nın sınır yeteneklerinin artık açık biçimde erişilebilir olduğunu yazdı."
+      ],
+      "neden": "Açık ağırlıklı modellerde güvenlik önlemleri kaldırılabiliyor ve model geri çağrılamıyor.",
+      "cekince": "İki model de en zor ortamı tamamlayamadı; GPT-6 Astra başardı. Ortamlarda aktif savunucu yok, deneme sayısı az.",
+      "kaynaklar": [
+        {
+          "ad": "AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "İngiltere rekabet kurumu, rakip AI ajanlarını WhatsApp'tan uzak tuttuğu gerekçesiyle Meta hakkında soruşturma açtı",
+      "ozet": [
+        "CMA, üçüncü taraf AI ajanlarının WhatsApp'ta kullanıcılara ulaşmasının engellenip engellenmediğini inceliyor.",
+        "Meta, kendi ajanı Muse'u İngiltere'de 23 Kasım'da WhatsApp'a belirgin biçimde yerleştirmişti.",
+        "CMA, geçici tedbir uygulamaya eğilimli olduğunu bildirdi.",
+        "İhlal konusunda henüz karar yok; önce Meta'nın savunması alınacak."
+      ],
+      "neden": "Platform sahibinin kendi ajanını öne çıkarması, rakiplerin erişimi açısından rekabet hukuku incelemesine konu oluyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CMA (GOV.UK)",
+          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Senatör Hawley, AI veri merkezlerine bir yıllık moratoryum getiren yasa tasarısını sundu",
+      "ozet": [
+        "Tasarı, beş koşulu karşılamayan yeni AI veri merkezi inşaatlarını ve yükseltmeleri bir yıl durduruyor.",
+        "Koşullar arasında elektrik ve su maliyetlerinin veri merkezince karşılanması ve halk katılımı var.",
+        "Hawley, moratoryum çağrısı yapan ilk Cumhuriyetçi senatör olarak tanımlanıyor.",
+        "Kasım'daki 47 yerel oylamadan yalnızca biri veri merkezi yapımı lehine sonuçlandı."
+      ],
+      "neden": "Veri merkezlerine yönelik yerel tepki, Cumhuriyetçi tabanda da siyasi bir konu haline geliyor.",
+      "cekince": "Demokrat Temsilci Scott Peters moratoryum önerilerini tembelce buldu; Kongre'nin sektörle çalışmasını istedi.",
+      "kaynaklar": [
+        {
+          "ad": "Senatör Hawley",
+          "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/09/2026/democrat-criticizes-data-center-moratoriums-as-lazy"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "OpenAI, ChatGPT ve Codex sorgularının elektrik ve su tüketimini ilk kez ayrıntılı olarak yayımladı",
+      "ozet": [
+        "Temmuz 2026 verisine göre medyan sorgu 0,33 Wh elektrik ve 0,002 mL veri merkezi suyu harcıyor.",
+        "Ortalama sorgu 2,9 Wh ve 0,97 mL; farkı az sayıdaki uzun ve yoğun işler yaratıyor.",
+        "Elektrik üretimi için harcanan su ABD tesislerinde ortalama 11 mL.",
+        "Mart–Temmuz arasında sorgu başına elektrik yüzde 27, veri merkezi suyu yüzde 49 azaldı."
+      ],
+      "neden": "Su ve enerji kullanımı veri merkezlerine tepkinin başlıca gerekçesi; ilk ayrıntılı veri bu tartışmayı etkileyebilir.",
+      "cekince": "Çalışma çıkarım kapasitesinin yaklaşık dörtte birini kapsıyor; eğitim, API, inşaat ve çip üretimi hesapta yok.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        },
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "AP ve Washington Post: AI destekli saldırılar en az 17 ABD eyaletinin işsizlik sigortası sistemini hedef aldı",
+      "ozet": [
+        "Saldırılar cuma günü başladı ve en az yedi eyalet portalını kapattı.",
+        "Ölmüş kişiler adına başvurularda ve e-posta ile banka bilgisi değişikliklerinde artış görüldü.",
+        "AP, çarşamba akşamı dokuz eyalette sitelerin kapalı olduğunu saptadı; saldırılarla ilişkisi belli değil."
+      ],
+      "neden": "Kamu hizmeti sistemlerine yönelik AI destekli saldırılar dolandırıcılık ve kimlik hırsızlığı riskini büyütebilir.",
+      "cekince": "Bilgi, açıklama yetkisi olmayan bir eyalet yetkilisine dayanıyor; resmi teyit yok, saldırganlar bilinmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian (AP ve Washington Post aktarımı)",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Savunma bütçesi tasarısındaki yeni metin, Çinli şirketlerin ABD'deki işlem gücüne uzaktan erişimini kısıtlayabilir",
+      "ozet": [
+        "Yıl sonu savunma tasarısına eklenen metin, uzaktan işlem gücü erişimini ağır biçimde kısıtlayabilir.",
+        "Semafor'a göre metin, AI çiplerinin Çin'e akışını hedefleyen üç ihracat kontrolü düzenlemesi içeriyor.",
+        "Metin henüz yasalaşmadı; kapsamı resmi olarak teyit edilmedi."
+      ],
+      "neden": "Uzaktan erişim kısıtı, ihracat kontrollerinin fiziksel çip sevkiyatının ötesine geçebileceğini gösteriyor.",
+      "cekince": "Yorum isimsiz bir Kongre çalışanına dayanıyor; senatörler salı gecesi rakip bir metin yayımladı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/export-control-bill-restrict-chinese-remote-access-u-s-based-compute"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Senatör Elizabeth Warren, insanları riske atan AI'ı piyasaya süren yöneticiler için hapis cezası ve kendini geliştiren sınır modellere yasak önerdi.",
+      "kaynak": "The Guardian, 9 Aralık"
+    },
+    {
+      "metin": "Spotify, çalışanlarının yüzde 5'ini (yaklaşık 400 kişi) işten çıkarıyor.",
+      "kaynak": "The Guardian, 9 Aralık"
+    },
+    {
+      "metin": "Broadcom'un AI çip geliri yüzde 245 artışla 22,3 milyar dolara çıktı.",
+      "kaynak": "The Information, 9 Aralık"
+    },
+    {
+      "metin": "Kongre'deki Demokratlar AI için özel bir ortak komite kurmayı planlıyor.",
+      "kaynak": "Bloomberg, 10 Aralık"
+    },
+    {
+      "metin": "AI ile ilaç keşfi girişimi Valkai, B serisi turda 1,5 milyar dolar değerlemeye ulaştı.",
+      "kaynak": "TechCrunch, 9 Aralık"
+    }
+  ]
+}

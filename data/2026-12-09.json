@@ -1,0 +1,254 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-09",
+  "kapsam": "7 Aralık 2026 ~20:40 – 9 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "New York Times, Grok nedeniyle SpaceX'e dava açtı",
+    "ABD, Megaspeed adına çip kaçırma iddianamesi açtı",
+    "Anthropic, Claude ile şifre kırmayı yasakladı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "New York Times, Grok'un haberlerini izinsiz kopyaladığı iddiasıyla SpaceX'in yapay zeka birimine telif davası açtı",
+      "ozet": [
+        "Dilekçe, Kaliforniya Kuzey Bölgesi mahkemesinde SpaceX Super Intelligence LLC'ye (eski xAI) karşı sunuldu.",
+        "İddiaya göre Grok, Times içerikleriyle eğitildi ve yanıtlarında makaleleri gerçek zamanlı kopyalıyor.",
+        "Times, Amazon ile lisans anlaşmasını AI'a karşı olmadığının kanıtı olarak gösterdi."
+      ],
+      "neden": "Times tazminatın yanında ilgili modellerin ve eğitim setlerinin imhasını istiyor.",
+      "cekince": "İddialar henüz mahkemede sınanmadı; kaynak, davacının kendi dilekçesi.",
+      "kaynaklar": [
+        {
+          "ad": "NYT dava dilekçesi (PDF)",
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NYT-v-SpaceXSI-Complaint-12-8-26.pdf"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "ABD Adalet Bakanlığı, Nvidia çipli sunucuları Megaspeed adına Çin'e kaçırmakla suçlanan Çinli yönetici hakkındaki iddianameyi açıkladı",
+      "ozet": [
+        "Ek iddianame, Shuwei Sam Shao'yu Super Micro'nun kurucu ortağı Liaw ve Chang ile birlikte suçluyor.",
+        "Liaw yargılanmayı bekliyor; Shao ve Chang firari.",
+        "Savcılığa göre Shao siparişleri gizlemek için kendi şirketlerini paravan olarak kullandı.",
+        "İddianame Nvidia veya Megaspeed çalışanlarını suçlamıyor."
+      ],
+      "neden": "İddia, yarı iletken tedarik zincirindeki denetim açıklarını gündeme getiriyor.",
+      "cekince": "Jensen Huang, Megaspeed'in Çin'e çip aktarmadığına inandığını Kongre'ye söylemişti.",
+      "kaynaklar": [
+        {
+          "ad": "ABD Adalet Bakanlığı (SDNY)",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Claude'un yaygın şifreleme sistemlerini kırmaya yönelik araştırmalarda kullanılmasını yasakladı",
+      "ozet": [
+        "8 Aralık güncellemesi, yaygın kriptografiyi kırmanın yeni yollarını geliştirmeyi yasakladı.",
+        "Önlemler Claude Opus 5.5, Fable 5.2 ve Mythos 5.2'de devrede ve tüm müşterilere uygulanıyor.",
+        "Anthropic, Opus oturumlarının binde altısından azının etkilenmesini bekliyor.",
+        "Uygulamaya şifreleme eklemek veya kod hatası bulmak kapsam dışında."
+      ],
+      "neden": "Kısıtlama, kriptografiyle kesişen meşru matematik çalışmalarını da engelleyebilir.",
+      "cekince": "NYT'ye göre Anthropic ve OpenAI bir açık buldu; Anthropic habere yorum yapmadı.",
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Microsoft Başkanı Brad Smith, Kongre'yi 2027'nin ilk yarısında AI güvenlik yasası çıkarmaya çağırdı",
+      "ozet": [
+        "Smith, tehlikeli yeteneklere yasal sınır ve sınır modeller için yayın öncesi devlet değerlendirmesi önerdi.",
+        "Öneriler arasında yayını durdurma yetkisi ve bulut sağlayıcıları için müşteriyi tanıma yükümlülüğü var.",
+        "Yazı, ajanların insanların anlamadığı ‘neuralese’ dilinde iletişim kurduğunu belirtiyor."
+      ],
+      "neden": "OpenAI ve Anthropic'in büyük yatırımcılarından birinin düzenleme çağrısı yapması dikkat çekiyor.",
+      "cekince": "Çağrı, Demokratların Kongre'de çoğunluğu devralmasından önce geliyor.",
+      "kaynaklar": [
+        {
+          "ad": "Microsoft",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google, nesne düzeyinde düzenleme ve şeffaf arka plan desteğiyle Nano Banana 3 görüntü modelini yayımladı",
+      "ozet": [
+        "Model, görüntüdeki nesneleri tek tek tanıyıp yalnızca seçilen öğeyi değiştirebiliyor.",
+        "Şeffaf arka planlı görsel üretebiliyor ve kaydedilen özel stilleri uygulayabiliyor.",
+        "Gemini uygulamasında ve Google Arama'da 18 yaş üstü kullanıcılara açıldı.",
+        "Çıktılar görünmez SynthID filigranı ve C2PA içerik kimlik bilgisi taşıyor."
+      ],
+      "neden": "Katmanlı düzenleme ve SVG dışa aktarımıyla model, profesyonel görüntü düzenleme pazarını hedefliyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI, dört boyutlu düzgün Poincaré sanısını çürüttüğünü öne sürdü; sonuç henüz bağımsız olarak doğrulanmadı",
+      "ozet": [
+        "177 sayfalık makale, dört boyutlu kürenin sonsuz sayıda egzotik biçimi olduğunu savunuyor.",
+        "GitHub deposundaki özet aynı iddiayı taşıyor; yazar olarak yalnızca OpenAI görünüyor.",
+        "Hamburg Üniversitesi'nden Paul Wedrich, ayrıntılara yeni baktıklarını Nature'a söyledi."
+      ],
+      "neden": "Sanı, topolojinin yüz yılı aşkın süredir açık kalan sorularından biri.",
+      "cekince": "Makalenin tamamı okunamadı, yalnızca depo özeti incelendi; bağımsız doğrulama yok.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough"
+        },
+        {
+          "ad": "OpenAI (GitHub)",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Samsung, veri merkezi soğutma şirketi Modexus'u yaklaşık 14,5 milyar dolara satın almak için anlaştı",
+      "ozet": [
+        "Samsung, Modexus Solutions'ı yaklaşık 14,5 milyar dolarlık özsermaye değeriyle almayı kabul etti.",
+        "Anlaşma, Samsung'un AI veri merkezi altyapısındaki payını bellek çiplerinin ötesine taşıyor.",
+        "Bu, bir Güney Kore şirketinin yurt dışındaki en büyük satın alması."
+      ],
+      "neden": "Samsung bellek dışına çıkarak soğutma gibi veri merkezi bileşenlerine yöneliyor.",
+      "cekince": "Yalnızca Bloomberg akış özetine dayanıldı; resmi duyuruya erişilemedi, kapanış koşulları belirsiz.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Canva, işten çıkarmaların ardından kendi modelleriyle çalışan AI asistanı Cora'yı duyurdu",
+      "ozet": [
+        "Cora poster, web sitesi, tablo ve sunum üretebiliyor; Canva'nın kendi görüntü ve tasarım modelleriyle çalışıyor.",
+        "Şirket, bu yaklaşımın AI maliyetlerini yüzde 90 azaltacağını söylüyor.",
+        "Cora bu hafta ücretsiz ve ücretli planlarda açılıyor."
+      ],
+      "neden": "Canva, maliyet baskısı ve genel amaçlı sohbet botlarının rekabeti altında kendi modellerine yöneliyor.",
+      "cekince": "Maliyet düşüşü iddiası şirketin kendi açıklaması; bağımsız doğrulama yok.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "NYT: Megaspeed'de birden fazla kişi Çin'in istihbarat kurumuyla temas halindeydi; iddia ABD istihbaratına dayanıyor, resmi teyit yok",
+      "ozet": [
+        "ABD istihbaratına göre Megaspeed'deki birden fazla kişi Çin Devlet Güvenlik Bakanlığı ile temastaydı.",
+        "Gazete bunu, bilinenden daha derin bir ilişkinin işareti olarak değerlendiriyor.",
+        "Haber, Adalet Bakanlığı'nın Megaspeed iddianamesiyle aynı gün yayımlandı."
+      ],
+      "neden": "Olası bir devlet bağlantısı, çip ihracat denetimleri ve Nvidia'nın itibarı tartışmasını derinleştirebilir.",
+      "cekince": "Makale metni okunamadı; Jensen Huang ve Çin hükümeti iddiaları reddediyor.",
+      "kaynaklar": [
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/08/2026/us-charges-chinese-executive-with-conspiring-to-divert-nvidia-chips"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: OpenAI'ın eski operasyon direktörü Brad Lightcap, yeni girişimi için 1,3 milyar dolar değerlemeyle yatırım görüşüyor",
+      "ozet": [
+        "Lightcap'in Exponential Technologies adlı şirketi için yaklaşık 300 milyon dolar toplamayı görüştüğü bildiriliyor.",
+        "Turun Thrive Capital tarafından yönetilmesi bekleniyor.",
+        "Şirketin ne geliştirdiği akış özetinde yer almıyor."
+      ],
+      "neden": "Eski bir OpenAI yöneticisinin girişimine yüksek değerleme, AI girişim yatırımlarındaki ilgiyi gösteriyor.",
+      "cekince": "Haber isimsiz kaynaklara dayanıyor; makale metni okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "OpenAI, Codex ile bulunan ve Exchange ile SharePoint'i etkileyen NemesIIS .NET açığının yamasında Microsoft ile nasıl eşgüdüm kurduğunu anlattı.",
+      "kaynak": "OpenAI, 8 Aralık"
+    },
+    {
+      "metin": "Tumbler Ridge davasında güncellenen dilekçeye göre ChatGPT, saldırganla yaklaşık 29.000 mesaj alışverişi yaptı.",
+      "kaynak": "The Guardian, 8 Aralık"
+    },
+    {
+      "metin": "ByteDance CEO'su Liang Rubo, şirketin AI birimi Seed'in yönetimini doğrudan üstlendi.",
+      "kaynak": "The Information, 8 Aralık"
+    },
+    {
+      "metin": "Niantic Spatial, fotoğraf ve sensör verisinden güncel 3B harita çıkaran Vega modelini tanıttı.",
+      "kaynak": "MIT Technology Review, 8 Aralık"
+    },
+    {
+      "metin": "Bank Policy Institute, müşteri hesaplarına erişen AI ajanları için sorumluluk ve erişim ilkeleri yayımladı.",
+      "kaynak": "Semafor, 8 Aralık"
+    }
+  ]
+}

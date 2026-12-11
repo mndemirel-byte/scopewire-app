@@ -1,0 +1,215 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-12",
+  "kapsam": "11 Ekim 2026 sabahı – 12 Ekim 2026 sabahı (İstanbul saati); gelişmesi süren haberlerde önceki tarihler ayrıca belirtilmiştir",
+  "one_cikanlar": [
+    "Smith: Yapay zekâ süt kadar denetlenmiyor",
+    "İngiltere AI şirketlerinden güvenlik istiyor",
+    "Amazon, Decart için 7 milyar dolar görüşüyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Microsoft Başkanı Brad Smith: Yapay zekâ çamaşır makinesinden ve sütten daha az denetleniyor",
+      "ozet": [
+        "Smith, BBC'ye verdiği röportajda küresel güvenlik kuralları çağrısı yaptı.",
+        "\"Şu an çamaşır makineniz yapay zekâdan daha fazla güvenlik kuralına tabi. Marketteki her süt kutusu güvenlik kurallarına ve denetime tabi\" dedi.",
+        "Smith, \"acil fren\" (kill switch) gerektiğini de belirtti; Nadella'nın dünkü açıklamasıyla aynı çizgide."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/c6rmy7zmvx3lo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "İngiltere yapay zekâ bakanı: Ülke güvenliği yalnızca teknoloji şirketlerine bırakamaz",
+      "ozet": [
+        "Kanishka Narayan'ın bugün yapacağı konuşmada, en gelişmiş sistemleri geliştiren şirketlerden güvenlik çabalarını artırmaları istenecek ve İngiltere'nin siber savunmasının güçlendirileceği…",
+        "AI Security Institute'un eski baş bilimcisi Geoffrey Irving Guardian'a, şirketlerin modelleri düşman bir devletin çalmasını önleyecek güvenliğe sahip olmadığını söyledi; OpenAI'nin ödül…",
+        "İngiltere, Finlandiya, Fransa, Almanya ve Avustralya'nın da aralarında olduğu liderlerin imzaladığı ortak güvenlik standartları çağrısına katılmış değil; ABD de katılmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/12/uk-strengthen-cyber-defences-minister-ai-firms-safety"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/ba28b7cd-293e-4eee-a073-ad81aaefced3?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Apple'ın akıllı ev merkezi HomeView'ın yarın tanıtılacağı bildirildi",
+      "ozet": [
+        "Bloomberg'den Mark Gurman'a göre Apple, Siri destekli, ekranlı ve A18 çipli HomeView'ı Salı günü (13 Ekim) tanıtacak.",
+        "Apple'ın ayrıca LG ile akıllı kilit, termostat ve kapı zili için iş birliği duyuracağı bildiriliyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Bloomberg aktarımı)",
+          "url": "https://techcrunch.com/2026/10/11/will-the-homeview-be-apples-first-smart-home-success"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Verge: Silikon Vadisi, Trump'ın \"yapay zekâ\"yı \"süper zekâ\" diye yeniden adlandırma girişimine uyuyor",
+      "ozet": [
+        "Verge'e göre Trump, \"yapay zekâ\" yerine \"süper zekâ\" demeyenleri \"düşman\" ilan etti; Musk SpaceXAI'ı SpaceXSI'ye, Benioff de AIForce'u SIForce'a çevireceğini duyurdu.",
+        "Yazı bir yorum niteliğinde. Verge, teknoloji şirketlerinin Trump'ın ikinci döneminde yönetime yaklaşmaya çalıştığını, ilk dönemde ilişkinin daha çekişmeli olduğunu hatırlatıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1009406/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Amazon veri merkezi görüşmelerinde gizlilik anlaşmalarını bıraktı",
+      "ozet": [
+        "TechCrunch'ın Equity podcast'ine göre Amazon, yerel yönetimlerle veri merkezi görüşmelerinde gizlilik anlaşması (NDA) kullanmayı bıraktığını duyurdu; Microsoft de 2026'nın başında benzer…",
+        "Sunucular bunu \"iyi bir ilk adım\" buluyor ama muhalifleri kendiliğinden ikna etmeyeceğini söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/11/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Veri merkezleri savaşta hedef haline geliyor",
+      "ozet": [
+        "Semafor'a göre Ukrayna'nın bir drone saldırısı Pazar günü bir Rusya veri merkezini çevrimdışı bıraktı.",
+        "İran'ın bu yıl başında Bahreyn ve BAE'deki veri merkezlerine saldırdığı da hatırlatılıyor. Semafor'un aktardığı analist yorumuna göre savaş artık askeri ve ticari altyapıyı ayırmıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/10/11/2026/data-centers-targeted-in-russia-gulf"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "DistroKid, UMG davasının ardından şarkıları sessizce kaldırıyor",
+      "ozet": [
+        "DistroKid, The Verge'e kaldırmaların UMG'nin iddialarına doğrudan yanıt olduğunu doğruladı. UMG eylülde şirketi \"yapay zekâ çöpü hattı\" oluşturmakla suçlayan dava açmıştı.",
+        "Sanatçılar yapay zekâ ürünü olmayan eserlerinin de kaldırıldığını, önceden bildirim yapılmadığını ve şirkete ulaşmanın zor olduğunu söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/entertainment/1009309/distrokid-take-down-songs-umg-lawsuit"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Yapay zekâ finansmanında riskler yeniden fiyatlanıyor",
+      "ozet": [
+        "Bloomberg'e göre DBS CEO'su Tan Su Shan, piyasanın yapay zekâ yatırımlarının finansmanındaki riskleri yeniden fiyatladığını, bunun finansmanda daha fazla disiplin getirebileceğini söyledi.",
+        "Her iki metin de okunamadı; bilgi akış özetlerine dayanıyor, rakam verilmiyor (sayfa okunamadı; özet)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-12/dbs-ceo-tan-says-market-is-repricing-risks-on-ai-financing"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/17a207f4-1563-48af-91e3-14bac89ab4b8?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Amazon'un yapay zekâ girişimi Decart'ı yaklaşık 7 milyar dolara almak için görüştüğü bildiriliyor",
+      "ozet": [
+        "WSJ, Amazon'un San Francisco merkezli Decart ile satın alma görüşmesi yaptığını yazdı; Bloomberg haberi WSJ'ye atıfla aktardı.",
+        "Anlaşma resmen duyurulmadı; resmi teyit yok ve haber isimsiz kaynaklara dayanıyor. WSJ metni okunamadı; bilgi akış özetine ve Bloomberg'in aktarımına dayanıyor (sayfa okunamadı; özet)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (WSJ aktarımı)",
+          "url": "https://bloomberg.com/news/articles/2026-10-11/amazon-is-in-talks-to-buy-ai-startup-decart-wsj-reports"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/business/deals/amazon-in-talks-to-buy-ai-startup-decart-for-around-7-billion-9433abad?mod=rss_Technology"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bain'in Bridge Data Centres'ın kredisini 6,6 milyar dolara çıkarmak istediği bildiriliyor",
+      "ozet": [
+        "Bloomberg'e göre Bain Capital'in sahibi olduğu Bridge Data Centres, mevcut bir krediyi iki katından fazlasına, yaklaşık 6,6 milyar dolara çıkarmak için bankalarla görüşüyor; anlaşma…",
+        "Haber \"konuya yakın kişilere\" dayanıyor; resmi teyit yok. Bloomberg metni okunamadı (sayfa okunamadı; özet)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-12/bain-s-bridge-data-centres-seeks-to-upsize-loan-to-6-6-billion"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Anthropic'in 530 milyar dolarlık veri merkezi kiralama anlaşmalarının ekonomisi.",
+      "kaynak": "The Information, 11 Ekim"
+    },
+    {
+      "metin": "Yapay zekâ ve din: Vatikan'dan Baptist kürsüsüne.",
+      "kaynak": "WSJ, 11 Ekim"
+    },
+    {
+      "metin": "ABD ordusunun çöl testi, yapay zekâ savaşına uzun yol.",
+      "kaynak": "WSJ, 11 Ekim"
+    },
+    {
+      "metin": "Yazılımcı iş ilanları artıyor.",
+      "kaynak": "CNBC, 11 Ekim"
+    }
+  ]
+}

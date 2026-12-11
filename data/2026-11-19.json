@@ -1,0 +1,251 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-19",
+  "kapsam": "18 Kasım 2026 sabahı – 19 Kasım 2026 sabahı (İstanbul saati); çarşamba gündemini Anthropic'in rekor halka arz fiyatlaması, Nvidia'nın Huang sonrası ilk çalışan toplantısı ve DealBook zirvesindeki açıklamalar, Palo Alto…",
+  "one_cikanlar": [
+    "Anthropic halka arzı 83 dolardan fiyatladı: 81,3 milyar",
+    "Nvidia'da ilk toplantı: zam sözü, Huang baskısı sürüyor",
+    "Palo Alto, Applied Compute'u 4,5 milyar dolara alıyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic halka arzını hisse başına 83 dolardan fiyatladı: 980 milyon hisse, yaklaşık 81,3 milyar dolar brüt hasılat",
+      "ozet": [
+        "Anthropic 18 Kasım akşamı A sınıfı hissesinin halka arz fiyatını 83,00 dolar olarak açıkladı.",
+        "Ayrıntı: TechCrunch'ın izahnameden aktardığına göre CEO Dario Amodei dahil yedi kurucunun her biri yaklaşık 3,38 milyon hisse sattı, kişi başına yaklaşık 282 milyon dolar; hiçbir risk…"
+      ],
+      "neden": "TechCrunch'a göre bu, hasılat bakımından tarihin en büyük halka arzı; SpaceX'in haziranda topladığı 75 milyar doların üstünde (CNBC, SpaceX'in ek opsiyonla toplamda 85,7 milyar dolara…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic (duyuru)",
+          "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/18/2026/anthropic-prices-ipo-above-target-range"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nvidia'nın Huang sonrası ilk çalışan toplantısı: Kress \"ilerleyelim\" dedi, zam ve ek hisseyi aralığa çekti; kurul başkanı Jones \"Jensen klonu aramayacağız\" dedi",
+      "ozet": [
+        "Nvidia 18 Kasım'da Santa Clara'da, Huang'ın istifasından sonraki ilk şirket geneli toplantısını yaptı.",
+        "Dış baskı: New York Times DealBook zirvesinde Elon Musk Huang'ı kovmayı \"Michael Jordan'ı zirvedeyken takımdan atmaya\" benzetti, \"ABD'ye sadakatsiz olduğunu düşünmüyorum\" dedi; Anduril…"
+      ],
+      "neden": "Dünkü bültende kurulun \"geri getirme niyetimiz yok\" açıklamasını yazmıştık; bugün sorun çalışanlara ve dış baskıya taşındı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/18/nvidia-interim-ceo-kress-addresses-staff-after-jensen-huang-exit-.html"
+        },
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/inside-nvidias-first-all-hands-without-jensen-huang-as-ceo"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/11/trump-was-in-bed-with-jensen-critics-balk-at-huangs-wish-to-return-to-nvidia"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Palo Alto Networks, açık ağırlıklı modelleri eğitip çalıştıran Applied Compute'u 4,5 milyar dolarlık hisse takasıyla satın alıyor",
+      "ozet": [
+        "Palo Alto Networks 18 Kasım'da Applied Compute'u satın almak için kesin anlaşma imzaladığını açıkladı: tamamı hisseyle, düzeltmelere tabi 4,5 milyar dolar.",
+        "Bilanço: CNBC'nin aktardığı LSEG verilerine göre 2027 mali yılı ilk çeyrek geliri yüzde 39 artışla 3,44 milyar dolar (beklenti 3,31 milyar), düzeltilmiş hisse başı kâr 1,05 dolar (beklenti…"
+      ],
+      "neden": "Palo Alto gerekçesini kurumsal yapay zekanın \"hibrit\" olacağı, çoğu şirketin kendi verisine ve maliyetine göre ayarlanmış açık kaynak/açık ağırlıklı modeller çalıştıracağı ve hiçbir büyük…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Palo Alto Networks (SEC 8-K basın bülteni)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex992pressrelease_november.htm"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/18/palo-alto-networks-panw-q1-2027-earnings-.html"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI: modellerimiz Jalapeño çipinin devrelerini ve AMD'nin amiral gemisi GPU tasarımını iyileştirdi",
+      "ozet": [
+        "OpenAI 18 Kasım'da \"Advancing chip design with OpenAI models\" başlıklı bir yazı yayımladı."
+      ],
+      "neden": "Jalapeño, OpenAI'ın Broadcom'la geliştirdiği ve 2026 sonunda devreye almayı hedeflediği ilk çıkarım çipi; AMD ise OpenAI'ın büyük GPU tedarikçilerinden biri.",
+      "cekince": "Rakamlar OpenAI'ın kendi yazısından; \"yüzde 14'e varan\" üst sınır ve güç/hız/alan kırılımı verilmiyor, AMD'den ayrı açıklama görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI (duyuru; sayfa okunamadı)",
+          "url": "https://openai.com/index/advancing-chip-design-with-our-models"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/openai-says-models-accelerated-chip-design-amd-jalapeno"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Kesinti dalgası siyasete taşındı: Nadella \"kritik altyapıda yamalanamayan çok şey var\" dedi",
+      "ozet": [
+        "Microsoft CEO'su Satya Nadella 18 Kasım'da New York Times DealBook zirvesinde ABD'deki birçok sistemin, soğutma grupları ve iklimlendirme donanım yazılımı gibi, yamalanamayan açıklar…",
+        "Resmi tutum: Clayton Temsilciler Meclisi iç güvenlik komitesinde bunların \"bakım ve teknik değişikliklere bağlı ayrı hizmet kesintileri\" olduğunu, \"koordineli ya da devlet destekli bir…"
+      ],
+      "neden": "Son bir haftada büyük bankalar, iş iletişim sistemleri ve FAA'da yaşanan kesintiler (uçuşlar dört saat durdu) saldırı kuşkusu doğurmuştu; dünkü bültende Calif'in yapay zekayla bulduğu Java…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/18/jay-clayton-ai-tech-outages-infrastructure"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "ECB Finansal İstikrar Raporu: AI değerlemeleri \"çok iddialı kazanç beklentilerine\" dayanıyor, AI borç ihracı ABD GSYH'sine oranla dotcom zirvesini aşma yolunda",
+      "ozet": [
+        "Avrupa Merkez Bankası 18 Kasım'da Kasım 2026 Financial Stability Review'u yayımladı.",
+        "Ayrıntı: Euro bölgesi bankalarının doğrudan AI kredileri \"oldukça sınırlı\" ama yüksek yoğunlaşmanın kaldıraçla birleşmesi endişe konusu; gelişmiş model yetenekleri siber riskleri ve…"
+      ],
+      "neden": "ECB, AI finansmanının \"iç içe geçmiş ortaklık yapıları ve karşılıklı satın alma ve finansman taahhütleri nedeniyle opak\" kaldığını, döngüsel finansmanın gerçek talebi ölçmeyi…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "ECB (Financial Stability Review, Kasım 2026)",
+          "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/d16475ce-efce-4dc1-b5a3-2f7c79e9dea9"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "ABD Kongresi'nin Çin komisyonu: Çin ordusu Nvidia'nın en gelişmiş çiplerini \"aktif olarak talep ediyor\", Malezya dahil üçüncü ülke veri merkezlerinden uzaktan erişim sağlandı",
+      "ozet": [
+        "ABD–Çin Ekonomik ve Güvenlik Değerlendirme Komisyonu (USCC) 18 Kasım'da 2026 Yıllık Raporu'nu Kongre'ye sundu.",
+        "Tavsiyeler (komisyonun tavsiye listesinden): Kongre, Çin'e gelişmiş AI çipi ihracatını ihracatçının ABD pazarından gelişmiş üretim veya AI kapasitesi (ileri düğüm wafer üretimi, yüksek…"
+      ],
+      "neden": "Dünkü bültende Ticaret Bakanlığı'nın uzaktan erişim açığını kapatan kuralını yazmıştık; rapor bu kuralın ertesi günü geldi ve Huang'ın 1 Aralık'ta Temsilciler Meclisi panellerinde, Nvidia…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "USCC (2026 Yıllık Rapor)",
+          "url": "https://www.uscc.gov/annual-report/2026-annual-report-congress"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/18/nvidia-chips-china-military-ai.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "New York, Los Angeles ve Chicago okul bölgeleri Google Search'ten vazgeçmeyi değerlendiriyor",
+      "ozet": [
+        "The Verge'ün New York Times'tan aktardığına göre ülkenin en büyük üç okul bölgesi, Google'ın AI özelliklerini kapatan okullar için Search'ü de devre dışı bırakacağını söylemesinin ardından…",
+        "Google'ın yanıtı: Sözcü Laura Breen Verge'e, öğrencilerin AI'ı \"öğrenmeyi kısaltmak\" için kullanmasına dair endişeleri paylaştıklarını, bu ay Search'te adım adım yönlendiren \"Guided…"
+      ],
+      "neden": "Google Classroom ve Chromebook'larla ABD sınıflarına derinden yerleşmiş Google için, en büyük kamu müşterilerinin AI paketlemesine karşı çıkması ilk büyük kurumsal direniş; eğitimciler…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (NYT aktarımı)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/18/technology/google-gemini-ai-search-schools-nyc-la-chicago.html"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Bret Taylor'ın müşteri hizmetleri ajanı şirketi Sierra yaklaşık 30 milyar dolar değerlemeyle yeni tur görüşmelerinde",
+      "ozet": [
+        "The Information 18 Kasım'da eski Salesforce eş CEO'su Bret Taylor'ın kurduğu Sierra'nın yaklaşık 30 milyar dolar değerlemeyle yeni finansman görüşmeleri yürüttüğünü yazdı.",
+        "Bağlam: Sierra şirketler için müşteri destek ajanları geliştiriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/bret-taylors-sierra-talks-raise-30-billion-valuation"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Microsoft, ByteDance'e Azure üzerinden OpenAI modelleri için yaklaşık 500 milyon dolarlık ek bulut anlaşmasına yaklaştı, OpenAI'ı rahatsız ettiği iddia ediliyor",
+      "ozet": [
+        "The Information'ın özetine göre ByteDance, başlıca Microsoft'un Azure bulutu üzerinden OpenAI modellerini kullanmak için Microsoft'tan yaklaşık 500 milyon dolarlık ek bulut hizmeti almak…"
+      ],
+      "neden": "Doğruysa anlaşma, ABD'nin Çin'e yönelik çip ve uzaktan erişim kısıtlarını sıkılaştırdığı haftada bir Çinli şirketin ABD modellerine bulut üzerinden ulaşmaya devam ettiğini gösterir ve…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/microsoft-nears-500-million-deal-sell-ai-bytedance-irking-openai"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "IEA'nın yıllık raporuna göre veri merkezi emisyonları 2030'a kadar yüzde 70 artacak, elektrik tüketimi ikiye katlanacak; ABD veri merkezlerinin yüzde 60'ı gaza, Çin'inkilerin yarısı kömüre dayanacak.",
+      "kaynak": "The Guardian, 19 Kasım; iea.org okunamadı"
+    },
+    {
+      "metin": "Intel CEO'su Lip-Bu Tan 18A süreci için ilk dış müşteriyi imzaladıklarını söyledi.",
+      "kaynak": "CNBC, 18 Kasım"
+    },
+    {
+      "metin": "Google, Search'teki AI Mode'a arama geçmişine kaydedilmeyen \"geçici sohbetler\" ekledi.",
+      "kaynak": "TechCrunch, 18 Kasım"
+    },
+    {
+      "metin": "Reuters'ın gördüğü iç yazışmalara göre Meta çalışanları Muse ajanının hesaplar arası bağlam sızdırdığından ve banka bakiyesi gibi veriler ürettiğinden endişelendi, Meta bunların \"halüsinasyon\" olduğunu söylüyor.",
+      "kaynak": "Ars Technica, 18 Kasım"
+    },
+    {
+      "metin": "The Information'a göre BIS yetkilisi Jeffrey Kessler personele Nvidia H200'lerin Çin'e ihracat onaylarını hızlandırması için baskı yaptı; resmi teyit yok.",
+      "kaynak": "19 Kasım"
+    },
+    {
+      "metin": "Maryland'de yapay zeka silah tespit sisteminin Doritos paketini silah sanması üzerine kelepçelenen dört lise öğrencisi dava açtı.",
+      "kaynak": "The Guardian, 18 Kasım"
+    }
+  ]
+}

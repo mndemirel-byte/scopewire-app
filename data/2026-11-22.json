@@ -1,0 +1,236 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-22",
+  "kapsam": "21 Kasım 2026 ~08:00 – 22 Kasım 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Claude ile Riemann kanıtı Lean topluluğunca onaylandı",
+    "BM otonom silah görüşmeleri bağlayıcı yetki vermedi",
+    "Güney Kore bakanı AI kopya skandalıyla istifa etti"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Lean ve Mathlib toplulukları Alpöge'nin Claude ile ürettiği Riemann Hipotezi kanıtını onayladı: \"Kanıtın doğru olduğuna tam güvenimiz var\"",
+      "ozet": [
+        "Dünkü bültende Anthropic matematikçisi Levent Alpöge'nin 20 Kasım'da yalnızca Lean koduyla yayımladığı iddiayı aktarmıştık.",
+        "Bildiri doğrulamanın Lean kodunu kapsadığını, matematiksel fikirlerin açıklanmasının ise \"önümüzde duran iş\" olduğunu yazıyor.",
+        "Alpöge halka arzın ertesi gününe denk gelen zamanlama için \"berbat; elimde olsa çok daha önce bitirirdim\" diyor ve Dario Amodei'ye duyuru için danıştığında \"uyulması gereken bir kısıt\"…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Lean/Mathlib topluluk bildirisi",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "ad": "Alpöge'nin notu",
+          "url": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "BM'nin Cenevre'deki otonom silah görüşmeleri bağlayıcı anlaşma için müzakere yetkisi vermeden kapandı",
+      "ozet": [
+        "Belirli Konvansiyonel Silahlar Sözleşmesi'nin (CCW) Yedinci Gözden Geçirme Konferansı, Guardian'a göre gece boyu süren görüşmelerin ardından sabah 5'e doğru Rusya'nın itirazlarını aşamadı…",
+        "ICRC'nin 21 Kasım tarihli bildirisi, geçen ay BM Genel Kurulu Birinci Komitesi'nde 163 devletin müzakere çağrısı yaptığını hatırlatıp devletlerin \"bunu yerine getirmenin bir yolunu bulması…",
+        "Konferans başkanı İsviçreli Büyükelçi Thöni sonucu \"10 yıldan uzun tartışmanın ardından CCW bir uluslararası belgenin hazırlanmasını başlattı\" diye savundu; BM Silahsızlanma Yüksek…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "ICRC",
+          "url": "https://www.icrc.org/en/statement/icrc-renews-urgent-call-legally-binding-rules-autonomous-weapons"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Güney Kore Eğitim Bakanı Choi Kyo-jin, üniversite sınavını saran AI destekli kopya skandalının ardından istifa etti",
+      "ozet": [
+        "Skandal, vergi müşavirliği sınavının birincisinin minyatür kamera ve akıllı telefonla kopya çektiğini itiraf etmesiyle, sekiz saatlik suneung sınavından dört gün önce patlak verdi.",
+        "72 yaşındaki Choi, meclis komisyonunda kopya çekenleri yakalayabileceklerinden emin olup olmadığı sorulduğunda \"yaşım nedeniyle emin değilim\" demiş, sınav öncesi basın toplantılarına da…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian (AFP)",
+          "url": "https://theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Oracle, OpenAI sözleşmesini yerine getirmek için \"ihtiyacımız olan tüm fonu sağladık\" dedi",
+      "ozet": [
+        "Şirket açıklamayı 20 Kasım'da piyasa kapanışından bir dakika sonra X'te yaptı ve \"aksini söyleyecek medya haberleri yanlıştır\" diye ekledi.",
+        "The Next Web'in aktardığı Reuters'a göre yatırımcılar Oracle'ın veri merkezi harcamasının çeyreklik gelirini aştığını ve OpenAI'ye bağımlılığını sorguluyordu; Microsoft da kısa süre önce…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Next Web (Reuters aktarımı)",
+          "url": "https://thenextweb.com/news/oracle-openai-contract-fully-funded-20bn-raise"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/oracle-says-completed-funding-fulfil-openai-deal"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Meta, Menlo Park'taki Açık Kaynak Bilim için AI Zirvesi'nin sonuçlarını açıkladı",
+      "ozet": [
+        "FAIR'in düzenlediği iki günlük zirveye üniversite, hastane ve sanayiden araştırmacılar katıldı; atölyelerde modelleri geliştiren bilim insanlarıyla doğrudan çalışıldı.",
+        "Carnegie Mellon ve UC Riverside'la yapılan çalışmada UMA, ek eğitim verisi olmadan çok sayıda ilaç kristal formunu belirledi; Chicago Üniversitesi'yle enzimler atom atom simüle edildi.",
+        "UMA Playground kimya aracı, 4 milyondan fazla eğitimciye ulaşan Discovery Education üzerinden lise öğretmenlerine açılıyor; Arizona State ve Carnegie Mellon'un RealChem dersi de ekleyecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "FT, WSJ ve NYT aynı gün Alice Huang'ın Çin'e çip taşıyan ticaretle bağlarını ortaya koydu",
+      "ozet": [
+        "Üç gazetenin de metni okunamadı; maddeler akış başlık ve özetlerine dayanıyor.",
+        "Haberler, Kaliforniya Başsavcılığı'nın perşembe günkü soruşturma celbinin (dünkü bültende) ardından geliyor ve çip ihracat kontrolü tartışmasını Huang'ın istifasıyla açılan skandala…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/f3ad8a81-3890-4a8a-8853-ff0a94b08ba9"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/li-ming-megaspeed-nvidia-chips-china-6260d836"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://nytimes.com/2026/11/20/us/politics/nvidia-alice-huang-chips-china.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Google, masaüstü arama ana sayfasının yeni tasarımını resmen dağıtmaya başladı",
+      "ozet": [
+        "Arama başkan yardımcısı Robby Stein, haftalardır süren testin ardından dağıtımı X'te doğruladı; \"I'm Feeling Lucky\" düğmesi kalıyor.",
+        "Ars Technica, kaybedilen işlevin küçük olduğunu ama değişikliğin Google'ın önceliklerini gösterdiğini yazıyor: AI özellikleri belirgin düğmeler ve ayrı bir arayüz alırken klasik arama geri…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Bloomberg'e göre SpaceX, Nvidia çiplerine erişim için 32 milyar dolarlık borç anlaşmasını çoğunlukla yüzde 8'in üzerindeki getirilerle tamamladı",
+      "ozet": [
+        "The Information'ın aktardığı habere göre anlaşma, SpaceX'in ekimden bu yana Apollo öncülüğünde hazırladığı ve 40 milyar dolara kadar çıkması konuşulan çip finansmanı paketinin kapanışı.",
+        "Bloomberg ve The Information'ın tam metni okunamadı; rakamlar akış özetinden."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information (Bloomberg aktarımı)",
+          "url": "https://theinformation.com/briefings/spacex-closes-32-billion-debt-deal-steep-yields"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT ve The Information: Amazon, İsrailli AI girişimi Decart'ı 7,5 milyar dolara satın almaya yaklaştı",
+      "ozet": [
+        "İddia, iki yayının da isimsiz kaynaklarına dayanıyor; Amazon ve Decart açıklama yapmadı, FT ve The Information metinleri okunamadı.",
+        "Decart'ın yazılımı modellerin Nvidia GPU, Google TPU ve Amazon Trainium arasında taşınmasını kolaylaştırıyor; Bloomberg eylülde Anthropic'in de yaklaşık 6 milyar dolarlık satın almayı…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/amazon-nearing-7-5-billion-purchase-decart"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Kaliforniya'nın Nvidia soruşturması, çiplerin Çin'e yasa dışı satılıp satılmadığının yanı sıra eyalet ceza hukukunun potansiyel ihlallerini de kapsıyor",
+      "ozet": [
+        "Dünkü bültende Başsavcı Bonta'nın yatırımcıların yanıltılıp yanıltılmadığına ilişkin soruşturma celbini aktarmıştık; Bloomberg'in akış özetine göre ceza boyutu \"çip üreticisi için riski…",
+        "Nvidia, FT'ye göre ayrıca SEC'nin muhasebe incelemesiyle karşı karşıya; şirket soruşturmalar hakkında yorum yapmıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-21/california-nvidia-probe-covers-potential-criminal-law-violations"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Tayvan, endeksin 35 yılın en kötü haftasını geçirmesinin ardından açığa satış kısıtlamalarını genişletti ve hisse aldığını açıkladı; Bloomberg bunu AI endişesine bağlıyor.",
+      "kaynak": "Bloomberg, 21 Kasım"
+    },
+    {
+      "metin": "Çin Ulusal Veri İdaresi, AI token ölçüm, faturalama ve kalite değerlendirme standartlarını güçlendirecek.",
+      "kaynak": "Bloomberg, 21 Kasım"
+    },
+    {
+      "metin": "Avustralya istihbarat şefi The Age'e verdiği söyleşide veri merkezleri ve AI'nin ülkeyi yabancı müdahaleye açık bıraktığını söyledi.",
+      "kaynak": "Bloomberg, 22 Kasım"
+    },
+    {
+      "metin": "NYT, Jensen Huang'ın çalışanlara yönelik aşağılayıcı davranışının on yıllara uzandığını ve bir yöneticiyle gizli uzlaşmayla sonuçlandığını yazdı; metin okunamadı.",
+      "kaynak": "NYT, 20 Kasım"
+    },
+    {
+      "metin": "Chess.com, Gambit'in ardından mahjong'dan sudoku'ya 10 klasik oyun ekliyor; yapay zekâ rakipler ayrı bir ürün.",
+      "kaynak": "The Verge, 21 Kasım"
+    }
+  ]
+}

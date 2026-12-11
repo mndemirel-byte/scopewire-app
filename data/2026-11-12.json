@@ -1,0 +1,253 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-12",
+  "kapsam": "11 Kasım 2026 sabahı – 12 Kasım 2026 sabahı (İstanbul saati); AlphaProof Code (10 Kasım) ve Fed konuşması (10 Kasım) dünkü basın yankısıyla, Nvidia soruşturması dünkü bülten bağlamıyla ele alındı",
+  "one_cikanlar": [
+    "Nvidia kurulu Huang'ı görevden almaya hazırlanıyor",
+    "TSMC'den Anthropic ve OpenAI'a 500'er milyon dolar",
+    "DeepMind AlphaGenome 2 ve Signal doğrulamasını duyurdu"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nvidia kurulu Jensen Huang'ı görevden almaya hazırlanıyor; ikinci ilişki iddiası bir Nvidia yöneticisiyle",
+      "ozet": [
+        "WSJ'ye göre kurul, Huang'ın şirketten ayrılmasını hazırlıyor ve çarşamba akşamı toplandı; CNBC toplantının gece geç saatlere sarktığını yazdı.",
+        "Semafor'a göre bazı kurul üyeleri CFO Colette Kress'i geçici CEO yapmaktan yana ve kurul toplantı öncesinde Beyaz Saray'ı bilgilendirdi; Bloomberg kurulun kalıcı CEO adayları için dış bir…",
+        "Dünkü bültende kurulun bağımsız üyelerinin Wachtell Lipton'ı atadığını yazmıştık; Verge'e göre bugünkü hazırlık, kurulun soruşturma sonucunu beklemeyeceğine işaret ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1031652/jensen-huang-rumor"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/11/2026/nvidia-board-preparing-to-oust-ceo-jensen-huang-name-interim-ceo"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "TSMC kurulu Anthropic ve OpenAI'a 500'er milyon dolara kadar yatırımı onayladı",
+      "ozet": [
+        "SEC'e verilen 6-K'ya göre 10 Kasım'da Hsinchu'da toplanan kurul, Anthropic'in adi hisselerini halka arz fiyatından en fazla 500 milyon dolara, OpenAI Group PBC'nin imtiyazlı hisselerini de…",
+        "Dünkü bültende Anthropic izahnamesinde TSMC'nin halka arz fiyatından hisse alacak şirketler arasında sayıldığını yazmıştık; kurul kararı bunu resmileştirdi.",
+        "Tutarlar üst sınır; dosyada OpenAI yatırımının fiyatı, değerlemesi ve takvimi yok. Reuters'ın Ars'a yansıyan verisine göre TSMC temmuz–eylül çeyreğinde 23 milyar doların üzerinde kâr etti."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TSMC (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000797/tsm-boardx202611xx.htm"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google DeepMind, hücre tipine göre DNA düzenlemesini öngören AlphaGenome 2'yi yayımladı",
+      "ozet": [
+        "Model yaklaşık bir milyon harflik DNA dizisini ve hedef bir hücre tipini ya da hücre durumunu girdi alıp gen ifadesi, kromatin erişilebilirliği, histon değişimleri ve ilk kez DNA…",
+        "DeepMind'a göre gen ifadesini değiştiren varyantları önceki en iyi modelin yaklaşık iki katı sayıda buluyor; 28 bağışıklık hücresi tipini kapsayan TenK10K verisinde nedensel varyantı…",
+        "Ticari olmayan araştırma için AlphaGenome API'sinde bugünden açık; ticari erişim özel ön izlemede, Antigravity için \"AlphaGenome 2 Skills\" yakında."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "DeepMind'ın AlphaProof Code'u Signal protokolünün derlenmiş kodunu dört haftada biçimsel olarak doğruladı",
+      "ozet": [
+        "10 Kasım'da yayımlanan ve dün Wired ile Ars Technica'nın ele aldığı çalışmada insan uzmanlar Signal'in güvenlik hedeflerini biçimsel belirtimlere çevirdi, Gemini Carbon tabanlı ajanlar…",
+        "DeepMind bunu yaygın kullanılan bir kriptografik protokolün uygulamasının bu derinlikte ilk biçimsel doğrulaması olarak sunuyor; benzer işlerin uzman ekiplerde yıllar sürdüğünü söylüyor.",
+        "Signal CTO'su Ehren Kret yaklaşımın \"önceki, küçük parçalara odaklı doğrulamayı önemli ölçüde genişlettiğini\" söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+        },
+        {
+          "ad": "Ars Technica (Wired aktarımı)",
+          "url": "https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Fed'den Bowman: Yapay zeka borcu bu yıl 800 milyar doları aşacak, gelirler maliyeti karşılamazsa \"keskin düzeltme\" gelebilir",
+      "ozet": [
+        "Denetimden sorumlu Başkan Yardımcısı Michelle Bowman 10 Kasım'da Dış İlişkiler Konseyi'ndeki konuşmasında şirket tahvili, özel kredi ve proje finansmanı dahil yapay zeka borcunun bu yıl…",
+        "Bowman'a göre risk birkaç büyük laboratuvar ve hiper ölçekli şirkette yoğunlaşmış durumda; gelirler artan maliyetlerin çok altında kalırsa hisse fiyatlarında keskin düzeltme, finansman…",
+        "Semafor konuşmayı Anthropic halka arzıyla birlikte ele aldı; Nomura'dan Tore Opsahl halka arz etrafındaki dalgalanmanın \"yapay zeka temasında satışa\" dönüşebileceğini söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/11/2026/anthropic-ipo-could-lead-to-large-correction-in-markets-fed-official-says"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "United Airlines, kişisel yapay zeka ajanlarının bilet almasını engelliyor",
+      "ozet": [
+        "The Verge'ün WSJ'den aktardığına göre United, gizlilik ve düzenleme gerekçesiyle üçüncü taraf ajanların United hesabı veya rezervasyonla doğrudan işlem yapmasına izin vermeyecek; ajanlar…",
+        "CEO Scott Kirby salı günkü bir etkinlikte \"açıkçası yeni bir aracı yaratmak istemiyorum\" dedi.",
+        "United ajan kullanımının henüz yaygın olmadığını, teknoloji ilerledikçe \"yolcular için korumalar kurulduktan sonra\" kararı yeniden değerlendirebileceğini söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (WSJ aktarımı)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Britanyalı çip girişimi Fractile 720 milyon dolar topladı, Birleşik Krallık hükümeti de ortak oldu",
+      "ozet": [
+        "Hükümet duyurusuna göre Sovereign AI fonu ve British Business Bank, Londra ve Bristol merkezli Fractile'ın 500 milyon sterlinin üzerindeki C turuna katıldı; değerleme 5 milyar sterlinin…",
+        "Fractile çıkarım maliyetini düşürmek için çipin üzerine DRAM istiflediği bir tasarım, derleyici ve model araştırmasını birlikte yürütüyor; ilk çip ve sistemlerin 2027'de sevk edilmesi…",
+        "Hükümet aynı duyuruda Sovereign AI'ın robotik ve ileri üretimi kapsayan \"fiziksel ve endüstriyel yapay zeka\"ya genişleyeceğini, British Business Bank'in yatırım kapasitesinin 30,6 milyar…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Birleşik Krallık Hükümeti",
+          "url": "https://www.gov.uk/government/news/sovereign-ai-and-british-business-bank-invest-in-british-firm-developing-the-next-generation-of-ai-hardware"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "İngiltere'nin yükseköğretim düzenleyicisi: Yapay zeka ödev değerlendirmesini \"neredeyse imkânsız\" kıldı, sınavlara dönün",
+      "ozet": [
+        "Office for Students ve Advance HE'nin raporuna göre birçok kurum hâlâ yapay zekanın gerçek bir öğrenci katkısı olmadan yüksek notla tamamlayabildiği gözetimsiz değerlendirmeler kullanıyor…",
+        "OfS'ten Josh Fleming durumu \"mevcut haliyle sistem için kuşaksal bir risk\" olarak niteledi ve \"yapay zekasız değerlendirmenin çok daha fazla kullanılmasını\" istedi.",
+        "Guardian'a göre araştırma bu yıl 127 üniversite ve kolejde 300'den fazla öğrenci ve personelle görüşmeye dayanıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Office for Students",
+          "url": "https://www.officeforstudents.org.uk/news-blog-and-events/press-and-media/universities-should-help-students-develop-ai-skills-while-protecting-confidence-in-degrees/"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/education/2026/nov/11/ai-close-to-impossible-assess-university-coursework-regulator"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bessent'in Megaspeed yüzünden Lutnick'le Durum Odası'nda tartıştığı, Trump'ın çip kaçakçılığı baskınını üçüncü kez onayladığı bildiriliyor",
+      "ozet": [
+        "Axios'un iki ayrı haberine göre Hazine Bakanı Scott Bessent, Nvidia müşterisi Megaspeed'in ulusal güvenlik listesine alınmaması nedeniyle Ticaret Bakanı Howard Lutnick'le yüzleşti…",
+        "Haberler isimsiz yönetim kaynaklarına dayanıyor; Hazine, Ticaret veya Beyaz Saray'dan resmi açıklama görülmedi ve Axios ile NYT sayfaları okunamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/11/11/bessent-lutnick-megaspeed-nvidia-china-chips"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/11/business/economy/nvidia-affair-spy-bessent-lutnick.html"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/11/2026/senator-presses-trump-administration-on-megaspeed-probe"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Ticaret Bakanlığı'nın Çinli şirketlerin yurt dışı veri merkezlerinden çiplere uzaktan erişimini kapatan kuralı tamamladığı iddia ediliyor",
+      "ozet": [
+        "The Information'a göre bakanlık, Çinli yapay zeka şirketlerinin üçüncü ülkelerdeki veri merkezleri üzerinden gelişmiş çiplere uzaktan erişmesini önleyecek, uzun süredir beklenen kuralı…",
+        "İddia, Megaspeed ve Singapur üzerinden Çin'e çip akışı tartışmasının ortasında geldi (FT bugün Singapur güzergâhını ayrıca yazdı)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/commerce-department-finalizing-long-awaited-ai-remote-access-rule"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Meta'nın 2009'dan bu yana şirkette olan altyapı başkanı Santosh Janardhan ayrılıyor, yerine eski Amazon'lu Dave Brown geçiyor; Janardhan 2027'ye kadar danışman kalacak.",
+      "kaynak": "TechCrunch, 11 Kasım"
+    },
+    {
+      "metin": "Google, Gemini Decision 1 modeline dayalı Gemini Decisions API'yi çıkardı: 150–250 ms gecikme, milyon girdi token'ı 0,10 dolar, çıktı ücretsiz.",
+      "kaynak": "Google, 11 Kasım"
+    },
+    {
+      "metin": "BloombergNEF'e göre ABD, Birleşik Krallık ve Avrupa'daki veri merkezleri şebeke bağlantısı gecikmeleri nedeniyle 181 GW yerinde gaz santrali planlıyor; yüzde 90'ı ABD'de.",
+      "kaynak": "The Guardian, 11 Kasım"
+    },
+    {
+      "metin": "CoreWeave önümüzdeki üç ayda yaklaşık 9 milyar dolar müşteri ön ödemesi bekliyor, teminatsız tahvil piyasasını kullanmayacak.",
+      "kaynak": "TechCrunch, 11 Kasım"
+    },
+    {
+      "metin": "Google Labs, grup planlaması için \"Tabletop\" deneyini ABD'de bekleme listesiyle açtı.",
+      "kaynak": "Google, 11 Kasım"
+    },
+    {
+      "metin": "Adelaide yakınındaki büyük bir veri merkezi projesi halk tepkisiyle askıya alındı; son haftalarda Avustralya'da en az üçüncü.",
+      "kaynak": "Bloomberg, 12 Kasım"
+    }
+  ]
+}

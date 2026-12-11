@@ -1,0 +1,209 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-18",
+  "kapsam": "17 Ekim 2026 sabahı – 18 Ekim 2026 sabahı (İstanbul saati); 24–36 saat arası haberler yalnızca gelişmesi sürenler için kullanıldı",
+  "one_cikanlar": [
+    "Meta, yapay zeka eğitimi maddesini şartlardan çıkardı",
+    "Anthropic: teknik kadroda genç oranı %21'den %14'e düştü",
+    "Siteler yapay zeka ajanlarına kapılarını kapatıyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta, ticari şartlardan yapay zeka eğitimine imkân tanıyan ifadeyi kaldırdı",
+      "ozet": [
+        "Dünkü bültende Meta'nın yeni ticari şartlarının bağlantılı sitelerin yapay zeka eğitimine açılmasını sağlayabileceğini yazmıştık; bugün Meta tepkiler üzerine ilgili cümleyi şartlardan…",
+        "The Verge'e göre Meta sözcüsü, birleştirilen tarama şartlarının yalnızca reklam ve işletme ürünleri için geçerli olduğunu, Meta'nın web tarayıcılarını kullanma biçiminin değişmediğini ve…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1013409/meta-removes-language-that-may-have-allowed-it-to-scrape-news-sites"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic işgücü raporu: teknik kadroda genç çalışan payı %21'den %14'e düştü",
+      "ozet": [
+        "TechCrunch'a göre Anthropic'in cuma günü yayımladığı raporda teknik bölümlerdeki junior çalışan oranı 2025 başından beri %21'den %14'e, junior teknik işe alımlar ise %27'den %9'a geriledi.",
+        "Nisan 2026 anketinde çalışanların %27'si Claude sayesinde daha verimli olduğunu, %20'si işinin \"iş yapmaktan Claude'ları yönetmeye\" kaydığını söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/17/anthropic-says-its-workforce-has-become-less-junior-and-is-spending-more-time-in-meetings"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Siteler yapay zeka ajanlarına kapılarını kapatıyor",
+      "ozet": [
+        "The Verge'e göre son haftalarda Meta'nın Muse'u, xAI'ın Grok'u, OpenAI'ın Dots'u ve Instinct kullanıcıları ajanlarının büyük sitelerde engellendiğini bildirdi.",
+        "Amazon, Muse'un erişiminin site politikalarını ihlal ettiğini açıkladı. Perplexity ile Amazon arasındaki dava sürüyor: bir mahkemenin ajanları durdurma kararı Ağustos'ta temyizde bozulmuştu."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic, risk değerlendirmesi için METR ve SecureBio ile çalışacak",
+      "ozet": [
+        "CNBC'nin özetine göre Anthropic, risk ve güvenlik uygulamalarının değerlendirilmesi için kâr amacı gütmeyen METR ve SecureBio kuruluşlarını görevlendirdi.",
+        "Şirket ayrıca Hugging Face dahil diğer kuruluşlarla erken aşama görüşmeler yürütüyor. Haberin tam metni okunamadı; kapsam ve takvim doğrulanmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/15/anthropic-metr-securebio-ai-safety-evaluators.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "DeepSeek, modelinin daha hızlı ve hafif bir güncellemesini yayımladı",
+      "ozet": [
+        "Bloomberg'in özetine göre DeepSeek bu hafta sonu yapay zeka modelinin güncellenmiş sürümünü yayımladı ve sürümün daha hızlı ve hafif olduğunu söylüyor.",
+        "Haber, Çinli şirketin Anthropic, OpenAI ve Moonshot Kimi, Z.ai gibi yerli rakiplere yönelik rekabetinin sürdüğünü gösteriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-17/deepseek-pushes-out-updated-ai-model-it-says-is-faster-leaner"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "İngiltere'de İşçi Partisi hükümeti yapay zeka güvenliğine ağırlık veriyor",
+      "ozet": [
+        "The Guardian'a göre yapay zeka bakanı Kanishka Narayan pazartesi günü, hükümet sistemlerinin başıboş ajanlarca hacklenmesinin \"kaçınılmaz değilse de olası\" olduğunu söyledi; konu salı…",
+        "Partili isimler değişen tutumu hükümet değişikliğine ve güvenlik servislerinin uyarılarına bağlıyor. Bir kabine bakanı, hükümetin kamu kaygılarının \"gerisinde kaldığını\" söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/17/artificial-intelligence-ai-labour-government-safety-uk-extremism"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Büyük teknoloji hisseleri \"liberation day\"den bu yana en sert haftalık düşüşü yaşadı",
+      "ozet": [
+        "Financial Times'ın özetine göre yapay zeka işlemlerine ilişkin endişeler yatırımcıları devlet tahvillerine yöneltti; bu hareket aylardır süren Hazine tahvili satışını durdurdu.",
+        "Her iki haberin tam metni okunamadı; düşüşün büyüklüğü ve nedenleri doğrulanmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/4c4f03f4-f878-4bd6-8128-5be7e3bb8ca1"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-18/ai-trade-reversal-pierces-asia-s-star-picks-and-shovels-stocks"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "SpaceX'in yapay zeka politika yöneticisi, NYC Belediye Meclisi'nde Grok güvenliği hakkında sorgulandı",
+      "ozet": [
+        "CNBC'ye göre SpaceX'in yapay zeka alanındaki küresel hükümet ilişkileri sorumlusu Gabriela Castillo Madrid, cuma günü New York City Meclisi'nde Grok'un güvenliği ve cinsel içerikli…",
+        "Oturum, meclisin yapay zeka güvenliği soruşturmasının parçası. Yanıtların ayrıntısı okunamayan metinde yer alıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/16/spacex-policy-manger-to-testify-in-nyc-council-ai-safety-investigation.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Meta, ara seçim kampanyasından 25 milyon dolar çekti",
+      "ozet": [
+        "NYT'nin özetine göre Meta, geçen yıl yapay zeka sektörüne dost eyalet siyasetçilerini seçtirmeye yönelik girişim için 65 milyon dolarlık bütçe açıklamıştı; şimdi bu bütçeden 25 milyon…",
+        "Neden çekildiği ve kalan bütçe okunamayan metinde; doğrulanmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The New York Times",
+          "url": "https://nytimes.com/2026/10/16/technology/meta-midterms-funding.html"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic'in çip finansmanı için Blackstone'a çift haneli getiri önerdiği bildirildi",
+      "ozet": [
+        "Financial Times'ın özetine göre Anthropic, son çip finansmanında Blackstone'a çift haneli getiri önerdi; yüksek borçlanma maliyetleri şirketin yatırım yapılabilir not hedefini zorlaştırıyor.",
+        "Haber yalnızca akış özetinden görüldü; tutar, koşullar ve kaynaklar doğrulanmadı. Anthropic'in teyidi görülmedi; resmi teyit yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/cb4034e1-475f-40b9-a5f9-256e91aacb89"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Anthropic hukukçulardan, ajanların pazarlık kurallarını belirlemesi için destek alıyor.",
+      "kaynak": "Financial Times, 18 Ekim"
+    },
+    {
+      "metin": "BoE Başkanı Bailey G30'a yapay zeka ajanı kaygılarının ele alınması gerektiğini söyledi.",
+      "kaynak": "Financial Times, 17 Ekim"
+    },
+    {
+      "metin": "Musk, Isaacson'a açığı \"yapay zeka ve robotların\" kapatması gerekeceğini söyledi.",
+      "kaynak": "Axios, 17 Ekim"
+    },
+    {
+      "metin": "Çin yapay zekasına karşı Britanya'ya uyarı yazısı.",
+      "kaynak": "The Guardian, 17 Ekim"
+    }
+  ]
+}

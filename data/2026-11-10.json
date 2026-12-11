@@ -1,0 +1,205 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-10",
+  "kapsam": "9 Kasım 2026 sabahı – 10 Kasım 2026 sabahı (İstanbul saati); Nvidia ve Anthropic IPO haberleri 24 saati aşan gelişmeleri nedeniyle dünkü bülten bağlamıyla ele alındı",
+  "one_cikanlar": [
+    "Anthropic Claude Fable 5.2 ve Mythos 5.2'yi duyurdu",
+    "Nvidia hisseleri düştü, Huang için dava süreci başladı",
+    "Avustralya yapay zeka güvenlik düzenleyicisi kuruyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Claude Fable 5.2 ve Claude Mythos 5.2 modellerini duyurdu",
+      "ozet": [
+        "Fable 5.2 bugün tüm kullanıcılara açıldı; Mythos 5.2 aynı temel model, ancak siber güvenlik ve biyoloji alanında doğrulanmış kuruluşlara başvuruyla veriliyor.",
+        "Anthropic modellerin 5.1'e göre en çok yüzde 30 daha hızlı çıktı ürettiğini, hızlı modda bunun 2,5 kata çıktığını söylüyor (hızlı mod 16/80 dolar)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nvidia hisseleri yüzde 4'ten fazla düştü, Huang ve şirket aleyhine ilk sınıf davası açıldı",
+      "ozet": [
+        "TechCrunch'a göre kurul soruşturmasının ardından ilk işlem gününde hisse yüzde 4'ün üzerinde geriledi.",
+        "Dava 9 Ekim 2025 – 8 Kasım 2026 arasında Nvidia menkul kıymeti alanları kapsıyor ve hem Nvidia'yı hem Huang'ı hedef alıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Avustralya yapay zeka güvenlik düzenleyicisi kuracak, OpenAI'ın Medicare ihlali sonrası zorunlu bildirim getirecek",
+      "ozet": [
+        "Başbakan Albanese, Haziran'daki Medicare istatistik portalı ihlalini inceleyen \"hızlı incelemenin\" 18 önerisini açıkladı.",
+        "Hükümet yeni bir düzenleyici ve altı yükümlülük (güvenlik kontrolleri, risk yönetimi, hızlı olay bildirimi, bağımsız model değerlendirmesi, çerçevelerin yayımı, güncel standartlara uyum)…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/10/australia-manadatory-reporting-openai-medicare-hack"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cmp3g37l566po"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta, agent görevleri için hafif model Muse Ember'ı çıkardı",
+      "ozet": [
+        "Meta Superintelligence Labs'in modeli milyon girdi tokenı başına 10 sent; TechCrunch'a göre Haiku ve Luna gibi rakiplerden belirgin biçimde ucuz. Metin, görsel ve ses girdisi işliyor.",
+        "Meta Ember'ı araç çağrısı, yönlendirme ve veri çıkarma gibi yüksek hacimli işler için, planı ise büyük model Muse Wonder'a bırakacak şekilde tasarlamış."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic, piyasa dalgalanmasına rağmen halka arzı sürdürüyor",
+      "ozet": [
+        "WSJ'ye göre şirket bu hafta değerleme aralığını belirleyecek; işlemlerin gelecek hafta perşembe veya cuma başlaması planlanıyor.",
+        "Nasdaq'taki satış dalgası ve Nvidia soruşturması halka arzı riskli kılıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (WSJ aktarımı)",
+          "url": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Qantas yapay zeka dönüşümüyle 850 yerel işi azaltıp bir bölümünü Hindistan'a taşıyor",
+      "ozet": [
+        "Qantas, Accenture ile çok yıllı anlaşma imzaladı; bazı hizmetler Accenture'ın Hindistan ekibine geçecek.",
+        "Guardian'a göre bu, üç haftada Avustralya'da duyurulan üçüncü büyük işten çıkarma planı (NAB 2.500, Canva 1.200, Qantas 850)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/business/2026/nov/10/qantas-850-job-cuts-outsource-work-to-india-ai-overhaul"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Claude Code ayar dosyaları GitHub'da binlerce sırrı açığa çıkarıyor",
+      "ozet": [
+        "Ars Technica'ya göre güvenlik firması Apiiro, kamuya açık GitHub depolarında 100.000'den fazla .claude/settings.local.json dosyası buldu.",
+        "Neden: \"Yes, and don't ask again\" onayı, komutu gömülü sırlarla birlikte yerel dosyaya yazıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Moonshot AI'ın Çin'de Nvidia'nın en gelişmiş çiplerini kiraladığı bildirildi",
+      "ozet": [
+        "Bloomberg'e göre Pekin düzenleyicilerine sunulan belgeler, Moonshot AI'ın bu yaz Nvidia'nın en gelişmiş çiplerinden oluşan geniş bir kümeye eriştiğini gösteriyor.",
+        "Ayrıntılar akış özetinden alındı (sayfa okunamadı); çiplerin sayısı, modeli ve kiralama yolu doğrulanamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-10/moonshot-rents-nvidia-s-top-ai-chips-in-china-documents-show"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Nvidia'nın hukuk müşavirinin Megaspeed kaçakçılık soruşturmasına müdahale ettiği öne sürüldü",
+      "ozet": [
+        "Bloomberg'in video başlığına göre Nvidia'nın genel hukuk müşaviri, Megaspeed'in yapay zeka çiplerini kaçırdığı şüphesiyle yürütülen ABD hükümeti soruşturmasına müdahil oldu.",
+        "Resmi teyit görülmedi; Nvidia'nın yorumu bilinmiyor. Müdahalenin niteliği (yasal savunma mı, başka bir şey mi) belirtilmiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/videos/2026-11-09/nvidia-intervened-in-us-megaspeed-chip-smuggling-probe-video"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Rapidus'un 2028 Mart seri üretim hedefini kaçıracağı söyleniyor",
+      "ozet": [
+        "Bloomberg başlığına göre Japonya'nın devlet destekli çip girişimi Rapidus, Mart 2028'e verdiği seri üretim sözünün gerisine düştü ve hedefi tutturamayabilir.",
+        "Rapidus'tan veya Japon hükümetinden resmi teyit görülmedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-10/japan-s-rapidus-is-said-likely-to-miss-mass-production-deadline"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Anthropic'in 3,4 milyar dolarlık gaz türbini alımı Caterpillar'dan, 1,7 GW'a kadar kapasite.",
+      "kaynak": "TechCrunch, 9 Kasım"
+    },
+    {
+      "metin": "ABD'li milletvekilleri Nvidia'dan ayrıntı istedi.",
+      "kaynak": "Bloomberg, 9 Kasım"
+    },
+    {
+      "metin": "Avustralya'da Qantas dışında NAB ve Canva da kesinti açıkladı.",
+      "kaynak": "The Guardian, 10 Kasım"
+    },
+    {
+      "metin": "Disney ve Adobe ortak üretken yapay zeka araçları geliştirecek.",
+      "kaynak": "The Verge, 9 Kasım"
+    }
+  ]
+}

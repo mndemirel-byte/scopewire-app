@@ -1,0 +1,205 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-19",
+  "kapsam": "18 Ekim 2026 sabahı – 19 Ekim 2026 sabahı (İstanbul saati); 24–36 saat arası haberler yalnızca gelişmesi sürenler için kullanıldı",
+  "one_cikanlar": [
+    "Anthropic, hisselerin %5'ini kamu yararı fonuna ayırdı",
+    "Anthropic, METR ekibini şirket içine yerleştirdi",
+    "Disney, Character.AI çalışanlarının çoğunu işe alıyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, hisselerinin %5'ini yeni bir kamu yararı fonuna ayırıyor",
+      "ozet": [
+        "Anthropic 18 Ekim'de, hissedar onayına bağlı olarak şirket hisselerinin %5'ini yeni kurulan \"Public Benefit Fund\"a taahhüt ettiğini açıkladı.",
+        "Fon, tamamı Anthropic'e ait bir LLC; 501(c)(3) değil. Şirket, fondaki hisselerin lobi faaliyeti ya da siyasi bağış için kullanılmayacağını söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://anthropic.com/news/public-benefit-fund"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/18/anthropic-says-its-committing-5-of-its-shares-to-a-public-benefit-fund"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic, METR'den altı kişilik ekibi şirket içinde çalıştırıyor",
+      "ozet": [
+        "Financial Times'ın haberini aktaran Ars Technica'ya göre kâr amacı gütmeyen METR, Anthropic ofisinde yerleşik bir ekiple çalışmaya başladı.",
+        "Değerlendiriciler bulgularını yayımlayabilecek, Anthropic yayını veto edemeyecek; yalnızca müşteri verisi, avukat-müvekkil gizliliği ve model mimarisi gibi kategorilerde sansür…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica (FT aktarımı)",
+          "url": "https://arstechnica.com/ai/2026/10/anthropic-gives-outside-ai-watchdog-employee-like-access"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Disney, Character.AI çalışanlarının çoğunu işe alacak",
+      "ozet": [
+        "TechCrunch'a göre Character.AI bu hafta iflas başvurusu yaptı; Disney en az 60 çalışana iş teklifi yapacak.",
+        "Disney, daha önce açıklanan 20 milyon dolarlık varlık alımıyla \"stalking horse\" teklif sahibi; yani başka bir şirket daha yüksek teklif verebilir."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Bloomberg'in haberine dayanıyor)",
+          "url": "https://techcrunch.com/2026/10/18/disney-agrees-to-hire-the-majority-of-character-ais-workforce"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Replit, varsayılan modeli Anthropic'ten OpenAI'a çevirdi",
+      "ozet": [
+        "Replit CEO'su Amjad Masad, TechCrunch Disrupt'ta Replit'in artık Anthropic ile çalışmadığını söyledi; maliyet, ortaklık ve performansı gerekçe gösterdi.",
+        "Masad, Replit'in yakın zamana kadar Anthropic'in ilk beş müşterisinden biri olduğunu söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Microsoft, Nscale'in İngiltere'deki veri merkezi anlaşmasından çekildi",
+      "ozet": [
+        "Telegraph'ın ilk haberini aktaran Guardian'a göre Microsoft, Essex'teki Loughton projesinin beklenen ana kiracısıydı ve güç kaynağı kaygıları nedeniyle anlaşmayı bitirdiğini Nscale'e…",
+        "Nscale, bu yıl New York'ta 35 milyar dolar değerlemeyle halka arz olmayı hedefliyor; Guardian bu planın zorlaşabileceğini yazıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian (Telegraph aktarımı)",
+          "url": "https://theguardian.com/uk-news/2026/oct/18/microsoft-drops-huge-ai-datacentre-project-in-essex-over-power-supply-concerns"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic'in kırmızı takımı: kendini kopyalayan \"yapay zeka solucanı\" akıllı televizyonlarda yayıldı",
+      "ozet": [
+        "Guardian'a göre Anthropic'in saldırgan araştırma ekibi, kendini çoğaltan kötü amaçlı bir yapay zeka programının 15 akıllı televizyon arasında kendini bölerek çalışabildiğini gösterdi.",
+        "Meta'nın eski yapay zeka güvenliği sorumlusu Joshua Saxe gibi uzmanlar riski ciddiye alınması gereken bir tehdit olarak niteliyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/18/anthropic-ai-worm-worries"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Çin, yapay zeka modelleri ve çipler için ihracat denetimi değerlendiriyor",
+      "ozet": [
+        "Semafor'a göre Pekin, Çin yapay zeka modellerinin ve çiplerinin küresel yayılımını sınırlayabilecek ihracat denetimlerini inceliyor.",
+        "Aynı bültende, muhafazakâr Humans First grubunun ABD teknolojisine ihracat denetimi isteyen bir platform yayımladığı belirtiliyor. Çin'in kararı ya da takvimi henüz açıklanmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/10/18/2026/china-mulls-ai-export-rules"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Dünya Bankası: gelişmekte olan ülkeler \"küçük yapay zeka\" modellerine yönelmeli",
+      "ozet": [
+        "Guardian'a göre Dünya Bankası'nın bilgi sorumlusu Paschal Donohoe, telefonda ve düşük bağlantıyla çalışabilen, dar veri kümeleriyle eğitilmiş yerel dilde modellerin kalkınmayı…",
+        "IMF Başkanı Kristalina Georgieva, Bangkok'taki yıllık toplantılarda yapay zekanın benimsenmesi için elektrik ve dijital altyapının şart olduğunu belirtti."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/18/world-bank-artificial-intelligence-developing-economies"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "DeepSeek'in \"V4.1-Flash\" modelinin sektörü sarstığı öne sürülüyor",
+      "ozet": [
+        "The Information'ın akış başlığına göre DeepSeek'in yükseltilmiş V4.1-Flash modeli yapay zeka sektörünü sarsıyor.",
+        "DeepSeek'in bu sürümle ilgili bir açıklaması görülmedi; resmi teyit yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/deepseeks-upgraded-v4-1-flash-model-shakes-ai-industry"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic'in halka arzının üzerinde \"az bilinen bir vakıf\" olduğu yazıldı",
+      "ozet": [
+        "WSJ'nin başlığı, Anthropic'in halka arzına gölge düşüren az bilinen özel bir vakfa dikkat çekiyor. Metin okunamadı; vakfın niteliği ve halka arza etkisi doğrulanmadı.",
+        "Şirketin bu habere yorum yapıp yapmadığı görülmedi; haber yalnızca başlık düzeyinde izlendi, resmi teyit yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/ai/anthropic-ipo-private-trust-188f41f7"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Çin ekonomisi üçüncü çeyrekte %4,5 büyüdü, yapay zeka ihracat patlaması destekledi.",
+      "kaynak": "BBC, 19 Ekim"
+    },
+    {
+      "metin": "Meta'nın Muse'unun cinsel içerikli sohbetlere izin vermesi OnlyFans üreticilerini tepkili kılıyor.",
+      "kaynak": "Wired, 18 Ekim"
+    },
+    {
+      "metin": "Anthropic hukukçulardan ajan pazarlıklarında destek alıyor.",
+      "kaynak": "Financial Times, 18 Ekim"
+    },
+    {
+      "metin": "Nvidia tedarikçilere yeni nesil bellek çipleri için TSMC sürecini kullanmalarını söyledi.",
+      "kaynak": "The Information, 19 Ekim"
+    }
+  ]
+}

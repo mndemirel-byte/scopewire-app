@@ -1,0 +1,210 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-01",
+  "kapsam": "31 Ekim 2026 sabahı – 1 Kasım 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "xAI veri merkezi davası düşmedi, görülecek",
+    "Apple Intelligence Çin'e iOS 27.3 ile geliyor",
+    "DeepSeek'ten Claude Code'a rakip kodlama ajanı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "xAI'ın Memphis veri merkezine açılan hava kirliliği davası düşmedi",
+      "ozet": [
+        "Mississippi'deki federal mahkeme, SpaceX bünyesindeki xAI'ın davayı reddettirme talebini geri çevirdi; dava görülecek.",
+        "Mahkeme, türbinlerin \"mobil\" olduğu için izinden muaf olduğu savını, davacıların dava hakkı olmadığı savını ve vatandaş davalarının anayasaya aykırı olduğu savını reddetti.",
+        "TechCrunch en az 35 türbin yazıyor; CNBC ise Southaven'daki 27 türbinden söz ediyor. SpaceX iki yayının yorum talebine de yanıt vermedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/31/xai-naacp-clean-air-act-lawsuit-dismissal.html"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Apple Intelligence, Çin'de iOS 27.3 ile kullanıma sunulacak",
+      "ozet": [
+        "The Verge'e göre Apple, Çin haber sitesinde yaptığı duyuruyla iOS 27.3 beta sürümünün 4 Kasım'da, tam sürümün Aralık'ta geleceğini açıkladı.",
+        "Yeni Siri gelmiyor; bildirim özetleri, gerçek zamanlı çeviri, yazım araçları, görsel zeka ve fotoğraftan nesne silme geliyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1023974/apple-intelligence-china-ios-27-3"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "DeepSeek, Claude Code'a rakip daha özerk bir kodlama ajanı prototipi yayımladı",
+      "ozet": [
+        "Bloomberg'e göre DeepSeek, Anthropic'in Claude Code'una meydan okumayı hedefleyen, daha özerk çalışan bir kodlama ajanının prototipini yayımladı.",
+        "Sayfa okunamadı (sayfa okunamadı; akış özeti); özellikler, model adı ve performans bilgisi alınamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-01/deepseek-drops-enhanced-coding-agent-with-aim-to-rival-anthropic"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Altman: RAM'in bilgisayarlarda değil veri merkezlerinde olması daha verimli",
+      "ozet": [
+        "The Verge'e göre Sam Altman, Cheeky Pint podcast'inde yerel çıkarım beklentisini eleştirdi; dünyanın kısıtlı DRAM arzının kişisel bilgisayarlarda \"zamanın yüzde 5'inde\" kullanılmasının…",
+        "Samsung ve SK Hynix'in çıktılarının büyük kısmı bulut işletmecileri ve Stargate gibi projelerle uzun vadeli sözleşmelere bağlanmış durumda."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-31/openai-sam-altman-samsung-executives-memory-crunch-deepens"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Apple CEO'su Ternus: \"Yapay zekayı yapay zeka olsun diye sunmak istemiyoruz\"",
+      "ozet": [
+        "TechCrunch'a göre Eylül başında CEO olan John Ternus, Wired'a verdiği röportajda Apple'ın yapay zekadaki konumundan memnun olduğunu söyledi.",
+        "Ternus, kullanıcının bir özelliğin yapay zekayla mı klasik yazılımla mı çalıştığını bilmesine gerek olmadığını söyledi; ajanların uygulamaları gereksiz kılıp kılmayacağı sorusuna ise ürün…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Dartmouth provostu, yapay zeka kullanımını bildirmediği için istifa etti",
+      "ozet": [
+        "Ars Technica'ya göre Santiago Schnell, bir akademik makalede ve Washington Post'taki köşe yazısında yayıncıların istediği yapay zeka kullanım bildirimini yapmadığının bir danışma…",
+        "Komite, Schnell'in kişisel LLM hesaplarının kayıtlarını vermediğini ve görüşmeyi kabul etmediğini (\"yetersiz işbirliği\") belirtiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "WSJ: Anthropic de kurucu kontrolünü koruyan hisse yapısıyla halka açılıyor",
+      "ozet": [
+        "WSJ'nin görüş/analiz yazısına göre Anthropic, kurucuların kontrolünü sürdüren paylaşım yapısıyla halka arz olan diğer sıcak teknoloji şirketlerine katılıyor.",
+        "Sayfa okunamadı (sayfa okunamadı; akış özeti); yapının ayrıntıları aktarılamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/ai/anthropic-ipo-dual-class-stock-founder-control-4c43a56d"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Meclis'teki Demokratlar, Adalet Bakanlığı'nın OpenAI'ı telif davasında desteklemesini eleştirdi",
+      "ozet": [
+        "NYT'ye göre Yargı Komitesi'nin üst düzey Demokrat üyeleri mahkemeye sundukları belgede, The New York Times'ın başını çektiği davada yayıncıları desteklediklerini belirtti.",
+        "Sayfa okunamadı (sayfa okunamadı; akış özeti); belgenin ayrıntıları aktarılamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The New York Times",
+          "url": "https://nytimes.com/2026/10/30/technology/house-democrats-openai-copyright-lawsuit.html"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Meta, Çinli Fourier ile insansı robot prototipi geliştirdi",
+      "ozet": [
+        "Haber, isimsiz \"konuya yakın kişilere\" dayanıyor; resmi teyit yok. Buna göre yaklaşık 48 kg ağırlığındaki robot dahili adıyla \"Max\" ve ikinci sürümü üzerinde çalışılıyor.",
+        "Meta'nın yorum yapıp yapmadığı akış özetinde yer almıyor. Sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/articles/meta-built-humanoid-prototype-chinese-startup-ramp-robotics-push"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "WSJ: Nvidia CEO'suna yakın bir Çinli yöneticinin Çin'e bilgi verdiğinden şüpheleniliyor",
+      "ozet": [
+        "WSJ, soruşturmacıların Alice Huang adlı kişinin Jensen Huang ile ilişkisi nedeniyle devşirildiğine inandığını yazıyor.",
+        "Nvidia'nın tutumu aktarılmıyor. Sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/chinese-executive-close-to-nvidia-ceo-suspected-of-giving-china-information-798eb6a1"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "\"Volta-Autodoxer\" adlı kötü amaçlı yazılım yapay zekayla kurban verilerini topluyor.",
+      "kaynak": "Wired, 31 Ekim"
+    },
+    {
+      "metin": "Yapay zeka ajanı canlı farenin beynine ilaç enjekte etti.",
+      "kaynak": "Wired, 31 Ekim"
+    },
+    {
+      "metin": "Veri merkezi borçlarının yapay zeka balonu endişesini besleyip beslemediği tartışılıyor.",
+      "kaynak": "BBC, 1 Kasım"
+    },
+    {
+      "metin": "Sydney'de sanatçılar yerel yapay zeka önerisine karşı birleşti.",
+      "kaynak": "The Guardian, 31 Ekim"
+    }
+  ]
+}

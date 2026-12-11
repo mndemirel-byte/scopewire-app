@@ -1,0 +1,279 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-27",
+  "kapsam": "26 Kasım 2026 ~08:00 – 27 Kasım 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli; ABD'de Şükran Günü tatili nedeniyle akış zayıf",
+  "one_cikanlar": [
+    "Nvidia, Güneydoğu Asya'ya sunucu sevkiyatını durdurdu",
+    "BoE: AI finansmanı karmaşık, döngüsel ve opak",
+    "SpaceX ve Musk her çocuğa iki hisse veriyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nvidia, Dell ve Super Micro dahil üretim ortaklarına Malezya, Singapur, Tayland ve Endonezya'ya sunucu sevkiyatını durdurmalarını söyledi",
+      "ozet": [
+        "WSJ'nin perşembe günkü haberine (TechCrunch aktarımı) göre Nvidia, bölgedeki ortaklarının ABD ihracat gereklerini karşılayıp karşılamadığını değerlendiriyor; FT'nin konuya yakın üç kişiye…",
+        "Semafor'a göre dört ülke, Çinli hiper ölçekli şirketlere ihracat kontrolüne tabi Nvidia çiplerine yasal erişim sunarak hızla büyümüştü; Nvidia'nın Singapur birimi 2025'te 104 milyar dolar…",
+        "Bloomberg'in akış özetine göre Singapur Başbakan Yardımcısı Gan Kim Yong, ülkenin gelişmiş yarı iletkenlere erişimi sürdürmek için ABD ile görüştüğünü söyledi (sayfa okunamadı)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (WSJ aktarımı)",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeast-asian-countries"
+        },
+        {
+          "ad": "The Next Web (FT ve Reuters aktarımı)",
+          "url": "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Bank of England Finansal İstikrar Raporu: AI finansmanı \"giderek daha karmaşık, döngüsel ve opak\", hiper ölçekli şirketlerin tahvil ihracı 2026'da 305 milyar doları aşacak",
+      "ozet": [
+        "26 Kasım tarihli rapora göre Finansal Politika Komitesi, \"derinleşen AI bağlantılı karşılıklı bağımlılıkların birden fazla riskin aynı anda gerçekleşme olasılığını artırdığını\" yazıyor: AI…",
+        "Siber tarafta rapor, temmuzdan bu yana öncü AI yetkinliklerinin özellikle ajanlar ve açık ağırlıklı modellerde arttığını, \"son olayların tekil ajanları ve çok ajanlı dinamikleri hizalama…",
+        "Sermaye tarafında komite döngüsel sermaye tamponunu yüzde 2'de tuttu; PRA, yurt içi kredilere ilişkin asgari gerekleri düşürmek için istişareye çıkacak, büyük Birleşik Krallık bankalarının…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+        },
+        {
+          "ad": "Reuters (WKZO aktarımı)",
+          "url": "https://wkzo.com/2026/11/26/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges/"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "SpaceX, aktif her Trump Hesabı'na yeni ihraç edilmiş bir A sınıfı hisse verecek, Musk aynı sayıda hisseyi kişisel olarak eşleyecek",
+      "ozet": [
+        "SpaceX'in 25 Kasım tarihli yatırımcı duyurusuna göre şirket, çocuklar için vergi avantajlı yatırım hesabı olan \"şu anda aktif\" her Trump Hesabı'na bir A sınıfı adi hisse katkısı yapacak…",
+        "Guardian'a göre SpaceX hissesi çarşamba günü 127,44 dolardan kapandı, bu da sözü yaklaşık 18 milyar dolar ediyor; Beyaz Saray geçen ay yaklaşık 70 milyon hesap açıldığını söylemişti…",
+        "Guardian bağışı, teknoloji şirketlerinin AI patlamasının getirisini nasıl paylaştıracağı tartışmasına bağlıyor: Bu ay halka açılan Anthropic hisselerinin yüzde 5'ini \"kamu yararı\" fonuna…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "SpaceX Yatırımcı İlişkileri",
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/26/elon-musk-pledges-to-give-two-spacex-shares-to-every-child-in-the-us"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "NVIDIA, 0,6 milyar parametreli belge modeli Nemotron 3.5 Parse için yaklaşık 19 milyon örneklik üç açık veri kümesi",
+      "ozet": [
+        "NVIDIA'nın 26 Kasım tarihli Hugging Face yazısına göre Synthetic Charts V1 (9,98 milyon örnek), Synthetic Tables V1 (1 milyon) ve OCR Synthetic Multilingual v2 (7,9 milyon) veri kümeleri…",
+        "Şirketin eşleştirilmiş geliştirme kontrol noktalarına göre doğrulanabilir ödüllü pekiştirmeli öğrenme (GRPO) döngüye giren sayfa sayısını 126'dan 29'a, 9.000 token sınırına çarpan sayfa…",
+        "Yazı, Parse 2.0'dan 3.5'e mimari değişiklikleri (sabit 2048×1664 tuval yerine dinamik NaViT girişi, çapraz dikkat yerine nedensel önek olarak görsel tokenlar, GQA-8 dikkat, yerleşik çok…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA (Hugging Face)",
+          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Bureau of Investigative Journalism ve Guardian: İngiltere ve Galler'de 2026'da en az 25 dava açıklanmamış AI kullanımından etkilendi",
+      "ozet": [
+        "Guardian'ın 26 Kasım tarihli özel haberine göre Bureau'nun yayımlanmış kararları taramasında bu yıl en az 25 davada sorun saptandı: Yüksek Mahkeme'de vergi avukatları arasındaki bir davada…",
+        "Temyiz Mahkemesi, ağır yaralama davasında soruşturma memurunun annenin ifade transkriptini Microsoft Copilot'a yükleyip \"en yüksek cezayı sağlayacak, yargıcı ağlatacak\" mağdur beyanı…",
+        "Yüksek Mahkeme yargıcı Lord Sales geçen hafta mahkemenin AI konusunda \"giderek daha kaygılı\" olduğunu, asıl tehlikenin \"insanların makinenin yanıldığını anlama yetisini yitirmesi\" olduğunu…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/26/dozens-of-court-cases-in-england-and-wales-affected-by-undisclosed-ai-use-in-2026"
+        },
+        {
+          "ad": "Bureau of Investigative Journalism",
+          "url": "https://www.thebureauinvestigates.com/stories/2026-11-26/ai-is-throwing-the-court-system-into-disarray"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Wired: Meta, Birleşik Krallık finans düzenleyicisi FCA'nın Muse ajanını kum havuzunda ortak test etme önerisini geri çevirdi",
+      "ozet": [
+        "Wired'a göre FCA inovasyon başkanı Colin Payne, Meta'nın geçen hafta yapılan ortak test önerisini reddettiğini söyledi; Payne salı günü AI şirketi Whitespace'in panelinde \"sokağa inen…",
+        "FCA özellikle ajanların ödemeleri nasıl yapacağını anlamak istiyor: Sainsbury's, Marks & Spencer, Ocado, Debenhams Group ve Currys, Muse'un sitelerine erişimini kolaylaştırmak için Meta…",
+        "Wired'a göre eylüldeki çıkıştan bu yana Kuzey Amerika'da 10 milyondan fazla kullanıcı Muse kurdu; Guardian da işverenlerden personelin asistanları iş e-postalarına ve veritabanlarına…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/26/employers-do-you-have-concerns-about-the-rollout-of-muse-and-other-ai-agents"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Hollanda hükümeti, ASML'nin Çin'e DUV makine satış ve servisini kısıtlayacak ABD MATCH Yasası'na karşı çıktı",
+      "ozet": [
+        "NL Times'a göre Sjoerd Sjoerdsma perşembe günü Meclis'te önerilen ABD kısıtlamalarının \"çok, çok ileri gittiğini\", meselenin \"ulusal çıkar\" olduğunu ve yasanın ABD kısıtlamalarını sınır…",
+        "Taipei Times'a göre Multilateral Alignment of Technology Controls on Hardware (MATCH) Yasası, Hollanda ve diğer müttefiklerin ASML makineleri dahil gelişmiş ekipman ihracat kontrollerini…",
+        "Dünkü bültende ASML CEO'su Fouquet'nin Semafor'a ihracat kontrollerinin Çin'i \"iki, üç kat daha fazla geliştirmeye\" itmemesi gerektiğini söylediğini aktarmıştık."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NL Times",
+          "url": "https://nltimes.nl/2026/11/26/netherlands-draws-line-us-plan-restrict-asml-exports-china"
+        },
+        {
+          "ad": "Taipei Times (Reuters aktarımı)",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868456"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/26/2026/dutch-lawmakers-condemn-us-legislation-curbing-chip-exports"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Ai2 araştırması: 17 bilim insanıyla yapılan görüşmelerde bilimsel AI ajanlarına güven için beş boyut (doğrulama, gizlilik, nesnellik, hesap verebilirlik, şeffaflık) tanımlandı",
+      "ozet": [
+        "Allen Institute for AI'ın 25 Kasım tarihli blog yazısına ve Carnegie Mellon ile New Mexico Üniversitesi'nden ortak yazarlı makaleye göre ekip, doğa, uygulamalı ve sosyal bilimlerden 17…",
+        "Görüşmeciler somut güvenlik önlemleri istedi: literatür taramasında gözden kaçan karşıt kanıtları ölçen test, kodlama ajanının yetki alanı dışındaki dosyalara erişip erişmediğini…",
+        "Ai2 öneri olarak araştırmacıların ajan katkılarını inceleyebilmesini, hangi işi devredeceğini seçebilmesini ve kendi uzmanlığını geliştirme fırsatını korumasını, ajan eylemlerinin şeffaf…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ai2 (Hugging Face)",
+          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+        },
+        {
+          "ad": "Ai2 makalesi (PDF)",
+          "url": "https://allenai.org/papers/responsible-ai-survey"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: SAP, yazılım işini \"AI çağına\" uyarlamak için en az 10 bin pozisyonu (küresel iş gücünün en az yüzde 9'u) kaldırmayı planlıyor",
+      "ozet": [
+        "Bloomberg'in 26 Kasım tarihli haberine (Yahoo Finance aktarımı) göre tüm birimlerden olası kesintileri belirlemeleri istendi, odakta ürün-mühendislik ve satış var; sayı kesinleşmedi ve…",
+        "Bağlam: Bloomberg'e göre SAP 110 binden fazla kişi çalıştırıyor, en büyük pay Almanya'da; Alman çalışan konseyi bu yıl 2028'e kadar istihdam garantisi aldı.",
+        "CFO Dominik Asam geçen hafta Morgan Stanley konferansında personel sayısının yıl içinde \"biraz arttığını\" ve bu eğilimin tersine dönmemesine \"gerçekten şaşıracağını\" söylemişti."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (Yahoo Finance aktarımı)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/ef05b4ab-7944-44ae-ad00-15475f8c1ec9"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Semafor: Citi ve JPMorgan dahil bankalar, AI altyapı kredisi portföylerini yatırımcılara pazarlıyor ya da sentetik risk transferiyle zarar riskini bilanço dışına taşıyor",
+      "ozet": [
+        "Semafor'un 26 Kasım tarihli \"özel\" haberine göre bankalar AI bağlantılı kredi portföylerini riski yönetmek ya da bazı durumlarda daha fazla AI kredisi vermeye hazırlanmak için pazarlıyor…",
+        "Semafor, AI altyapısına kredi veren bankaların, AI yükümlülüklerini bilanço dışına taşımaya çalışan hiper ölçekli şirketleri izlediğini, AI borç ihracının ABD Hazine tahvillerini bile…",
+        "Bloomberg'in akış özetine göre Çinli bir hedge fonu yıldızının kurduğu AI girişimi, insanlar yerine AI ajanları için tasarlanmış işletim sisteminin çekirdeğini ilk ürün olarak yayımlamaya…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt"
+        },
+        {
+          "ad": "Bloomberg (AI işletim sistemi)",
+          "url": "https://bloomberg.com/news/articles/2026-11-27/china-hedge-fund-star-builds-operating-system-kernel-for-ai"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Bloomberg'e göre yabancı fonlar kasımda rekor miktarda Tayvan hissesi sattı, FT'ye göre küresel hisseler AI riskleri üzerine dalgalı ABD seansının ardından perşembe yükseldi.",
+      "kaynak": "Bloomberg ve FT, 27 Kasım; okunamadı"
+    },
+    {
+      "metin": "TechCrunch'ın analizine göre Huang ilk genel toplantısında davranış kurallarını ihlal ettiğini kabul etti ama bunun otomatik işten çıkarma anlamına gelmediğini söyledi; LRN'den Matt Plass cezasız ihlalin asıl riskinin kültürel olduğunu…",
+      "kaynak": "TechCrunch, 25 Kasım"
+    },
+    {
+      "metin": "Guardian, büyük bir teknoloji şirketinde \"kıdemli AI lideri\" olduğunu söyleyen isimsiz bir yazarın sektörün güvenliği, veri korumasını ve gizliliği kâr uğruna kenara ittiğini savunan yazısını yayımladı.",
+      "kaynak": "The Guardian, 26 Kasım; isimsiz"
+    },
+    {
+      "metin": "Axios'a göre önde gelen Demokratlar, OpenAI ve Anthropic çalışanlarının en güçlü modellerin güvenle yayımlanamayacağından korktuğuna dair haberlerin ardından AI geliştirmeye yeni kısıtlamalar istedi.",
+      "kaynak": "Axios, 25 Kasım; okunamadı"
+    },
+    {
+      "metin": "FT'ye göre Teksas, kampanyasında yeni projeleri dizginleme sözü veren Demokrat Vali Gina Hinojosa göreve başlamadan veri merkezi izinlerine yeniden başladı; NextEra-Dominion birleşmesi AI elektrik maliyetlerine tepki nedeniyle muhalefetle…",
+      "kaynak": "FT, 26 Kasım; okunamadı"
+    },
+    {
+      "metin": "ggml ekibi, AMD Ryzen ve Radeon donanımında llama.cpp çıkarım hızını haftalık izleyen açık bir kıyaslama panosu yayımladı.",
+      "kaynak": "Hugging Face, 26 Kasım"
+    }
+  ]
+}

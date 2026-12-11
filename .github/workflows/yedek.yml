@@ -1,0 +1,52 @@
+# Yedek yol: ajan o günün poster verisini göndermediyse, bülteni modelsiz ayrıştırıcıyla çevirir.
+# Ajan sonradan kendi dosyasını gönderirse bu dosyanın üzerine yazar (bkz. docs/poster-yonergesi.md).
+name: Yedek poster verisi
+
+on:
+  schedule:
+    - cron: "30 7 * * *" # 10:30 İstanbul; bülten ~09:00'da yayımlanır
+  workflow_dispatch:
+    inputs:
+      tarih:
+        description: "YYYY-AA-GG (boş bırakılırsa bugün)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yedek
+  cancel-in-progress: false
+
+jobs:
+  yedek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Gün dosyası yoksa bültenden üret
+        env:
+          GIRDI: ${{ inputs.tarih }}
+          BULTEN_DEPOSU: mndemirel-byte/ai-bulten
+        run: |
+          set -euo pipefail
+          TARIH="${GIRDI:-$(TZ=Europe/Istanbul date +%F)}"
+          if ! [[ "$TARIH" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "Geçersiz tarih: $TARIH"; exit 1
+          fi
+          if [ -f "data/$TARIH.json" ]; then
+            echo "data/$TARIH.json zaten var; yedek yola gerek yok."; exit 0
+          fi
+          URL="https://raw.githubusercontent.com/$BULTEN_DEPOSU/main/_posts/${TARIH:0:7}/${TARIH}-gunluk-bulten.md"
+          if ! curl -fsSL "$URL" -o /tmp/bulten.md; then
+            echo "$TARIH için bülten bulunamadı; bugün poster üretilmedi."; exit 0
+          fi
+          node scripts/markdown-cevir.mjs /tmp/bulten.md --kisalt --cikti "data/$TARIH.json"
+          node scripts/dogrula.mjs "data/$TARIH.json"
+          git config user.name "scopewire-yedek"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "data/$TARIH.json"
+          git commit -m "Poster (yedek): $TARIH"
+          git push

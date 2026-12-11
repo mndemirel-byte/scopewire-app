@@ -1,0 +1,202 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-05",
+  "kapsam": "4 Kasım 2026 sabahı – 5 Kasım 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Seçimlerde veri merkezi kısıtlamaları öne çıktı",
+    "OpenAI, Codex için Pierre'i satın alıyor",
+    "Meta, yapay zeka kodlama girişimi Conductor'ı aldı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Seçimlerde yerel veri merkezi kısıtlamalarının çoğu kabul edildi",
+      "ozet": [
+        "The Verge'e göre 45 yerel oylamada veri merkezleri doğrudan soruldu ve Redbud Consulting'in takibine göre 33'ünün sonucu geliştirmeyi kısıtlıyor.",
+        "NBC'nin çıkış anketinde seçmenlerin yüzde 76'sı kendi bölgesinde veri merkezine karşı çıktı.",
+        "Analistler kısıtlamaların büyük oranda 2028 projelerini etkileyeceğini, inşaatı süren veya onaylanmış tesisleri ise çoğunlukla etkilemeyeceğini söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/policy/1026365/data-centers-midterms-results"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, Codex'i güçlendirmek için Pierre Computer Company'yi satın alıyor",
+      "ozet": [
+        "OpenAI'ın duyurusunun akış özetine göre şirket, Codex'in kod yazma, anlama ve inceleme araçlarını genişletmek için Pierre'i satın alıyor.",
+        "WSJ'ye göre Pierre'in açık kaynak projeleri ücretsiz kalacak, Code Storage müşterileri aracı satın alma sonrasında da kullanabilecek. Codex zaten Pierre'in açık kaynak araçlarını kullanıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/openai-to-acquire-pierre"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta, yapay zeka kodlama girişimi Conductor'ı satın aldı",
+      "ozet": [
+        "TechCrunch'a göre Conductor, kullanıcıların birden çok yapay zeka ajanını paralel çalışma alanlarında çalıştırarak yazılım projesi başlatmasını sağlıyor.",
+        "Conductor'ın bulut hizmeti 20 Kasım'da kapanacak, ardından kullanıcı verileri silinmeye başlanacak. CEO Charlie Holtz \"erken gelecek yıl\" yeni bir arayüz sözü verdi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "ChatGPT artık animasyonlu GIF üretiyor; Images 2.6 yayında",
+      "ozet": [
+        "The Verge'e göre kullanıcılar komut veya yüklenen fotoğrafla GIF üretebiliyor, animasyon hızını ve tek tek kareleri ChatGPT içinde düzenleyebiliyor.",
+        "OpenAI, haftalık üretilen görsel sayısının ChatGPT ve API genelinde 4 milyarı aştığını söyledi; eylülde bu sayı 3 milyardı. API'ye GPT-Image-2.6 Flare ve Sunburst ekleniyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Teknoloji sektörü seçim sonucunu \"teknoloji karşıtı değil, Trump karşıtı\" diye yorumluyor",
+      "ozet": [
+        "Ars Technica'ya göre sektör çevrelerinden Chamber of Progress CEO'su Adam Kovacevich, sonuçların yapay zekaya karşı bir seçmen mandası göstermediğini, veri merkezi yasaklarına karşı çıkan…",
+        "Karşı görüşte Leadership Conference'tan Alejandra Montoya-Boyer, NBC anketine dayanarak seçmenlerin yarısından fazlasının yapay zeka ve veri merkezlerini oyunda önemli bir etken saydığını…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Uber: Üçüncü taraf yapay zeka ajanları üç ayda yalnızca 4 yolculuk ayarladı",
+      "ozet": [
+        "The Verge'e göre Uber yöneticileri kazanç görüşmesinde, üçüncü çeyrekte ajanların 4 yolculuk ayarladığını, Halloween haftasında yaklaşık 500 Uber Eats siparişi verdiğini açıkladı.",
+        "Uber ilk kez bu rakamı paylaştı. Ajanların uygulamaları devre dışı bırakacağı yönündeki endişe şimdilik küçük görünüyor; CEO Dara Khosrowshahi üçüncü taraflarla çalışmaya açık olduklarını…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/transportation/1026306/uber-ai-agents-q3-earnings-disintermediation"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Apple'ın mühendislik ekiplerinin yapay zeka harcamasını kıstığı bildiriliyor",
+      "ozet": [
+        "TechCrunch, Bloomberg'e atıfla Apple'ın ekim ayında mühendislik ekipleri için günlük yapay zeka harcama sınırını 300 dolardan 200 dolara indirdiğini, bazı sınırların 100 dolara düşeceğini…",
+        "TechCrunch, Apple'dan yorum istediğini belirtiyor. Haber, şirketlerin artan token faturaları nedeniyle kullanımı sınırladığı eğilimine işaret ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Bloomberg aktarımı)",
+          "url": "https://techcrunch.com/2026/11/04/apple-is-reportedly-cutting-budgets-for-its-internal-ai-usage"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Microsoft, Nscale'in Teksas veri merkezi sözleşmesini büyütme seçeneğini reddetti",
+      "ozet": [
+        "Financial Times'ın başlık ve özetine göre Microsoft, İngiltere merkezli Nscale ile Teksas'taki veri merkezi sözleşmesini iki katından fazlasına çıkarma seçeneğini kullanmadı.",
+        "Metin okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/668e6ef8-88a1-4bef-8664-8f495baf09f8"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Palo Alto Networks'ün Clutch Security'yi yaklaşık 500 milyon dolara almak için görüştüğü bildiriliyor",
+      "ozet": [
+        "The Information, üç yıllık İsrailli güvenlik girişimi Clutch Security için görüşmeler yapıldığını \"konuya yakın kişilere\" dayandırarak yazıyor.",
+        "İsimsiz kaynaklara dayanıyor; resmi teyit yok. Şirketlerin yorum yapıp yapmadığı akış özetinde görünmüyor (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/articles/palo-alto-networks-talks-pay-500-million-ai-security-startup"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Alphabet'in Isomorphic Labs'ının yaklaşık 5 milyar dolar toplamak için görüştüğü bildiriliyor",
+      "ozet": [
+        "Bloomberg, ilaç keşfinde yapay zeka kullanan Isomorphic Labs'ın yaklaşık 5 milyar dolarlık yeni fon için görüştüğünü \"konuya yakın kişilere\" dayandırarak yazıyor.",
+        "İsimsiz kaynaklara dayanıyor; resmi teyit yok, şirket yorum vermedi mi belirtilmiyor (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-04/isomorphic-labs-in-talks-for-about-5-billion-in-funding"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Nothing CEO'su yapay zeka odaklı cihazın gelecek ay çıkacağını söyledi.",
+      "kaynak": "TechCrunch, 4 Kasım"
+    },
+    {
+      "metin": "CrowdStrike, kontrolden çıkan ajanları durduran \"AI kill switch\" çıkardı.",
+      "kaynak": "CNBC, 3 Kasım"
+    },
+    {
+      "metin": "Qualcomm, telefon satışları düşerken veri merkezlerine yöneliyor.",
+      "kaynak": "The Verge, 5 Kasım"
+    },
+    {
+      "metin": "Brezilya mahkemesi Meta'nın yerel medyayı yapay zeka eğitiminde kullanmasını sınırladı.",
+      "kaynak": "Semafor, 4 Kasım"
+    }
+  ]
+}

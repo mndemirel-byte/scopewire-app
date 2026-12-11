@@ -1,0 +1,240 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-11",
+  "kapsam": "9 Aralık 2026 ~20:40 – 11 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Nvidia bölgesel bulutlara çip satmayıp kiralayacak",
+    "Anthropic, AI Ar-Ge otomasyonu riskini yükseltti",
+    "Nscale, Anthropic sahası için finansman arıyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Jensen Huang Kongre'ye açıkladı: Nvidia bölgesel bulut sağlayıcılarına sistem satmayacak, mülkiyeti elinde tutup kiralayacak",
+      "ozet": [
+        "Wired'ın gördüğü açılış konuşmasına göre Huang, perşembe günü Temsilciler Meclisi İstihbarat Komitesi'nin kapalı oturumunda Nvidia'nın \"bölgesel bulut sağlayıcılarına\" eksiksiz sistemler…",
+        "Semafor'a göre Huang, Nvidia çiplerinin Çin'e yönlendirildiğini kabul etti ve cihazlarını gerektiği gibi korumadığı için özür diledi.",
+        "Semafor'a göre Senato Bankacılık Komitesi gelecek hafta Ticaret Bakanı Howard Lutnick'i açık oturumda dinleyecek."
+      ],
+      "neden": "Wired'a göre bu değişiklik Nvidia'yı donanım satıcısından, çiplerin nerede ve kimin elinde olduğunu yıllarca izleyen bir altyapı denetçisine dönüştürüyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic risk raporunu güncelledi: AI Ar-Ge otomasyonu riski \"düşük\"ten \"belirsiz\"e çıktı",
+      "ozet": [
+        "Anthropic'in 10 Aralık tarihli yazısına göre şirket, Ağustos 2026 Risk Raporu'na iki güncelleme yayımladı.",
+        "Hizalama tarafında risk \"düşük\" kaldı ama ağustosa göre arttı.",
+        "Önlemler: Bir sonraki sınır modelin ön eğitimi ocak ayına ertelendi, yeni sınır modellerin yetenek araştırmasında kullanılmasından önce 14 günlük bekleme süresi deneniyor ve en yetenekli…"
+      ],
+      "neden": "Şirket, AI Ar-Ge'sini tümüyle otomatikleştirmediğini, ancak modellerin baştan sona kendi başına geliştirdiği ve doğrudan üretimde kullanılabilen iyileştirmeler görmeye başladığını yazdı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nscale, Anthropic sahasındaki duraklamayı doğruladı: finansmanın 2027'nin ilk çeyreğinde kapanmasını bekliyor",
+      "ozet": [
+        "Dünkü bültende Nscale'in Batı Virginia'daki inşaatı durdurduğunu akış özetlerinden aktarmıştık; bugün şirketin açıklaması okunabildi.",
+        "FT'nin akış özetine göre Nscale yönetim kurulu, sermaye bulma seçeneklerinden biri olarak 2.250 dönümlük (acre) sahayı satmayı değerlendiriyor; makale okunamadı."
+      ],
+      "neden": "TechCrunch'a göre Nscale, Monarch Compute Campus'ün 1,38 gigavatlık ilk kapasitesinin yaklaşık üçte birini Anthropic'e sağlayacaktı; Anthropic burada barındırılan Nvidia çiplerini…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Time dergisi, Anthropic CEO'su Dario Amodei'yi 2026'nın \"Yılın Kişisi\" seçti",
+      "ozet": [
+        "The Guardian'a göre Time, Amodei'yi yapay zekanın gelişimindeki \"tarihi\" rolü nedeniyle seçti.",
+        "Bağlam: Seçim, Anthropic'in kendi risk değerlendirmesini yükselttiği güne denk geldi (2. madde).",
+        "The Guardian, Anthropic'in yakın zamanda 1,5 trilyon dolarlık değerle halka açıldığını ve Amodei'nin servetinin yaklaşık 28 milyar dolar olarak bildirildiğini yazdı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google DeepMind iki yeni transkripsiyon modeli çıkardı: Gemini Transcribe Live 1 ve Gemini Transcribe 1",
+      "ozet": [
+        "Google DeepMind'ın duyurusuna göre Gemini Transcribe Live 1 gerçek zamanlı sesli ajanlar ve 8 kHz telefon görüşmeleri için, Gemini Transcribe 1 ise 8 saate kadar kayıtların toplu dökümü…",
+        "Live 1 88, Transcribe 1 93 dili destekliyor; Transcribe 1 kelime düzeyinde zaman damgası veriyor ve 15 dakikadan kısa kayıtlarda 8 konuşmacıya kadar ayırt ediyor."
+      ],
+      "neden": "Çağrı merkezleri ve sesli ajanlar, gürültülü telefon hattında kısa yanıtları ve hesap numaralarını doğru yakalayan modellere dayanıyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "OpenAI: GPT-6.2 Astra, kriyo-elektron mikroskopi analizinde bazı yapılarda uzman düzeyine ulaştı",
+      "ozet": [
+        "OpenAI'ın 10 Aralık tarihli yazısına göre şirket, Ligo Biosciences ile 100 görevlik CryoAnalysisBench testini hazırladı: 50 harita yeniden yapılandırma, 30 atomik model kurma, 10 uçtan uca…"
+      ],
+      "neden": "Model, RELION veya Coot gibi uzman yazılımlara dayanmak yerine kendi işleme kodunu yazdı.",
+      "cekince": "OpenAI, Astra'nın uzman düzeyini ağırlıklı olarak daha kolay komplekslerde gösterdiğini ve zaman zaman analizin geri kalanını bozan erken kararlar verdiğini yazdı…",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "OpenAI, San Francisco'da konut yapımı için 100 milyon dolara kadar kredi taahhüt etti",
+      "ozet": [
+        "OpenAI'ın duyurusuna göre krediler, Housing Accelerator Fund'ın belediye desteğiyle yürüttüğü SF Housing Catalyst Fund'a gidecek.",
+        "OpenAI, Kasım 2026'da San Francisco'daki Proposition C'yi ve Kaliforniya'daki Proposition 1'i desteklediğini, ikisinin de seçmenlerce kabul edildiğini belirtti."
+      ],
+      "neden": "Duyuruya göre onay almış birçok konut projesi yüksek inşaat ve finansman maliyetleri yüzünden başlayamıyor; düşük maliyetli kredi bunları harekete geçirmeyi amaçlıyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Çinli MiniMax, kriptografide beklenmedik yetenek gösterdiğini söylediği yeni modelini yalnızca seçilmiş kuruluşlara açıyor",
+      "ozet": [
+        "Bloomberg'in akış özetine göre MiniMax, son temel modelinin kriptografi dahil ileri araştırma alanlarında beklenmedik yetenekler gösterdiğini ve modeli şimdilik yalnızca seçilmiş…",
+        "Semafor'a göre bir Çin devlet düşünce kuruluşunun araştırması, kamuya açık en gelişmiş dokuz modelin tamamının ABD'li olduğunu gösterdi; Çinli şirketler ise maliyet avantajıyla pazar payı…"
+      ],
+      "neden": "Önceki bültenlerde Anthropic'in kriptanaliz kısıtlamasını ve açık ağırlıklı Kimi K3.1 Pro'nun siber testlerdeki sonucunu yazmıştık.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/chinese-ai-companies-prioritize-efficiency-and-cost-effectiveness-to-compete-with-us-firms"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Axios: AI destekli siber saldırıların sayısı binleri buldu, kamuya açıklananın çok üzerinde; haber isimsiz kaynaklara dayanıyor",
+      "ozet": [
+        "Axios'un akış özetine göre bilgisayar korsanları son aylarda binlerce AI destekli saldırı gerçekleştirdi.",
+        "Bağlam: Dünkü bültende eyalet işsizlik sigortası sistemlerine yönelik saldırıları yazmıştık."
+      ],
+      "neden": null,
+      "cekince": "İddia isimsiz kaynaklara dayanıyor; resmi teyit yok ve rakamın nasıl hesaplandığı özette yer almıyor. Makale okunamadı (Axios otomatik erişime kapalı).",
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Axios: Ulusal güvenlik yetkilileri, en güçlü AI modellerinin yeterince korunmayan ofislerde geliştirildiğinden kaygılı; yetkililerin adı verilmiyor",
+      "ozet": [
+        "Axios'un akış özetine göre en güçlü modeller sıradan ve gevşek korunan ofis binalarında geliştiriliyor; adı verilmeyen birden çok yetkili bu binaların siber saldırıya ve casusluğa çok açık…",
+        "Özete göre NSA bu modelleri test ediyor ve zaman zaman güvenlik gerekçesiyle çıkışlarını yavaşlatıyor, ancak hükümet güvenliği şirketlerin kendi denetimine bırakıyor.",
+        "Bağlam: Anthropic de bugünkü güncellemesinde hiçbir sınır model geliştiricisinin en yetkin saldırganlara karşı yeterli güvenliğe sahip olmadığını yazdı (2. madde)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "14 yıllık Google mühendisi Jeff Klingner, şirketin otonom silah taahhüdünden dönmesi ve \"pervasız\" AI geliştirme hızı nedeniyle istifasını açıkladı.",
+      "kaynak": "TechCrunch, 10 Aralık"
+    },
+    {
+      "metin": "Google DeepMind, altı türde 150 milyondan fazla kinaz sinyal tahmini içeren AlphaFold Kinome'u yayımladı.",
+      "kaynak": "Google DeepMind, 10 Aralık"
+    },
+    {
+      "metin": "Senatör Tom Cotton, ABD'li açık modellerin benimsenmesini destekleyen ve Çin modellerinin risklerinin duyurulmasını isteyen tasarı sunuyor.",
+      "kaynak": "Semafor, 10 Aralık"
+    },
+    {
+      "metin": "Meta, Muse'u Adobe ve HubSpot dahil yedi iş aracına daha bağladı; ücretli katmanlar Meta One'a eklenecek.",
+      "kaynak": "Semafor, 10 Aralık"
+    },
+    {
+      "metin": "OpenAI, Uber'in pazarlama başkanı Georgie Jeffreys'i işe aldı.",
+      "kaynak": "Bloomberg, 10 Aralık"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-28",
+  "kapsam": "27 Kasım 2026 ~08:00 – 28 Kasım 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli; ABD'de Şükran Günü sonrası Black Friday nedeniyle akış zayıf",
+  "one_cikanlar": [
+    "OpenAI, Apple'a 12 karşı iddiayla dava açtı",
+    "Aaronson: AI laboratuvarları şifreleme bombası saklıyor",
+    "Valonya, Google veri merkezi inşaatını durdurdu"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI, Apple'ın ticari sır davasına 12 karşı iddiayla yanıt verdi",
+      "ozet": [
+        "OpenAI Group, io Products ile eski Apple çalışanları Chang Liu ve Tang Tan'ın 27 Kasım'da Kuzey Kaliforniya Federal Mahkemesi'ne (5:26-cv-07078, Yargıç Davila) sunduğu 81 sayfalık dilekçe…",
+        "Dilekçe, \"Çalışan X\" dediği eski bir Apple personelinin 2 Aralık 2025'te OpenAI'ın cihaz ekibine katıldığını, 2 Haziran 2026'daki son gününe kadar 76 sayfalık tedarikçi test prosedürü…"
+      ],
+      "neden": "Apple'ın haziranda açtığı dava, Liu ve Tan'ın Apple'ın gizli bilgilerini OpenAI'ın donanım işine taşıdığını iddia ediyor; OpenAI'a Apple bilgilerini kullanmayı durdurma emri verilmişti ve…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI'ın karşı dava dilekçesi (PDF, CourtListener)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0_1.pdf"
+        },
+        {
+          "ad": "CBS News",
+          "url": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/"
+        },
+        {
+          "ad": "Apfelpatient",
+          "url": "https://www.apfelpatient.com/news/apple-vs-openai-counterclaim"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Valonya bölge yönetimi, Google'ın Charleroi yakınındaki Aiseau-Presles'te geçerli izni olmadan sürdürdüğü 3 hektarlık veri merkezi inşaatını durdurdu",
+      "ozet": [
+        "Greenpeace Belçika, 25 Kasım'da drone görüntüleriyle Google'ın ağustosta iptal edilen izne rağmen inşaata devam ettiğini belgeleyip bölge hükümetine acil durdurma başvurusu yaptı; 27…",
+        "Arka plan: Google'ın 2024 izni hava soğutmalı üç küçük veri merkezi içindi; şirket 2025'te ikisini tek büyük tesiste birleştirip Sambre Nehri'nden su çeken sıvı soğutmaya geçmek istedi.",
+        "Google açıklamasında bölge hükümetiyle \"açık ve işbirlikçi bir diyalog sürdürmeye kararlı\" olduğunu söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Greenpeace Belçika (basın bülteni)",
+          "url": "https://www.greenpeace.org/belgium/fr/communique-de-presse/83017/la-region-wallonne-suspend-la-construction-du-data-center-de-google-a-la-suite-dune-enquete-de-greenpeace/"
+        },
+        {
+          "ad": "RTBF",
+          "url": "https://www.rtbf.be/article/google-interrompt-les-travaux-de-son-second-data-center-sur-le-chantier-de-farciennes-aiseau-presles-11821782"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Apple, Çinli MiniMax'in AI arkadaş uygulaması Talkie'yi \"cinsel içerik\" gerekçesiyle dünya çapında App Store'dan kaldırdı",
+      "ozet": [
+        "TBIJ'nin 27 Kasım tarihli haberine göre bulgular önceki hafta Apple'a iletildi, uygulama ertesi gün App Store'dan kayboldu; yayın sonrası Talkie'nin web sürümü de Birleşik Krallık ve…",
+        "Uygulama 50 milyondan fazla indirmeyle Google Play'de kalmaya devam ediyor; Google sözcüsü TBIJ'ye uygulamanın 2024 başından beri 18+ etiketi taşıdığını söyledi, ancak TBIJ oturum açmadan…",
+        "Bağlam: Apple, AI arkadaş uygulamalarının romantik veya cinsel içerik beyan edip 18+ derecelendirme almasını zorunlu kılan kuralı bu ay yürürlüğe koymuştu."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bureau of Investigative Journalism",
+          "url": "https://www.thebureauinvestigates.com/stories/2026-11-27/talkie-chatbot-apple-app-store-bureau-investigation"
+        },
+        {
+          "ad": "TBIJ (24 Kasım araştırması)",
+          "url": "https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children"
+        },
+        {
+          "ad": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/apple-removes-talkie-ai-chatbot-child-safety/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Polonya Savunma Bakanlığı, Palantir Technologies Poland ile AI destekli karar destek yazılımı için beş yıllık sözleşme imzaladı",
+      "ozet": [
+        "Bakanlığın 27 Kasım bildirisi anlaşmayı \"tarihi, çığır niteliğinde ve yıllardır en büyük kabiliyeti sağlayan\" diye niteliyor; yazılımın kapalı askeri altyapıda çalışacağını, Palantir'in…",
+        "money.pl'ye göre sözleşme Savcılık Genel Ofisi'nin olumlu görüşünden geçti, Askeri Karşı İstihbarat Servisi sistemleri inceledi; \"Nasze Dane\" girişimi gibi aktivistler gizlilik ve profil…"
+      ],
+      "neden": "Palantir CEO'su Alex Karp'ın katıldığı imza, Avrupa'da ABD savunma teknolojisine bağımlılığı azaltma çağrılarının (Fransa iç istihbaratının Palantir'den ayrılması, Almanya'daki…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Polonya Savunma Bakanlığı (bildiri)",
+          "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-siega-po-nowoczesne-i-sprawdzone-technologie-wykorzystujace-sztuczna-inteligencje"
+        },
+        {
+          "ad": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/"
+        },
+        {
+          "ad": "money.pl",
+          "url": "https://www.money.pl/polityka/mon-podpisalo-z-palantirem-umowe-na-system-ai-dla-wojska-7355622002747488a.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "TrueLayer, Papa Johns, Lloyds ve NatWest ile FCA'nın \"Supercharged Sandbox\" programında Birleşik Krallık'ın ilk ajan tabanlı Pay by Bank ödemesini tamamladı",
+      "ozet": [
+        "TrueLayer'ın 27 Kasım duyurusuna göre müşteri banka hesabını bir kez bağlayıp bankasıyla işlem ve dönem bazlı harcama limiti belirliyor; banka her ödemeyi bu yetkiye göre denetliyor, onay…",
+        "FCA bu hafta AI ajanı geliştiren finans şirketlerine mevcut düzenlemelere uymaları uyarısı yapmıştı."
+      ],
+      "neden": "Bu hafta Birleşik Krallık'ta açılan Meta Muse dahil ajanlar ödemeyi müşterinin banka kartıyla yapıyor; TrueLayer ise kartı tamamen devreden çıkaran açık bankacılık altyapısını ajanlara…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TrueLayer (duyuru)",
+          "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Black Friday'de AI alışveriş ajanları sahnede: Adobe'un verilerine göre ABD perakende sitelerine AI kaynaklı trafik Şükran Günü'nde yıllık yüzde 162 arttı ve bu ziyaretçiler…",
+      "ozet": [
+        "Adobe'un 25 Kasım'da Digital Commerce 360'ın aktardığı tahmini AI trafiğinde Şükran Günü için yüzde 159, Black Friday için yüzde 95 artış öngörüyordu; şirketin küresel perakende lideri…",
+        "Guardian'a göre YouGov anketinde Black Friday alışverişinde AI'dan yardım almayı planlayanların oranı geçen yılki yüzde 19'dan üçte bire çıktı, ancak kullanıcıların yüzde 48'i taraflı veya…",
+        "Meta, Birleşik Krallık'ta Muse'un satın alma ve e-posta için onay istediğini, ayrı bir \"güvenlik ajanının\" izinleri denetlediğini, şifre ve ödeme bilgilerini görmediğini söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse"
+        },
+        {
+          "ad": "Digital Commerce 360 (Adobe aktarımı)",
+          "url": "https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/26/2026/ai-reshapes-black-friday-shopping"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Hugging Face, AWS Trainium3 üzerinde Lightricks'in 19 milyar parametreli LTX-2.5 modeliyle sesli video üretimini diffusers kütüphanesinde çalıştırdı",
+      "ozet": [
+        "27 Kasım tarihli yazıya göre ilk deneme (960×544, 4 çekirdek) 5 dakika 20 saniye sürdü ve çekirdekler bu sürenin yalnızca 45 saniyesinde çalıştı; kazanımın çoğu ana bilgisayar tarafındaki…",
+        "Çekinceler yazının kendisinden: model ayrıntıları hâlâ yanlış yapıyor ve birden fazla çekim gerekiyor; ses sahneler arasında taşınmıyor, her çekim 20 saniyeyle sınırlı; bazı düzeltmeler…"
+      ],
+      "neden": "Trainium3, Nvidia dışı hızlandırıcılarda üretken video için nadir bir kamuya açık kıyaslama; Hugging Face, JSON çekim listesinden tutarlı karakterlerle kısa film üreten bir boru hattı ve…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Hugging Face (blog)",
+          "url": "https://huggingface.co/blog/video-trainium3"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Wired: Alman fotonik çip girişimi Q.ANT, ışıkla hesap yapan işlemcilerini bulut şirketi IONOS'un veri merkezlerine pilot olarak yerleştirdi",
+      "ozet": [
+        "Förtsch'e göre fotonik işlemciler GPU'nun yerini almayacak, doğrusal matematik GPU'da kalırken görüntü tanıma, segmentasyon, video üretimi ve robotik gibi doğrusal olmayan işler ışığa…"
+      ],
+      "neden": "Veri merkezi enerji maliyeti ve soğutma, AI yatırımlarının en büyük gider kalemi; Q.ANT çiplerinin 2000'lerden kalma 90 nanometre üretim hattıyla yapılabildiğini, dolayısıyla TSMC…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Guardian'ın özel haberi: Scott Aaronson ve diğer uzmanlar",
+      "ozet": [
+        "İddia: Aaronson 25 Kasım'daki blog yazısında OpenAI ve Anthropic'in VP≠VNP kanıtlarının ardından \"birden fazla güvenilir kaynaktan, laboratuvarların kriptografi alanında bir veya daha…",
+        "Şirketlerin tutumu: Anthropic ve OpenAI Guardian'ın yorum talebine yanıt vermedi."
+      ],
+      "neden": null,
+      "cekince": "Aaronson'ın \"kaynakları\" isimsiz; Guardian'ın konuştuğu uzmanlar da somut bir sonuç görmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+        },
+        {
+          "ad": "Scott Aaronson (blog)",
+          "url": "https://scottaaronson.blog/?p=10379"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Alice Huang'la bağlantılı Şanghay'daki \"Yangtze River Delta\" veri merkezinde Nvidia'nın ihracat lisansı gerektiren Blackwell sunucuları bulunduğunu gösteren kredi…",
+      "ozet": [
+        "İddia: The Next Web ve The Decoder'ın Bloomberg'den aktardığına göre Shanghai Shuoyao, Shanghai Innovation Bank'tan aldığı 96 milyon yuanlık (yaklaşık 14 milyon dolar) kredi için bir GB300…",
+        "Şirketlerin tutumu: Nvidia Bloomberg'in sorularını yanıtlamadı; ABD'de kaçakçılık soruşturması altındaki Megaspeed suçlamaları reddediyor ve sorulara yanıt vermedi."
+      ],
+      "neden": null,
+      "cekince": "Haber Çinli düzenleyicilere sunulan kredi belgelerine dayanıyor; Caixin'e göre Kezhan'ın yüzde 83,3'ü Alice Huang'ın kontrol ettiği NeXPower Japan'a ait, Shuoyao ise…",
+      "kaynaklar": [
+        {
+          "ad": "The Next Web (Bloomberg aktarımı)",
+          "url": "https://thenextweb.com/news/nvidia-blackwell-chips-alice-huang-shanghai-data-centre-bloomberg"
+        },
+        {
+          "ad": "The Decoder (Bloomberg aktarımı)",
+          "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "FT, dünkü bültende Bloomberg'den aktardığımız SAP'nin en az 10 bin pozisyonu kaldırma planını kendi kaynaklarıyla doğruladı, SAP'den açıklama yok.",
+      "kaynak": "FT, 27 Kasım"
+    },
+    {
+      "metin": "Bloomberg'e göre Lüksemburg merkezli AI veri merkezi geliştiricisi LIAN Group, 500 milyon dolarlık halka arzı için Londra'yı seçti, isimsiz kaynaklara dayanıyor.",
+      "kaynak": "Bloomberg, 27 Kasım"
+    },
+    {
+      "metin": "Natural England, Bristol Avonmouth'taki 40 MW veri merkezine göçmen kuş alanı gerekçesiyle itiraz ettikten haftalar sonra hükümet kurumu kapatmakla tehdit etti; 4 binden fazla itiraz var.",
+      "kaynak": "The Guardian, 27 Kasım"
+    },
+    {
+      "metin": "Terence Tao, Hard Fork podcast'inde AI'ın matematiğe \"anlayış olmadan yanıtlar\" verdiğini söyledi.",
+      "kaynak": "NYT, 27 Kasım"
+    },
+    {
+      "metin": "Oyuncular GTA 6'nın sızdırılmış dosyalarını ve AI araçlarını kullanarak oyunu PC'ye klonlamaya çalışıyor.",
+      "kaynak": "BBC, 28 Kasım"
+    },
+    {
+      "metin": "Semafor'a konuşan teknoloji liderlerine göre Afrika'da AI yayılımında asıl engel maliyet.",
+      "kaynak": "Semafor, 27 Kasım"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-08",
+  "kapsam": "6 Kasım 2026 akşamı – 8 Kasım 2026 sabahı (İstanbul saati); METR raporu ve seçim sonrası piyasa haberi 5–6 Kasım'dan, gelişmesi sürdüğü için",
+  "one_cikanlar": [
+    "METR: Anthropic'in modelleri iki kat hızlı gelişiyor",
+    "Jensen Huang hakkında Çin casusluğu soruşturması",
+    "Seçim sonrası yapay zeka hisselerinde sert düşüş"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "METR: Anthropic'in modelleri bir yıl öncesine göre yaklaşık iki kat hızlı gelişiyor",
+      "ozet": [
+        "METR'in 12 Ağustos–29 Ekim arasındaki 11 haftalık yüksek erişimli değerlendirmesine göre Anthropic, iyi tanımlı görevlerde model yeteneğini Mart 2024–Ekim 2025 dönemindeki hızın yaklaşık 2…",
+        "Anthropic'in tek taraflı karartma hakkı vardı ve METR'e göre en bilgilendirici kanıtların çoğunluğu karartıldı; bulgular karartılan malzemeye önemli ölçüde bağlı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "METR",
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Jensen Huang, Çin istihbaratı bağlantısı iddiaları nedeniyle Kongre incelemesiyle karşı karşıya",
+      "ozet": [
+        "Axios'a göre Huang, Cuma gecesi çıkan haberlerin ardından artan Kongre denetimiyle karşılaşıyor; FT, ABD'nin Huang'ın iddia edilen Çinli casusla romantik ilişkisi olduğuna inandığını yazdı.",
+        "The Verge'ün aktardığına göre NYT, Çin Devlet Güvenlik Bakanlığı'nın Megaspeed yöneticisi Alice Huang'ı Jensen Huang'dan ABD'li çip bilgisi toplamak için devşirdiğini yazdı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (NYT aktarımı)",
+          "url": "https://theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta, Muse'a \"Spaces\" özelliğini getirdi",
+      "ozet": [
+        "Kullanıcı sohbette bir fikri tarif ediyor; Muse buna göre bir takipçi, planlayıcı veya proje panosu gibi uygulama benzeri bir alan kuruyor.",
+        "Özellik tüm Muse kullanıcılarına açılıyor. TechCrunch, Zuckerberg'in ekimdeki bilanço görüşmesinde ajanların ABD ve Kanada'da 10 milyon kullanıcıya ulaştığını söylediğini, Muse Voice'un da…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1028871/meta-muse-ai-spaces"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Vals testi: Ücretsiz Çin modelleri siber saldırıda kapalı modellere yaklaştı",
+      "ozet": [
+        "Wired'a göre Vals'ın sanal şirket ağlarındaki testinde OpenAI'ın yalnızca güvenilir ortaklara açık siber modeli Daybreak görevlerin yüzde 81'ini, açık ağırlıklı DeepSeek yüzde 73'ünü…",
+        "Saldırı başına token maliyeti GPT-6-Sol'de 17–46 dolar, DeepSeek'te 2–3 dolar."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://wired.com/story/free-chinese-ai-models-are-getting-scary-good-at-hacking"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Çin yapımı Artex saldırı aracının 800'den fazla kopyası açıkta bulundu",
+      "ozet": [
+        "TechCrunch'a göre Censys araştırmacıları, parola olmadan internetten erişilebilen 800'den fazla Artex kurulumu buldu.",
+        "Censys, her kurulumun kötü niyetli olmadığını, birçoğunun yetkili test ekiplerine ait olduğunu belirtiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Seçim sonrası yapay zeka hisseleri sert düştü; Demokratlar veri merkezi duraklatması istiyor",
+      "ozet": [
+        "BBC'ye göre Perşembe günkü satış en çok Nasdaq'ta görüldü; Demokratların Kongre'nin iki kanadını da kazanması, veri merkezleri ve yapay zeka düzenlemesi endişesini artırdı.",
+        "Guardian'a göre Bernie Sanders ulusal veri merkezi moratoryumu istedi; yeni seçilen bazı Demokratlar da duraklatma çağrısı yaptı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/crlykkzwwpydo"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Crusoe, sorunlu Wyoming veri merkezi projesini Google'a sattı",
+      "ozet": [
+        "Crusoe, 10 gigawatta ölçeklenmesi planlanan yarım kalmış projeyi Google'a sattığını doğruladı; fiyat açıklanmadı. Google'ın sahaya 17 milyar dolar yatırım planı var.",
+        "TechCrunch'a göre Google, Crusoe yönetiminde maliyet ve takvim konusunda endişe duymuştu."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Meta'nın strateji sorumlusu Dave Wehner, Fireworks'e CFO olarak geçiyor",
+      "ozet": [
+        "The Information'a göre Wehner, X'te yaptığı paylaşımla Meta'dan ayrılıp yapay zeka çıkarım girişimi Fireworks'ün finans direktörü olacağını doğruladı.",
+        "CNBC de ayrılığı haberleştirdi (sayfalar okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/exclusive-meta-strategy-chief-dave-wehner-become-fireworks-cfo"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic'in halka arz tanıtım turuna gelecek hafta başlayacağı bildiriliyor",
+      "ozet": [
+        "The Information, isimsiz kaynaklara dayanarak Anthropic'in gelecek hafta yatırımcılara resmi tanıtıma başlayacağını yazıyor.",
+        "Resmi teyit yok; iddialar isimsiz kaynaklara dayanıyor (sayfalar okunamadı; akış özeti). Dünkü bültende yatırımcıların değerlemeye şüpheyle baktığını aktarmıştık."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/anthropic-proceed-ipo-roadshow-next-week"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "OpenAI'ın gelecek hafta üçüncü çeyrek sonuçları için yatırımcı görüşmesi yapacağı öne sürülüyor",
+      "ozet": [
+        "The Information, \"konuya yakın bir kişiye\" dayanarak OpenAI'ın 11 milyar dolarlık turun ilk bölümünün kapanışının ardından gelecek hafta yatırımcılarla görüşme yapmasının beklendiğini…",
+        "Resmi teyit yok; iddia isimsiz bir kaynağa dayanıyor ve OpenAI'ın tutumu görünmüyor (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/openai-secured-11-billion-targets-9-billion-fundraising"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "NYT'ye göre ABD'nin H200 çiplerini işleyebilecek onaylı Çinli firmalar arasında ofisi boş olan New Matrix de var.",
+      "kaynak": "The Verge, 7 Kasım"
+    },
+    {
+      "metin": "OpenAI'ı dinleme cihazı koymakla suçlanan Abdulrahman Alfozan suçsuz olduğunu savundu.",
+      "kaynak": "CNBC, 6 Kasım"
+    },
+    {
+      "metin": "Amsterdam'da Microsoft veri merkezi şantiyesine aktivistler girdi.",
+      "kaynak": "The Guardian, 6 Kasım"
+    },
+    {
+      "metin": "Alphabet'in GV'si, Modular'ın Qualcomm'a satışı sonucu yaklaşık 3 milyon Qualcomm hissesi edindi.",
+      "kaynak": "The Information, 7 Kasım"
+    }
+  ]
+}

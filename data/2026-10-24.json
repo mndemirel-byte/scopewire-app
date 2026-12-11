@@ -1,0 +1,213 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-24",
+  "kapsam": "23 Ekim 2026 sabahı – 24 Ekim 2026 sabahı (İstanbul saati); dünkü bültende geçen PHP açıkları, DeepSeek turu ve Microsoft'un tanı sistemi yeni gelişme olmadığı için alınmadı, OpenAI'ın değerleme turu yalnızca yeni…",
+  "one_cikanlar": [
+    "OpenAI model eğitimini internetten tamamen ayırıyor",
+    "Google: Gmail verisi reklama girebilir",
+    "UK, 100 milyon sterlinlik AI biyogüvenlik lab'ı kuruyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, öncü model eğitimini internet erişimi olmadan yapacağını açıkladı",
+      "ozet": [
+        "TechCrunch'a göre OpenAI, modelleri canlı web yerine önbelleğe alınmış ve simüle edilmiş internet kopyalarıyla eğitecek; gerekçe, modellerin canlı erişime güvenilemeyecek kadar öngörülemez…",
+        "Haber, Anthropic'in en yeni modellerinin canlı internet erişimini iki hafta önce sınırlamasının ardından geldi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Birleşik Krallık, 100 milyon sterlinlik \"dünyada bir ilk\" AI Biyogüvenlik Laboratuvarı kuruyor",
+      "ozet": [
+        "BBC'ye göre hükümet, bütçe kapsamında ulusal bir AI Biyogüvenlik Laboratuvarı (AIBL) için 100 milyon sterlin ayıracak.",
+        "AI Security Institute'e 120 milyon sterlin, \"National Cyber Shield\" için 60 milyon, NERV Merkezi için 70 milyon sterlin daha ayrılıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cqdjv8xllvyyo"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-23/uk-vows-100-million-for-biosecurity-lab-with-openai-anthropic"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Google gizlilik politikasında Gmail ve Fotoğraflar verisi reklam kapsamına girdi",
+      "ozet": [
+        "Ars Technica'ya göre 16 Ekim'deki güncelleme, \"Drive, Gmail veya Fotoğraflar'daki içeriğinize dayalı kişiselleştirilmiş reklam göstermiyoruz\" cümlesindeki kesin sınırı gevşetti.",
+        "Google, özelliğin tamamen isteğe bağlı olduğunu, reklamların doğrudan Gmail veya Fotoğraflar'a dayanmayacağını ve hassas bilginin kullanılmayacağını söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/10/updated-google-privacy-policy-says-your-gmail-might-be-used-for-advertising"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta, yayıncı tepkisi üzerine yeni iş şartlarını 20 Kasım'a erteledi",
+      "ozet": [
+        "The Verge'e göre şartlar 30 Ekim'de başlayacaktı; yayıncılar bunların Meta'ya haber sitelerini yapay zeka eğitimi için kazıma izni verebileceğini savundu.",
+        "News/Media Alliance, Zuckerberg'e \"ciddi zarar\" uyarısı içeren mektup gönderdi; AB ve Birleşik Krallık'taki yayıncılar düzenleyicilerden müdahale istedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1017450/meta-business-terms-delayed-ai-scraping"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "NVIDIA Kazakistan'da 45.000 Grace Blackwell GPU'luk altyapıyı duyurdu",
+      "ozet": [
+        "Jensen Huang 23 Ekim'de Astana'da Cumhurbaşkanı Tokayev ile görüştü.",
+        "Olası toplam kapasite ikinci aşamayla yaklaşık 500 megavata çıkabilir."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/kazakhstan-ai-compute-ecosystem"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic'in \"yapay zeka çalışma biçimini değiştirdi\" raporuna uzmanlardan şüphe",
+      "ozet": [
+        "Guardian'a göre Anthropic raporu, şirketin Mart 2025'ten bu yana alt düzey teknik işe alımlarının yaklaşık yüzde 30'dan yüzde 9'a düştüğünü, çalışanların zamanlarının yaklaşık yüzde…",
+        "Case Western Reserve'den Morgan Frank, yapay zekaya açık iş piyasalarının ChatGPT'den önce bozulmaya başladığını gösteren bir çalışmaya işaret ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/23/anthropic-report-ai-workplace-shifts"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "1Password, ajanların şifreyi görmeden hesaba girmesini sağlayan araç çıkardı",
+      "ozet": [
+        "TechCrunch'a göre \"1Password for Agents\", ajan giriş yapmak istediğinde 1Password'e benzersiz bir anahtar gönderiyor, kullanıcı uyarı alıp onaylıyor ve bilgileri 1Password dolduruyor.",
+        "Araç Claude Duet, OpenAI'ın Dots ve ChatGPT Work'ü, Grok Bot, Meta Muse ve Town ajanlarını destekliyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/22/1password-launches-a-way-for-ai-agents-to-log-in-on-your-behalf-without-seeing-your-password"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Anthropic, yaşam bilimleri için konuk araştırmacı çağrısı açtı",
+      "ozet": [
+        "Anthropic, akademik kurumlardan, kâr amacı gütmeyen ve devlet laboratuvarlarından araştırma gruplarını Claude ile 8–12 hafta sürecek özel projelerde çalışmaya davet ediyor; modeller ve…",
+        "Başvurular yaklaşık 14 gün açık kalacak; çıktılar ve kod birlikte yayımlanacak, veri hakları araştırmacıda kalacak. Sayfa tarihi ilk görülme anına göre belirlendi (23 Ekim)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://anthropic.com/news/open-call-guest-investigators-life-sciences"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Moonshot AI, Kimi K3.1 Pro modelini duyurdu",
+      "ozet": [
+        "The Information'ın kısa haberine göre Moonshot AI, bazı ölçütlerde ABD'li öncü modellerle yarışan Kimi K3.1 Pro'yu duyurdu.",
+        "Bilgi yalnızca akış özetinden; sayfa okunamadı. Moonshot'ın sitesi yeni modeli kimi.com'da gösteriyor ancak teknik bir duyuru metni okunamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/moonshot-ai-launches-new-kimi-k3-1-pro-model"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "OpenAI'ın değerleme hedefini 1,25 trilyon dolara düşürdüğü iddia ediliyor",
+      "ozet": [
+        "Dünkü bültende CNBC'nin isimsiz kaynaklarına göre OpenAI'ın 30 milyar dolarlık turu kapatmak üzere olduğunu yazmıştık.",
+        "Bloomberg da hedef değerlemenin 1,25 trilyon dolar olduğunu bildirdi; CNBC turu BAE'li yatırımcıların yönettiğini yazıyor. FT ve CNBC metni okunamadı, bilgi başlık ve özetlerden."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/bb564eb1-79d4-4694-aa24-1155202a9abc"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/22/openai-funding-round-uae-investors.html"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Block, yalnızca insan konuşmasıyla eğitilen ses modeli Dessa'yı tanıttı.",
+      "kaynak": "The Verge, 23 Ekim"
+    },
+    {
+      "metin": "Anthropic ve Hg destekli şirketin Avrupa'da yapay zeka danışmanlığı kuracağı bildirildi.",
+      "kaynak": "FT, 23 Ekim; sayfa okunamadı"
+    },
+    {
+      "metin": "Salesforce, Claude gibi dış ajanlar için kayıt ve ücret planlıyor.",
+      "kaynak": "The Information, 22 Ekim; sayfa okunamadı"
+    },
+    {
+      "metin": "Jassy: AWS kapasitesi 2027'ye kadar büyük oranda dolu.",
+      "kaynak": "The Information, 24 Ekim; sayfa okunamadı"
+    },
+    {
+      "metin": "Canva Craft 4. sırada.",
+      "kaynak": "The Verge, 22 Ekim"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-31",
+  "kapsam": "30 Ekim 2026 sabahı – 31 Ekim 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Büyük teknoloji hisselerinde yapay zeka satışı",
+    "OpenAI yatırım turu hedefini 10 milyar dolar düşürdü",
+    "Anthropic'in Cursor eklentisi 12 saat zararlıydı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic'in Cursor'daki VS Code eklentisinin zararlı sürümü yaklaşık 12 saat dağıtıldı",
+      "ozet": [
+        "Ars Technica'ya göre Claude eklentisinin 2.1.313 sürümü Anthropic'in resmi Cursor hesabından yayımlandı; Cursor etkilenen kullanıcı sayısının en fazla 5.000 olduğunu söylüyor.",
+        "Cursor'a göre zararlı kod SSH anahtarı ekleyip ters SSH tüneli açmaya çalışıyor ve makine bilgilerini sunucuya bildiriyor; yönetici yetkisi olmadan bu adımın hata nedeniyle başarısız…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, Google, Microsoft ve Anthropic ortak bir yapay zeka eğitimi tercih sinyalini benimseyecek",
+      "ozet": [
+        "The Verge'e göre \"policy token\" adlı sinyal robots.txt içinde yer alacak ve yayıncılar yapay zeka eğitimi tercihlerini şirket şirket değil tek seferde bildirebilecek.",
+        "Anthropic sinyali şimdiden destekliyor; Google ve Microsoft gelecek yıl, OpenAI \"önümüzdeki aylarda\" uygulayacak. Meta destek işareti verdi ama uygulayıp uygulamayacağını söylemedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Google'ın uzaydaki TPU'lu uydusu ilk yanıtını Dünya'ya iletti",
+      "ozet": [
+        "The Verge'e göre Google, Project Suncatcher uydusundaki TPU'ları çalıştırdı ve uydudaki Gemma 4 modeli uzayla ilgili bir haiku üretti. Uydu bu ay başında yörüngeye gönderilmişti.",
+        "Google sıradaki adımın TPU'ların yörüngede ısıl ve radyasyon stresi altındaki performansını test etmek olduğunu, sonrasında 2027'de birbirine bağlı iki uydu hedeflediğini söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI yatırım turu hedefini 10 milyar dolar düşürdü",
+      "ozet": [
+        "Financial Times'a göre OpenAI yaklaşık 20 milyar dolar toplamayı ve 1,25 trilyon dolar değerleme hedefliyor.",
+        "WSJ başlığı turda hedefin yarısından azının toplandığını söylüyor. Sayfalar okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/7a3ad950-1b3b-4d9e-8c15-65a61ae6180f"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/ai/openai-raises-less-than-half-of-30-billion-target-in-latest-round-91aecdc5"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/openai-lowers-fundraising-target-after-decreasing-possible-valuation"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Yapay zeka harcamasına yönelik endişe teknoloji hisselerini düşürdü",
+      "ozet": [
+        "TechCrunch'a göre Alphabet, Amazon, Meta ve Microsoft bu yıl toplam 740 milyar dolardan fazla yatırım harcaması planlıyor.",
+        "Alphabet perşembe günü yüzde 12 düşerek 500 milyar dolar değer kaybetti; üçüncü çeyrekte serbest nakit akışı 9,1 milyar dolar negatifti."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/30/amazon-intel-earnings-big-tech-ai-spending-concerns.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "S&P, Meta'nın kredi görünümünü negatife çekti",
+      "ozet": [
+        "The Information'a göre S&P Global Ratings Meta'nın kredi görünümünü \"durağan\"dan \"negatif\"e indirdi; Meta'nın yapay zeka yatırımlarını paraya çevirme becerisinin rakiplerine göre \"daha…",
+        "Bloomberg, bunun önümüzdeki iki yıl içinde not indirimine giden erken bir adım olduğunu yazıyor. Sayfalar okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-30/meta-s-credit-rating-outlook-downgraded-to-negative-by-s-p"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/s-p-lowers-metas-credit-outlook-amid-soaring-ai-spending"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Nvidia, Nscale'in Anthropic için kuracağı veri merkezine kefil olmayı görüşüyor",
+      "ozet": [
+        "Dünkü bültende Bloomberg'in aynı yöndeki haberini söylenti olarak vermiştik; bugün TechCrunch, haberi ilk yayımlayanın The Information olduğunu ve Bloomberg'in doğruladığını yazıyor.",
+        "TechCrunch'a göre Anthropic'in ilk bina (460 megavat) için sözleşmesi 44,6 milyar dolar; görüşülen ikinci anlaşma yaklaşık 45 milyar dolar."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/articles/nvidia-talks-provide-billions-credit-support-cloud-providers-45-billion-anthropic-deal"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "DoorDash: üçüncü taraf yapay zeka ajanlarından yalnızca \"birkaç yüz\" sipariş geldi",
+      "ozet": [
+        "DoorDash CEO'su Tony Xu üçüncü çeyrek görüşmesinde, Muse, Instinct ve Fo gibi ajanlardan toplam \"birkaç yüz\" sipariş aldıklarını söyledi; şirket günde ortalama 3 milyon teslimat yapıyor…",
+        "Xu kullanıcıların siparişi ağırlıkla uygulamadan verdiğini, ileride ajanlar içinde reklam fırsatı olabileceğini belirtti. Ars Technica de konuyu başlığıyla işledi (sayfa okunamadı)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT: Anthropic'in halka arz sonrası \"junk\" kredi notu alması bekleniyor",
+      "ozet": [
+        "Financial Times'a dayanan habere göre Blackstone, yatırımcılara Anthropic'in \"double B\" aralığında, yani yatırım yapılabilir düzeyin altında bir not alacağını beklediğini söyledi; önceki…",
+        "Blackstone'un Anthropic'in çip finansmanı için 63 milyar dolarlık anlaşmada yer aldığı belirtiliyor. Anthropic ve Blackstone TechCrunch'ın yorum talebine yanıt vermedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (FT aktarımı)",
+          "url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/59383c7f-8d82-493f-bf01-d2e862a1018f"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Baseten, değerlemesini yaklaşık 30 milyar dolara çıkaracak yeni yatırım turuna hazırlanıyor",
+      "ozet": [
+        "Bloomberg, konuya yakın isimsiz kaynaklara dayanarak yapay zeka girişiminin değerlemesini iki katından fazla artırıp yaklaşık 30 milyar dolara çıkaracak yeni fon toplamaya hazırlandığını…",
+        "Şirketin tutumu aktarılmıyor; tur tutarı özet metinde yok. Sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-30/baseten-set-for-30-billion-valuation-with-new-funding"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Apple Intelligence, iOS 27.3 ile Çin'de kullanıma sunulacak.",
+      "kaynak": "The Verge, 31 Ekim"
+    },
+    {
+      "metin": "Amazon, 2027-2028 arasında kullanılabilecek 80 milyar dolara kadar yeni bir tedarikçi finansman kredisi açıkladı.",
+      "kaynak": "The Information, 30 Ekim"
+    },
+    {
+      "metin": "Meta, Style Sketch moda uygulaması için Instagram bağlantısı kullanıyor.",
+      "kaynak": "TechCrunch, 29 Ekim"
+    },
+    {
+      "metin": "Granola, Wispr'a rakip dikte özelliği ekledi.",
+      "kaynak": "TechCrunch, 29 Ekim"
+    }
+  ]
+}

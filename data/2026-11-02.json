@@ -1,0 +1,201 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-02",
+  "kapsam": "1 Kasım 2026 sabahı – 2 Kasım 2026 sabahı (İstanbul saati); bir haber 31 Ekim akşamından",
+  "one_cikanlar": [
+    "OpenAI seçim sonrası PR hamlesine hazırlanıyor",
+    "Neocloud şirketleri balon endişesini körüklüyor",
+    "Batı Avustralya'da yüz tanıma denemesi: 122 tutuklama"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI seçimlerin ardından siyaset ve PR hamlesi hazırlıyor",
+      "ozet": [
+        "Axios'un haberini aktaran TechCrunch'a göre OpenAI, Salı günkü ara seçimlerin hemen ardından Washington ile uyum için bir politika ve PR çalışması başlatacak.",
+        "Axios'un özetine göre Demokratların Temsilciler Meclisi'ni kazanması bekleniyor ve yapay zeka şirketleri daha sert bir Washington ile karşılaşabilir."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Axios aktarımı)",
+          "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Sam Altman Güney Kore'ye sürpriz ziyaret yaptı",
+      "ozet": [
+        "CNBC'ye göre Altman hafta sonu duyurulmadan Güney Kore'ye gitti ve Samsung yöneticileriyle görüştü; SK Group yöneticileriyle de görüştüğü bildiriliyor.",
+        "Ziyaret, OpenAI'ın çip ortaklıklarını derinleştirme çabasının devamı olarak sunuluyor. Sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/11/02/openai-sam-altman-samsung-sk-south-korea.html"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI'ın yatırım turu hedefi 20 milyar dolara indi",
+      "ozet": [
+        "CNBC'ye göre OpenAI devam eden turda hedefini düşürdü ve en fazla 20 milyar dolar arıyor. Tur kapanmadı; konuya doğrudan vakıf bir kişi rakamların değişebileceğini söyledi.",
+        "Önceki hedef ve OpenAI'ın tutumu akış özetinde yer almıyor. Sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Batı Avustralya polisinin yüz tanıma denemesinde 1,38 milyon yüz tarandı",
+      "ozet": [
+        "Beş ay süren denemede 43 noktada 100 görevlendirme yapıldı; 1.380.882 yüz tarandı, 122 tutuklama gerçekleşti, 9 hatalı uyarı üretildi. Polis hata oranını yüzde 0,00065 olarak veriyor.",
+        "Sivil Özgürlükler Avustralya'nın başkanı Bill Rowlings bu oranın \"abartılı\" sunulduğunu savundu; gerçek hata oranının tutuklananların mahkeme sonuçlarıyla anlaşılacağını söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/australia-news/2026/nov/02/wa-police-facial-recognition-technology-trial"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Neocloud şirketleri yapay zeka balonu endişesini körüklüyor",
+      "ozet": [
+        "BBC, CoreWeave, Nebius, IREN ve Applied Digital gibi şirketlerin hisselerinin son bir ayda yaklaşık dörtte bir oranında değer kaybettiğini yazıyor.",
+        "Gartner 2030'a kadar neocloud şirketlerinin yüzde 80'inin bağımsız faaliyetini sürdüremeyeceğini öngörüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cje36degrgv5o"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Hindistan, \"model veriye gitsin\" ilkesine dayanan yapay zeka eğitim çerçevesi önerdi",
+      "ozet": [
+        "The Register'a göre Hindistan Elektronik ve Bilgi Teknolojileri Bakanlığı, yerel veriyle model eğitimini denetlemek için DEPA çerçevesini hazırladı.",
+        "Hükümet sağlık, kredi erişimi ve eğitim alanlarında fayda bekliyor. Çerçevenin ne kadarının işler durumda olduğu belirsiz."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Register",
+          "url": "https://theregister.com/public-sector/2026/11/02/india-floats-ai-plan-under-which-the-model-travels-to-the-data-rather-than-the-data-travelling-to-the-model/5306872"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "National Grid, İngiltere'nin en büyük trafo merkezini Teesside'a kuracak",
+      "ozet": [
+        "The Guardian'a göre National Grid, Teesworks sahasında 29,5 hektarlık araziyi satın almayı kabul etti; trafo merkezi planlanan yapay zeka veri merkezini besleyebilir.",
+        "Hükümet geçen hafta veri merkezlerini demiryolu ve elektrik şebekesi kadar temel altyapı olarak tanımlayan bir taslak politika metni yayımladı. Planlara karşı yerel itirazlar sürüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/business/2026/nov/01/national-grid-to-site-biggest-substation-on-teesside-near-planned-ai-datacentre"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Wired: Sohbet botları yürüyüşçüleri tehlikeli yönlendirmelere sürüklüyor",
+      "ozet": [
+        "Wired'ın High Country News'ten aktardığı haberde Mount Shasta'da Gemini'ye güvenerek hazırlıksız tırmanan üç genç gece mahsur kaldı.",
+        "Grand Teton Milli Parkı yetkilisi, yapay zekayla seyahat bilgisi arayan ziyaretçi oranının bir yılda sıfırdan yüzde 26'ya çıktığını söyledi. Kurtarma çağrıları ise artmış görünmüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://wired.com/story/chatbots-are-leading-hikers-astray-with-dangerous-consequences"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Trump yönetimi yapay zeka test çerçevesine ilişkin belgeleri vermedi",
+      "ozet": [
+        "The Information, yönetimin gönüllü yapay zeka test çerçevesine ilişkin kilit belgeleri vermeyi reddettiğini yazıyor.",
+        "Haber tek kaynaklı; Beyaz Saray'ın gerekçesi akış özetinde görünmüyor. Sayfa okunamadı (sayfa okunamadı; akış özeti); resmi teyit yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/trump-administration-refuses-release-information-ai-testing-framework"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Salesforce'un Rune Technologies'i 375 milyon dolara aldığı bildiriliyor",
+      "ozet": [
+        "Resmi teyit yok: ayrıntılar The Information'ın özetine ve isimli bir yayına dayanıyor. Salesforce Cuma günü savunma teknolojisi girişimi Rune Technologies'i satın alacağını açıkladı.",
+        "Rune, Salesforce'un askeri yazılım paketi Missionforce'u güçlendirecek. Sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/salesforce-buy-defense-tech-startup-extending-acquisition-streak"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Google enerji sorumlusu uzaydaki veri merkezlerinin Dünya'dakilerden 100 kata kadar pahalı olabileceğini söyledi.",
+      "kaynak": "The Information, 1 Kasım"
+    },
+    {
+      "metin": "Veri merkezi duraklatmasını savunan adaylar 15 valilik yarışında kazanabilir.",
+      "kaynak": "The Information, 1 Kasım"
+    },
+    {
+      "metin": "Kioxia hisseleri, yapay zeka kaynaklı talebin yavaşladığı kaygısıyla sert düştü.",
+      "kaynak": "Bloomberg, 2 Kasım"
+    },
+    {
+      "metin": "Yerli Avustralyalı sanatçı, yapay zekanın sanatlarını çaldığını söylüyor.",
+      "kaynak": "The Guardian, 2 Kasım"
+    }
+  ]
+}

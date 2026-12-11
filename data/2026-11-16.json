@@ -1,0 +1,284 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-16",
+  "kapsam": "15 Kasım 2026 sabahı – 16 Kasım 2026 sabahı (İstanbul saati); pazar günü olduğu için resmi duyuru azdı (Apple, Alibaba, OpenAI), gündemi Nvidia'daki yönetim krizinin üçüncü günü ve Washington'ın tepkileri belirledi",
+  "one_cikanlar": [
+    "Bessent: Nvidia'ya dışarıdan CEO, 10 gün içinde yanıt",
+    "Anthropic perşembe Nasdaq'ta: ANT, 70–78 dolar aralığı",
+    "Alibaba Qwen4-Max'i duyurdu: 2,4 trilyon parametre"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Bessent Nvidia'da \"dramatik sarsıntı\" ve dışarıdan CEO istedi, Çin satışlarının kârı şişirdiği sorusunu ortaya attı; Huang Kongre'de kapalı oturumda ifade vermeyi kabul etti",
+      "ozet": [
+        "CNBC'ye göre Hazine Bakanı Scott Bessent pazar günü Fox News'te Nvidia kurulunun yeni CEO için şirket dışına bakması gerektiğini söyledi; şirket kültürünün \"gelirlerini ve kârlarını…",
+        "Aynı gün Temsilciler Meclisi Çin Özel Komitesi Başkanı John Moolenaar CBS'e Huang'ın kendi komitesi ile Dış İlişkiler ve İstihbarat komiteleri önünde kapalı kapılar ardında ifade vermeyi…",
+        "Semafor'a göre Ticaret Bakanı Howard Lutnick ve Bessent bu hafta Trump'la birlikte Çin'e gidecek; Trump çarşamba Çin'e varıp APEC zirvesi kenarında Xi ve Putin'le görüşecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/15/bessent-nvidia-ceo-lutnick-megaspeed.html"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/15/2026/under-pressure-lutnick-joins-trump-in-china"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "\"Stand with Jensen\" mektubu 165 bin imzayı aştı; 7.500'den fazla imzacı Nvidia çalışanı olduğunu söylüyor, kampanya kurumsal yatırımcıları salı günkü kazanç çağrısına yönlendiriyor",
+      "ozet": [
+        "Guardian'a göre Huang'ın görevine dönmesini isteyen açık mektubun imzacı sayısı 165 bini aştı; 7.500'den fazla imzacı kendini Nvidia çalışanı olarak tanıtıyor, bu şirketin iş gücünün yüzde…",
+        "standwithjensen.com'daki metin kurumsal yatırımcılara 17 Kasım salı 17.00 (ET) saatindeki üçüncü çeyrek (FY2027) kazanç çağrısına katılıp \"mektup destekçilerine ses vermeleri\" çağrısı…",
+        "The Verge, Business Insider'a dayanarak imzalar arasında \"Tim Cruise, Hollywood actor\" ve \"Xi Jingping\" gibi girişler bulunduğunu, imzaların gerçekliğini doğrulamanın güç olduğunu yazdı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Stand with Jensen (açık mektup)",
+          "url": "https://standwithjensen.com"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/16/elon-musk-tech-execs-open-letter-jensen-huang-return-nvidia-ceo"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Megaspeed: Alice Huang 30 Ağustos 2025'te ayrıldı ve şirkette rolü yok; dış hukuk müşaviriyle \"kapsamlı iç soruşturma\" başlatıldı",
+      "ozet": [
+        "BBC'ye göre Singapur merkezli Megaspeed pazar günü yaptığı açıklamada Alice Huang'ın 30 Ağustos 2025'te şirketten resmen ayrıldığını ve şu anda hiçbir rolü olmadığını söyledi; \"işimiz…",
+        "Açıklamanın önemi: Megaspeed BBC'ye göre Güneydoğu Asya'daki en büyük Nvidia çip alıcısı ve Malezya, Endonezya ile Tayland'daki veri merkezleri üzerinden Çinli şirketlere arka kapı erişimi…",
+        "Megaspeed hukuk firmasının adını ve soruşturmanın kapsamını açıklamadı; açıklama basına e-postayla gönderildiği için metin birincil kaynaktan okunamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Apple, OpenEvidence'la \"Apple Health AI Usage Study\"yi başlattı: 200 bin katılımcı hedefi, ABD'de 21 yaş üstü, veriler model eğitiminde kullanılmayacak",
+      "ozet": [
+        "Apple'ın 15 Kasım tarihli duyurusuna göre şirket, insanların sohbet tabanlı sağlık yapay zekasını nasıl kullandığını, neye güvendiğini, yanıtları nasıl değerlendirdiğini ve hangi sağlık…",
+        "Koşullar: ABD'de yaşamak, 21 yaş ve üstü, iOS 26 çalıştıran Apple Intelligence destekli iPhone (iPhone 15 Pro ve sonrası); hedef en fazla 200 bin katılımcı."
+      ],
+      "neden": "OpenAI ve Anthropic sağlık odaklı sohbet özellikleri çıkarmıştı; Apple ürün yerine araştırmayla giriyor ve yanıtların Health uygulaması ya da Siri'ye gelip gelmeyeceğini söylemiyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic perşembe Nasdaq'ta işlem görmeye başlıyor: \"ANT\" kodu, 70–78 dolar aralığı, 90 milyar doları aşabilecek hasılat; dokuz ayda 104 milyar dolar net zarar",
+      "ozet": [
+        "CNBC'ye göre Anthropic'in halka arzı perşembe günü Nasdaq'ta \"ANT\" koduyla, hisse başına 70–78 dolar beklenen aralıkla gerçekleşecek ve 90 milyar doları aşan hasılat getirebilir…",
+        "İzahnameden CNBC'nin aktardığı rakamlar: 2026'nın ilk dokuz ayında 104 milyar dolar net zarar, kısa vadeli yatırımlar dahil 132 milyar dolar nakit ve 900 milyar doları aşan harcama…",
+        "Zamanlama: Semafor halka arzı \"yapay zeka ticaretini tanımlayacak\" sınav diye niteliyor; FT'ye göre altyapı şirketleri Haziran'dan bu yana 4,2 trilyon dolar değer yitirdi, Nasdaq Ekim'de…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/15/2026/anthropic-ipo-set-to-define-ai-trade"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Alibaba Qwen4-Max'i duyurdu: 2,4 trilyon parametreli yeni Qwen4 mimarisi, 1 milyon token bağlam, görev başına maliyette yüzde 62 düşüş iddiası",
+      "ozet": [
+        "Qwen ekibinin 16 Kasım tarihli yazısına göre Qwen4-Max 2,4 trilyon omurga parametresi, token başına 71 milyar etkin parametre ve 328 milyar N-gram gömme parametresiyle yeni Qwen4 mimarisi…",
+        "Şirketin kendi Work360 kıyaslamasında puan 47,74'ten (Qwen3.8-Max) 52,69'a çıktı; görev başına ortalama maliyet 4,43 dolardan 1,67 dolara (yüzde 62) indi, Terminal-Bench 4.0'da token…"
+      ],
+      "neden": "Ağustos'taki Qwen3.8-Max'in ardından üç ayda yeni amiral gemisi; Bloomberg modelin Anthropic ve OpenAI'a rakip performans iddiasıyla sunulduğunu yazdı (yalnızca başlık/özet).",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Qwen (Alibaba)",
+          "url": "https://qwen.ai/blog?id=qwen4-max"
+        },
+        {
+          "ad": "Yahoo News (Reuters aktarımı)",
+          "url": "https://ca.news.yahoo.com/alibaba-unveils-flagship-ai-model-042929168.html"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-16/alibaba-unveils-new-flagship-ai-model-in-riposte-to-us-rivals"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "ABD ve dokuz Pax Silica ortağı \"San Francisco Deklarasyonu\"nu imzaladı: yapay zeka tedarik zincirlerindeki hassas teknolojiler ortak korunacak, beş çalışma grubu kuruluyor",
+      "ozet": [
+        "WION'un Dışişleri Bakanlığı açıklamasından aktardığına göre ABD, Avustralya, Hindistan, İsrail, Japonya, Güney Kore, Katar, Singapur, BAE ve Birleşik Krallık 15 Kasım'da Ekonomik İşler…",
+        "Deklarasyon yenilik yanlısı politikalar, yapay zekanın benimsenmesi, tedarik zinciri işbirliği, güvenli limanlar ve güvenlik-dayanıklılık konularında beş çalışma grubu kuruyor; açıklama…",
+        "Zamanlama: anlaşma Trump'ın 18–19 Kasım'da Shenzhen'deki APEC zirvesinde Xi ile görüşmesinden günler önce geldi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WION (Dışişleri açıklaması aktarımı)",
+          "url": "https://www.wionews.com/world/india-us-pax-silica-declaration-ai-supply-chains-1794801048656"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/3c2197fc-9618-4838-91e6-522ce1a96a22"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/15/2026/us-official-says-government-needs-to-make-a-better-case-for-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI bilim blogu açtı; ilk yazı GPT-6 Astra'nın Standart Model'in örgü (lattice) tanımına yönelik ispata yardım ettiğini anlatıyor",
+      "ozet": [
+        "OpenAI'ın 15 Kasım akşamı yayımladığı iki yazıdan ilki \"OpenAI science blog\"un araştırmacıların yapay zekayla bilimsel keşif deneyimlerini, yeni bulguları ve pratik yöntemleri…",
+        "Çalışmanın kaynağı arXiv'de: Nathaniel Craig'in 6 Ekim 2026 tarihli, tek yazarlı \"A gauge-invariant measure for lattice chiral fermions\" makalesi (arXiv:2610.09093; 60+63 sayfa, 12 şekil…"
+      ],
+      "neden": "kiral fermiyonların örgüde tutarlı tanımı alanın uzun süredir açık sorunlarından biri; ancak çalışma hakemli yayın değil ve pratik örgü simülasyonları ayrı iş.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/step-toward-defining-the-standard-model"
+        },
+        {
+          "ad": "OpenAI (bilim blogu duyurusu)",
+          "url": "https://openai.com/index/our-new-blog-for-science"
+        },
+        {
+          "ad": "arXiv (Craig)",
+          "url": "https://arxiv.org/abs/2610.09093"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT: Huang yakın çevresiyle Nvidia'ya dönüşü konuşuyor, destekçiler \"savaş odası\" kuruyor; Huang'ın temsilcisi yorum yapmadı, BBC olasılığı \"çok düşük\" buluyor",
+      "ozet": [
+        "Financial Times'ın konuya yakın kişilere dayandırdığı habere göre Huang Nvidia CEO'luğuna geri dönme olasılığını yakın sırdaşlarıyla tartıştı; bir müttefik gazeteye Silikon Vadisi…",
+        "Resmi teyit yok: BBC'ye göre Huang'ın temsilcisi FT haberine yorum yapmayı reddetti; BBC şirketin iç soruşturması sürerken yeniden atanma olasılığının \"çok düşük\" olduğunu anladığını…",
+        "Bağlam: Bessent dışarıdan CEO istiyor (1. madde). SkyBridge kurucusu Anthony Scaramucci CNBC'ye davranışı soruşturulan bir CEO'nun kurulca geri getirilemeyeceğini, durumun Sam Altman'ın…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/45383d86-33c4-4d99-86e5-5e058d3567c1"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/16/nvidia-jensen-huang-return-tech.html"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1vpprk9vo"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "WSJ: Trump yönetimi Nvidia, Amazon, Microsoft, OpenAI ve Anthropic dahil iki düzineden fazla şirketi yapay zeka \"ulusal şampiyonu\" ilan edecek; Beyaz Saray doğrulamadı",
+      "ozet": [
+        "Wall Street Journal'ın planlara yakın isimsiz kaynaklara dayandırdığı habere göre yönetim, ABD'li yapay zeka şirketlerinin yurt dışında iş kazanmasına ve Çinli rakiplerle rekabet etmesine…",
+        "Reuters haberi \"hemen doğrulayamadığını\" yazdı; Beyaz Saray ve adı geçen şirketlerden açıklama görülmedi.",
+        "Bağlam: Nvidia'nın yönetim krizi ve ihracat kontrolü soruşturmaları sürerken hükümetin aynı şirketi dış pazarlarda destekleyeceği iddiası dikkat çekiyor. Resmi teyit yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/ai/trump-administration-to-name-nvidia-among-ai-national-champions-c9284344"
+        },
+        {
+          "ad": "The Star (Reuters aktarımı)",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/16/trump-administration-to-name-nvidia-other-ai-firms-as-us-039national-champions039-wsj-reports"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Childlight'ın Manila'da açıkladığı Into the Light 2026 endeksine göre NCMEC'e yapılan yapay zeka kaynaklı çocuk istismarı materyali bildirimleri 2023'te yaklaşık 4.700'den 2025'te 400 binin üzerine çıktı (yüzde 8.400'den fazla artış…",
+      "kaynak": "Childlight açıklaması, 16 Kasım; The Guardian, 15 Kasım"
+    },
+    {
+      "metin": "Güney Kore'de vergi müşavirliği sınavının birincisi 34 yaşındaki Han Won-seok 160 sorudan birini yanlış yaptığı sınavlarda mikro kamera ve üretken yapay zekayla kopya çektiğini itiraf etti; hükümet yeterliliği iptal edip beş yıl yasak…",
+      "kaynak": "BBC ve The Guardian, 15 Kasım"
+    },
+    {
+      "metin": "Intel hissedarları Robbins Geller'ın San Jose'de açtığı grup davasında şirketi PC satışlarındaki yavaşlamayı gizlemekle suçladı; hisse 30 Ekim'de yaklaşık yüzde 29 düşmüştü.",
+      "kaynak": "BBC, 16 Kasım"
+    },
+    {
+      "metin": "NVIDIA, Seul'deki iki günlük AI Day'e 2.000'den fazla kişinin katıldığını yazdı.",
+      "kaynak": "NVIDIA blog, 16 Kasım"
+    },
+    {
+      "metin": "WSJ'ye göre geçici CEO Kress'in Nvidia'nın girişim yatırımlarını ve bilişim finansmanını dizginlemesi bekleniyor.",
+      "kaynak": "yalnızca başlık/özet; WSJ, 16 Kasım"
+    },
+    {
+      "metin": "FT, Huang'ın düşüşünün \"açık\" modellerin sesli bir savunucusunu ortadan kaldırdığını yazdı.",
+      "kaynak": "yalnızca başlık/özet; FT, 16 Kasım"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-20",
+  "kapsam": "19 Kasım 2026 sabahı – 20 Kasım 2026 sabahı (İstanbul saati); perşembe gündemini Anthropic'in Nasdaq'taki ilk işlem günü ve piyasanın tersine düşüşü, Google'ın Gemini 4 Neon ve Genie 4 duyuruları, Kaliforniya…",
+  "one_cikanlar": [
+    "Anthropic ilk günü 97 dolarda kapattı, piyasa düştü",
+    "Google Gemini 4 Neon ve Genie 4'ü duyurdu",
+    "Kaliforniya Nvidia'ya soruşturma celbi gönderdi"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic Nasdaq'ta 111,50 dolardan açıldı, günü 97 dolarda kapattı: halka arz fiyatının yüzde 17 üstünde",
+      "ozet": [
+        "Anthropic hissesi 19 Kasım'da \"ANT\" koduyla 111,50 dolardan işleme başladı; halka arz fiyatı 83 dolardı.",
+        "Ayrıntı: CEO Dario Amodei açılış zilinden önce Reuters'ın aktardığı konuşmasında \"AI sistemlerinin eğitimini ve dağıtımını, güvenli olduklarına ve insan kontrolünde kalacaklarına güvenene…"
+      ],
+      "neden": "Dünkü bültende 980 milyon hisseyle 81,3 milyar dolarlık rekor hasılatı yazmıştık; bugün soru, halka arzın \"AI işlemini\" canlandırıp canlandırmadığıydı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/20/anthropic-ipo-historic-stock-market-debut-key-takeaways-what-next-for-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Gemini 4 Neon'u çıkardı: Carbon ile Hydrogen arasına konumlanan model milyon girdi token'ı başına 3 dolar, çıktı 15 dolar; Carbon'a göre görev başına yüzde 32 daha ucuz",
+      "ozet": [
+        "Google DeepMind 18 Kasım'da (İstanbul saatiyle 19 Kasım gecesi) Gemini 4 Neon'u duyurdu.",
+        "Genie 4: Aynı gün yayımlanan ikinci yazıya göre Genie 4, oturum sırasında metin komutuyla dünyayı değiştirme ve sahneye uyum sağlayan gerçek zamanlı ses üretme özellikleri getiriyor…"
+      ],
+      "neden": "Anthropic'in halka arz gününde Google, orta boy modelini fiyat-performans iddiasıyla öne sürdü; yazı rakip sınır modellerine göre Vals Index ve Agent Arena'da görev başına yüzde 50–80 daha…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google (Gemini 4 Neon duyurusu)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "ad": "Google (Genie 4 duyurusu)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Kaliforniya Başsavcısı Bonta, Nvidia'ya soruşturma celbi gönderdi",
+      "ozet": [
+        "Kaliforniya Adalet Bakanlığı 19 Kasım'da Oakland'da duyurdu: Başsavcı Rob Bonta, Nvidia'ya soruşturma celbi (investigative subpoena) tebliğ etti."
+      ],
+      "neden": "Bu, Huang'ın istifasına yol açan casusluk iddiaları etrafında ilk eyalet düzeyinde resmi soruşturma; Bloomberg ve WSJ de celbi haberleştirdi.",
+      "cekince": "Bülten yasal dayanak olarak belirli bir madde saymıyor, yanıt süresi ve olası yaptırım belirtmiyor; \"menkul kıymetler hukuku\"na atıf yapıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Kaliforniya Başsavcılığı (basın bülteni)",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/18/2026/nvidia-halts-sale-of-us-approved-h200-chips-to-china"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Temsilciler Meclisi Dış İlişkiler Komitesi, Nvidia ve AMD'nin Çin'e çip ihracat lisans başvurularını açıkladı",
+      "ozet": [
+        "Hunterbrook'un aktardığına göre Brian Mast başkanlığındaki komite 19 Kasım'da, 2018 İhracat Kontrol Reform Yasası'nın \"ulusal çıkara aykırı\" bulunursa lisans bilgisini açıklamaya izin…"
+      ],
+      "neden": "FT'nin başlığına göre Pentagon onaylanan alıcılardan bazılarının Halk Kurtuluş Ordusu'yla bağlantılı olduğunu düşünüyor.",
+      "cekince": "Komite sayfası okunamadı; rakamlar komitenin açıkladığı belgeleri aktaran Hunterbrook'tan (AMD'de açığa satış pozisyonu var) ve NYT/FT başlıklarından.",
+      "kaynaklar": [
+        {
+          "ad": "Hunterbrook (komite belgelerinin aktarımı)",
+          "url": "https://hntrbrk.com/breaking-news/amd-china-congress"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/76342072-2781-4b16-ba3b-816a25214483"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Açığa satışçı Hunterbrook, AMD'nin Çin bağlarını hedef aldı",
+      "ozet": [
+        "Hunterbrook 19 Kasım'da \"AMD Has Its Own China Problem\" başlıklı raporu yayımladı ve AMD'de açığa satış pozisyonu taşıdığını açıkladı.",
+        "Tepki ve çekince: Semafor'a göre AMD raporu \"iş uygulamalarımızı ve ilişkilerimizi çarpıtıyor\" diye reddetti; The Information'a göre hisse perşembe yüzde 9 düştü (FT: gün içinde yüzde 11'e…"
+      ],
+      "neden": "Rapor Huang skandalının ardından Çin'e çip akışına yönelen bakışı AMD'ye çeviriyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Hunterbrook (rapor)",
+          "url": "https://hntrbrk.com/investigations/amd-china"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/19/2026/amd-shares-fall-after-report-flags-china-exposure"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Senato'da iki partili AUDIT AI Act: halka açık şirketlere AI yönetişim politikası",
+      "ozet": [
+        "Senatörler Mark Warner (D), John Kennedy (R), Angela Alsobrooks (D) ve Mike Rounds (R) 19 Kasım'da \"Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence…",
+        "Ayrıntı: Tasarı SEC'e, şirketlerin AI Ar-Ge, gelir ve sermaye harcamalarını nasıl muhasebeleştirdiğine dair bir çalışma ve otomatik yatırım stratejilerinin fiyat oluşumu ile \"sürü…"
+      ],
+      "neden": "Tasarı Anthropic'in işlem gördüğü ilk gün geldi; Semafor'a göre halka arz Washington'da AI şirketlerine yönelik incelemeyi artırdı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Senatör Warner (basın bülteni)",
+          "url": "https://www.warner.senate.gov/newsroom/press-releases/warner-kennedy-alsobrooks-rounds-introduce-bipartisan-legislation-to-increase-transparency-and-oversight-of-ai-investments/"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/19/2026/anthropic-ipo-heightens-washingtons-tech-scrutiny"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic'in bilançosu masada: TechCrunch'a göre halka arz ve 26 milyar dolarlık özel plasman sonrası yaklaşık 220 milyar dolar nakit, 900 milyar dolarlık hesaplama taahhüdü",
+      "ozet": [
+        "TechCrunch'ın izahnameden aktardığına göre Anthropic üçüncü çeyrekte 17 milyar dolar gelir elde etti (yıllıklandırılmış 68 milyar dolar), çeyrek başına \"on milyarlarca dolar\" net zarar…",
+        "Bağış ve kurucular: TechCrunch'ın kendi hesabına göre hisse 95 dolardayken Public Benefit Fund'ın yüzde 5'lik payı (yaklaşık 850 milyon hisse) 80 milyar dolar, çalışan taahhütleri yaklaşık…"
+      ],
+      "neden": "Dünkü bültende ECB'nin AI finansmanını \"iç içe geçmiş ortaklıklar nedeniyle opak\" bulduğunu yazmıştık; TechCrunch bu yapıyı Anthropic özelinde gösteriyor: yatırımcıların çoğu aynı zamanda…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (döngüsel finansman)",
+          "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test"
+        },
+        {
+          "ad": "TechCrunch (bağış tahmini)",
+          "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity"
+        },
+        {
+          "ad": "TechCrunch (kurucular)",
+          "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Google, Mac için Gemini uygulamasına \"bilgisayar kullanımı\" ekledi: ajan yerel uygulamalarda ve web'de çok adımlı görevleri arka planda yürütüyor, kullanıcı ekranı serbest kalıyor",
+      "ozet": [
+        "TechCrunch'a göre Google 19 Kasım'da Gemini'nin macOS uygulamasına kullanıcı adına görev yapan ajan özelliğini ekledi: ajan yerel dosyalar, uygulamalar ve web'de çok adımlı işleri…"
+      ],
+      "neden": "TechCrunch, OpenAI, Anthropic ve Meta'nın benzer masaüstü ajanlarını bir süredir sunduğunu, Google'ın geç kaldığını yazıyor; özellik aynı hafta yaygınlaştırılan Gemini \"Tasks\"ın (giriş…",
+      "cekince": "Diğer pazar ve platformlar için takvim verilmedi; Google'ın resmi blog yazısı bulunamadı, bilgiler TechCrunch ve The Verge'ün aktarımından.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Meta, cep boyutundaki Muse Charm cihazını 300 dolardan satmayı ve kullanıcı sübvansiyonu vermeyi planlıyor",
+      "ozet": [
+        "İddia: The Information, konuya yakın bir kişiye dayanarak Meta'nın Connect'te tanıttığı, Muse asistanına fiziksel biçim veren ve cepte taşınan ya da boyna asılan Muse Charm için 300 dolar…",
+        "Kaynağın niteliği ve şirketin tutumu: Haber isimsiz tek kaynağa dayanıyor, resmi teyit yok.",
+        "Bağlam: TechCrunch 300 doları anahtarlık boyutunda bir ürün için yüksek buluyor; karşılaştırma için Friend 250 dolar, Amazon Bee Frontier 75 dolar (isteğe bağlı 99 dolar/yıl abonelik) ve…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (The Information aktarımı)",
+          "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/meta-bets-300-muse-charm-boost-ai-hardware-business"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Apple, web'de gezinen, uygulamalar arasında çalışan, komut çalıştıran ve kod yazan bir \"bilgisayar kullanan AI ajanı\" geliştiriyor",
+      "ozet": [
+        "İddia: Bloomberg'in gördüğü ve The Verge ile TechCrunch'ın aktardığı yeni iş ilanında Apple, \"bilgisayar kullanabilen bir AI ajanı\"ndan sorumlu kıdemli mühendislik yöneticisi arıyor; ilana…",
+        "Kaynağın niteliği ve şirketin tutumu: Dayanak bir iş ilanı ve isimsiz kaynaklar; resmi ürün duyurusu yok. TechCrunch Apple'a ulaştı, yanıt alamadı.",
+        "Bağlam: Anthropic, OpenAI ve Meta masaüstü ajanlarını çıkardı, Google aynı gün Mac için bilgisayar kullanımını açtı (8. madde)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Bloomberg aktarımı)",
+          "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Google, Gemini API'de \"Tool Retrieval\"ı önizlemeye açtı: yüzlerce araç şeması bağlama yüklenmeden sunucu tarafında aranıyor, ek ücret yok, Gemini 3.6 ve sonrası modellerde.",
+      "kaynak": "Google, 19 Kasım"
+    },
+    {
+      "metin": "Google masaüstü ana sayfasına AI Mode sohbetlerini listeleyen katlanabilir kenar çubuğu ekledi, küresel dağıtım.",
+      "kaynak": "The Verge, 19 Kasım"
+    },
+    {
+      "metin": "The Information'a göre Nvidia, difüzyon tabanlı dil modeli geliştiren iki yaşındaki Inception'ı en az 500 milyon dolar artı earnout'la satın almak için ileri görüşmelerde; üç isimsiz kaynak, resmi teyit yok.",
+      "kaynak": "19 Kasım"
+    },
+    {
+      "metin": "Hollanda veri koruma otoritesi AP, test ettiği altı akıllı gözlükten birinin ambulans çağırdığını iddia ettiğini ama çağırmadığını, ilaç prospektüsünü yanlış okuduğunu belirterek \"satın almayın\" dedi; markalar açıklanmadı.",
+      "kaynak": "BBC, 19 Kasım"
+    },
+    {
+      "metin": "Alibaba eylül çeyreği sonuçlarını açıkladı; Bloomberg'e göre şirket kendi çipleri sayesinde AI gelir büyümesinin 2028'e kadar toparlanmasını bekliyor, CEO Eddie Wu yeni ABD kuralının \"gelecek yılın ürün ve hizmetlerini etkileyeceğini\"…",
+      "kaynak": "The Information; bülten PDF'i okunamadı, 19 Kasım"
+    },
+    {
+      "metin": "Axios'a göre Beyaz Saray, kesintilerin ardından ulusal siber direktör Sean Cairncross'un yerine Pentagon bilgi işlem şefi Kirsten Davies'i atadı; WSJ de aktardı.",
+      "kaynak": "19 Kasım"
+    }
+  ]
+}

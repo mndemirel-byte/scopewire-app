@@ -1,0 +1,221 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-29",
+  "kapsam": "28 Ekim 2026 sabahı – 29 Ekim 2026 sabahı (İstanbul saati)",
+  "one_cikanlar": [
+    "Google Gemini 4 Carbon modelini duyurdu",
+    "Anthropic, yapay zeka harcamasını gösteren raporlar getirdi",
+    "Alphabet gelir beklentisini kaçırdı, hisse sert düştü"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Gemini 4 Carbon modelini duyurdu",
+      "ozet": [
+        "Google, Gemini 4 Carbon'u \"en güçlü modelimiz\" olarak tanıtıyor; model iki hafta önce çıkan Gemini 4 Argon'un devamı ve siber güvenlik ile uzun soluklu ajan görevlerine odaklanıyor.",
+        "Google'ın kendi ölçümlerine göre model Artificial Analysis Zekâ Endeksi'nde 59 puanla birinci, SEC-bench Pro'da yüzde 88,2, ExploitGym'de yüzde 54,8 başarı gösteriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Claude Enterprise için akıllı raporlar, anketler ve ortak bütçeler getirdi",
+      "ozet": [
+        "Yöneticiler bir ekip ve tarih aralığı seçtiğinde Claude, ekibin konuşma örneklerini iş akışlarına ayırıyor; harcamayı, üretilen çıktıları ve sürtünme noktalarını (eksik bağlayıcılar…",
+        "Anthropic, raporların çalışan performansını değerlendirmek için değil benimsemeyi ve yatırımı planlamak için olduğunu belirtiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Gemini ve Arama için Connected Apps Platform önizlemesini başlattı",
+      "ozet": [
+        "Platform, işletmelerin uygulamalarını Arama ve Gemini uygulamasındaki yapay zeka deneyimlerine bağlamasını sağlıyor.",
+        "Google şimdiden 50'den fazla bağlı uygulama yayımladığını söylüyor; Adobe, Experian, Localiza ve Peloton Gemini'de canlı, Calm ise her iki yüzeye gelecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Chrome'un yapay zekalı otomatik doldurması Gmail'den bilgi çekebilecek",
+      "ozet": [
+        "Gelişmiş otomatik doldurma, formlara uçuş onay numarası, üyelik kimliği, sipariş numarası, adres ve kart bilgisi gibi verileri Gmail'den önererek yazıyor.",
+        "TechCrunch'a göre yalnızca ABD'de masaüstü Chrome ile iOS ve Android'deki Gemini in Chrome uygulamalarında kullanıma sunuluyor ve Chrome ayarlarından kapatılabiliyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/28/chromes-ai-powered-autofill-can-now-dig-through-your-gmail-to-fill-out-forms"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, AI for Science programını vakıflara ve kurumlara genişletti",
+      "ozet": [
+        "Anthropic, ücretsiz Claude kredisi veren programa 20 bilim vakfı, kurum ve araştırma grubunu ortak olarak ekledi; aralarında Sloan Vakfı, Simons Vakfı ve Schmidt Sciences var.",
+        "Program Mayıs 2025'te bireysel bilim insanlarıyla başlamıştı; Anthropic yüzlerce projeyi desteklediğini söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Microsoft ilk kez Azure gelirini dolar olarak açıkladı: 33,2 milyar dolar",
+      "ozet": [
+        "Azure temmuz–eylül çeyreğinde bir önceki yıla göre yüzde 48 büyüyerek 33,2 milyar dolara ulaştı.",
+        "Azure, Microsoft'un 92,3 milyar dolarlık çeyrek gelirinin yaklaşık yüzde 36'sı. Aynı çeyrekte Google Cloud 30,7 milyar dolar bildirdi ve gelirini yaklaşık ikiye katladı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Alphabet geliri beklentinin altında kaldı; yapay zeka harcaması yeniden sorgulanıyor",
+      "ozet": [
+        "The Information'a göre Alphabet'in üçüncü çeyrek geliri yüzde 25 artışla 127,6 milyar dolar oldu ve beklentilerin altında kaldı; net kâr yaklaşık dörtte bir düşüşle 26,2 milyar dolara…",
+        "Bloomberg, arama ve reklam satışlarının hayal kırıklığı yarattığını ve yatırımcıların yapay zeka harcaması kaygısını artırdığını yazıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/google-quarterly-revenue-grows-25-falls-short-expectationsgoogles-cloud-sales-surged-latest-quarter-overall-revenue-parent-alphabet-grew-slower-than-expected-25-127-6-billion-disappointing-investors-operating-profit-rose-third-quarter-net-profit-declined-nearly-quarter-26-2-billion-well-analysts-estimates-according-s-p-capital-iq-alphabets-shares-fell-nearly-9-hours-trading-google-cloud-revenue-third-quarter-doubled-year-earlier-30-7-billion-powered-demand-ai-customers-company-said-wednesday-sales-tensor-processing-unit-ai-chips-meaningfully-contributed-growth-said-information-monday-reported-google-struck-deal-sell-tpus-openai-the-day-google-announced-deal-oracle-offer-ai-chips-last-quarter-google-chief-executive-sundar-pichai-said-google-expects-vast-majority-tpu-revenues-realized-2027-googles-services-business-its-largest-includes-core-search-advertising-operation-grew-less-11-quarter-slowest-rate-since-first-quarter-last-year-reflecting-googles-enormous-spending-ai-data-centers-company-reported-negative-free-cash-flow-9-billion-marked-second-straight-quarter-negative-cash-flow-big-increase-deficit-negative-5-9-billion-previous-quarter-earlier-today-google-released-latest-model-gemini-4-carbon-said-significantly-capable-previous-model-argon-released-less-month-ago"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-28/alphabet-reports-disappointing-revenue-income-shares-drop"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "xAI'ın iştiraki, dava açmayı reddeden Mississippi sakinlerinden ev satın almayı öneriyor",
+      "ozet": [
+        "The Verge'ün Guardian'a dayanan haberine göre xAI'ın iştiraki MZX, Southaven'daki veri merkezi ve gaz santrali hakkında açılan davaya katılmamaları karşılığında bölge sakinlerinden ev…",
+        "MZX'in sakinlere gönderdiği mektup, teklifi kabul edenlerin davadaki hak taleplerinden feragat edeceğini yazıyor; MZX suçlamaları reddediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Guardian aktarımı)",
+          "url": "https://theverge.com/ai-artificial-intelligence/1020596/xai-mississippi-neighborhood-data-center-lawsuit"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Marvell'in Lumentum'u satın almak üzere olduğu öne sürülüyor",
+      "ozet": [
+        "Bloomberg, konuya yakın isimsiz kaynaklara dayanarak Marvell'in veri merkezi optik ürünleri üreticisi Lumentum'u almak için ileri aşamada görüşmeler yürüttüğünü yazıyor; The Information da…",
+        "Şirketlerin yorum verdiği akış özetinde görülmedi. Sayfalar okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-10-28/marvell-is-said-to-near-deal-for-lumentum-in-ai-related-megadeal"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/marvell-talks-buy-lumentum"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "TPG'nin Ark veri merkezi grubunu yaklaşık 5 milyar dolara almak için görüştüğü bildirildi",
+      "ozet": [
+        "Financial Times, ABD'li özel sermaye grubu TPG'nin İngiltere merkezli Ark'ı satın almak için Elliott ile görüşmede olduğunu yazıyor; FT'ye göre anlaşma sektörün bu yılki en büyükleri…",
+        "Taraflardan yorum geldiği akış özetinde görülmedi. Sayfa okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/e2aafede-771a-4fd0-b9fb-67c0bbb828ed?syn-25a6b1a6=1"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Microsoft, akıllı TV'lerde Copilot desteğini sonlandırıyor.",
+      "kaynak": "The Verge, 28 Ekim"
+    },
+    {
+      "metin": "Nvidia yeni bir açık konuşma-metin modeli yayımladı.",
+      "kaynak": "TechCrunch, 28 Ekim"
+    },
+    {
+      "metin": "Meta, tartışmalı yeni iş şartlarını yine erteleyebileceğini söyledi.",
+      "kaynak": "The Verge, 28 Ekim"
+    },
+    {
+      "metin": "Bank of America müşterilerden yapay zeka asistanlarıyla banka şifresi paylaşmamalarını istedi.",
+      "kaynak": "TechCrunch, 27 Ekim"
+    }
+  ]
+}

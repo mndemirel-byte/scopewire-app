@@ -1,0 +1,13 @@
+{
+  "name": "scopewire-app",
+  "private": true,
+  "type": "module",
+  "description": "Scopewire: Günlük Yapay Zeka Bülteni'nin poster destesi okuyucusu",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dogrula": "node scripts/dogrula.mjs",
+    "derle": "node scripts/derle.mjs",
+    "test": "node --test scripts/sema.test.mjs",
+    "onizle": "node scripts/derle.mjs && npx --yes serve public -l 4173"
+  }
+}

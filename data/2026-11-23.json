@@ -1,0 +1,260 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-23",
+  "kapsam": "22 Kasım 2026 ~08:00 – 23 Kasım 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "OpenAI: perplexity ortak ölçüt, sektöre ortak sınır önerisi",
+    "ABD valileri sınır modeller için federal çerçeve istedi",
+    "Bessent: Nvidia'dan yanıt yok, Huang'ın dönüşü açık"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI Baş Bilimcisi Jakub Pachocki, \"perplexity\"yi laboratuvarlar arası ortak zekâ ölçütü yapmayı ve bu ölçüte dayalı \"ortak sınırlar\" belirlemeyi önerdi",
+      "ozet": [
+        "22 Kasım tarihli yazı, OpenAI'nin iç kod tabanı üzerinde ölçtüğü log-perplexity değerlerini ilk kez yayımlıyor: 0,76 civarındaki bir model açık matematik problemlerinde kayda değer…",
+        "Öneri üç parça: sınır modelleri için ortak değerlendirme ve red-team normları, ortak şeffaflık standartları ve \"düşünce zinciri izleyicilerinin halefi\" gibi somut bir izleme kilometre…",
+        "Pachocki ölçütün zayıf yanlarını sıralıyor: laboratuvarlar farklı veri karışımları kullanıyor, düşünce zinciri kazanımları perplexity'ye yansımıyor, ulaşılabilir en düşük kayıp bilinmiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/perplexity-and-intelligence"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-22/openai-chief-scientist-urges-industry-limits-on-ai-development"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "ABD Valiler Birliği (NGA) iki partili AI ilkelerini açıkladı",
+      "ozet": [
+        "Moore (Maryland), Braun (Indiana), Stein (Kuzey Carolina) ve Cox (Utah) liderliğindeki \"Governors Council to Secure American AI Dominance\" çalışma grubunun 22 Kasım tarihli belgesi federal…",
+        "Eyaletlere düşen: konut, istihdam, kredi ve sigortadaki otomatik kararlarda insan gözetimi; sohbet botları ve \"arkadaş\" uygulamalarının çocuklara etkisine karşı korumalar; kamu sektöründe…",
+        "Cox: \"Yenilik ile güvenlik arasında seçim yapmak zorunda değiliz.\" NGA CEO'su Tatum: \"Valilerin girdisi olmadan hiçbir federal AI politikası etkili olmaz.\" Bildiri, yeni Kongre'nin AI…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "National Governors Association",
+          "url": "https://www.nga.org/news/press-releases/governors-call-for-ai-action/"
+        },
+        {
+          "ad": "İlkeler belgesi (PDF)",
+          "url": "https://www.nga.org/wp-content/uploads/2026/11/NGA_AI_Princples_Nov2026.pdf"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-22/governors-call-for-federal-ai-rules-without-sidelining-states"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Bessent Face the Nation'da: Nvidia'dan istediğimiz yanıtları \"hâlâ almadık\"; şirket kültürü mü, \"bir kişinin zaafları\" mı sorusunda Alice Huang bağlantısı \"bir tür yanıltmaca\"",
+      "ozet": [
+        "Hazine Bakanı, yönetimin Nvidia'nın geçici yönetimi, baş yöneticileri ve avukatlarıyla temasta olduğunu, \"uyumdan kimin sorumlu olduğunu görmemiz gerek\" dedi; \"bu büyüklükte anlaşmalarda…",
+        "Trump'ın \"Jensen işine geri dönsün\" çağrısı sorulduğunda \"Jensen artık dışarıda\" dedi, evet ya da hayır demedi; FT'nin özetine göre dönüşü dışlamadı.",
+        "Ulusal İstihbarat Direktörü Clayton CNN'de Çin'in Nvidia'nın en gelişmiş çiplerine ulaşmış olabileceğini düşündüğünü, Fox'ta \"olmaması gereken yerlere giden çipler var\" dedi; Semafor'a…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CBS News (Bessent transkripti)",
+          "url": "https://www.cbsnews.com/news/transcript-treasury-secretary-scott-bessent-face-the-nation-with-margaret-brennan-nov-22-2026/"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/us-news/2026/nov/22/jensen-huang-nvidia-john-kennedy"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/91b7a3a6-8ac5-4327-ad03-6d951f287346"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/22/2026/us-spy-chief-calls-nvidia-chips-jewels"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Microsoft Başkanı Brad Smith: Outlook kesintisi \"AI ile bağlantılı değildi, siber saldırı değildi\"",
+      "ozet": [
+        "Smith Face the Nation'da Microsoft'un rapordaki dokuz adımı attığını, 13 adımın planlandığını söyledi; \"AI bu yıl insanların koddaki açıkları bulmasını çok kolaylaştırdı\", savunanlar hızla…",
+        "Aynı programda eski CISA direktörü Krebs kesintilerin kısmen donanım yükseltmelerinden kaynaklandığını, \"bir AI unsuru da olabileceğini\"; Silverado'dan Alperovitch \"bu yıl yazılımda son 30…",
+        "Son bir haftada FAA'nın ülke çapında uçuş durdurması, çok günlük Outlook kesintisi ve JPMorgan Chase'de bankacılık kesintisi yaşanmıştı; Bessent de aynı programda banka yazılım yamalarını…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CBS News (Smith transkripti)",
+          "url": "https://www.cbsnews.com/news/transcript-brad-smith-microsoft-on-face-the-nation-with-margaret-brennan-nov-22-2026/"
+        },
+        {
+          "ad": "CBS News (tam transkript)",
+          "url": "https://www.cbsnews.com/news/full-transcript-of-face-the-nation-with-margaret-brennan-nov-22-2026/"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1039851/major-tech-outages"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "ABD bankaları üçüncü taraf AI ajanlarını hesaplardan uzaklaştırıyor: Wells Fargo salı günü yürürlüğe giren sözleşmesinde \"AI ajanı kullanımınız KENDİ RİSKİNİZEDİR\" diyor",
+      "ozet": [
+        "Wired'a göre bankalar hata maliyetini müşteriye bırakırken kendi ajanlarını kuruyor: Wells Fargo'nun üretken AI asistanıyla 1 milyarın üzerinde etkileşim, Bank of America'nın çalışanlara…",
+        "Direnç bankalarla sınırlı değil: Amazon, Meta'nın Muse ajanının platformda alışveriş yapmasını engelledi, United kişisel botların bilet almasını yasakladı.",
+        "Banka sözleşme metinleri okunmadı; madde Wired'ın aktarımına dayanıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://wired.com/story/banks-are-cracking-down-on-ai-agents"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Transparency International Australia: 10 veri merkezi şirketi üç yılda beş eyalette başbakan ve bakanlarla 119 görüşme yaptı",
+      "ozet": [
+        "Guardian'ın aktardığı rapora göre Crisafulli, ağustos-eylülde en büyük operatör NextDC ile üç haftada üç kez görüştü; görüşmeler başbakanın veri merkezi onaylarını yerel konseylerden alıp…",
+        "En çok görüşme yapan üç şirket Amazon Web Services, Macquarie Technology Group ve NextDC; Firmus Technologies yalnızca bu yıl Tazmanya'da 10 görüşme yaptı.",
+        "Rapor metni okunamadı (TI Australia sitesi bot koruması); rakamlar Guardian aktarımı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/australia-news/2026/nov/23/datacentre-bosses-met-australian-state-premiers-and-ministers-almost-120-times-in-three-years-analysis-finds"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Berlin'deki Kraftwerk sanat kompleksi, Alman silah girişimi Helsing'in AI hedefleme sistemi Clarity'nin 11 Kasım'daki lansmanına ev sahipliği yaptığı için \"ciddi bir yargı…",
+      "ozet": [
+        "Guardian'a göre merkez salon haritalar, hava görüntüleri, tavandan sarkan dronlar ve köpekli korumalarla \"savaş odası\"na dönüştürüldü.",
+        "Haber, Avrupa hükümetlerinin Palantir Maven'a yerli alternatif arayışıyla (Fransa iç istihbaratı Palantir'i bırakıyor) kültür sektörünün barışçı refleksinin çatışmasını gösteriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/world/2026/nov/22/military-ai-event-berlin-kraftwerk-arts-complex"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "AI satışı Asya'ya yayıldı: Bloomberg'e göre gelişen piyasa hisseleri 2026 kazançlarını silmek üzere",
+      "ozet": [
+        "Bloomberg, FT ve WSJ'nin metinleri okunamadı; bu satırlar akış özetlerine dayanıyor.",
+        "Semafor'a göre tüccarlar Fed'in 9 Aralık toplantısında yarım puanlık artırım beklentisini geri çekti; Bessent Face the Nation'da \"finansal koşullarda önemli bir sıkılaşma\" gördüğünü ve…",
+        "BBC'nin San Francisco haberinde adı verilmeyen bir büyük şirket çalışanı \"iskambil kulesinin yıkılacağından eminim\" diyor; şehir 2023–2025'te ABD AI risk sermayesinin yüzde 60'ını…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-23/emerging-market-stocks-set-to-erase-2026-gains-on-ai-selloff"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/69459363-8299-4555-a39c-8980ee6c3590"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/22/2026/bessent-warns-on-fed-hike-as-ai-bubble-fears-mount"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cqe9k09j9jv4o"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "WSJ: Anthropic 900 milyar dolarlık harcama taahhüdü üstlenmişken Wall Street şirketin borç notunun \"çöp\" (junk) seviyesinde kalmasını bekliyor",
+      "ozet": [
+        "WSJ'nin metni okunamadı. Özet, çalkantılı halka arzın ardından kredi notunun şirketin sermaye planlarını ve \"AI sektörünün geleceğini\" etkileyeceğini söylüyor.",
+        "Kamuya açık tek not KBRA'nın haziranda verdiği BB+, yatırım yapılabilir seviyenin bir basamak altı; halka arz dosyasında 15 milyar dolarlık kredi hattı Moody's, S&P ve Fitch'ten en az…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT: Dell, HPE, Lenovo ve Supermicro, anlaşmalar imzalandıktan aylar sonra AI sunucu fiyatlarını yüzde 45'e varan oranda artırıyor, artan maliyet alım-satım şirketlerini vuruyor",
+      "ozet": [
+        "FT'nin metni okunamadı; iddia akış özetine dayanıyor, kaynakların niteliği (müşteriler mi, tedarikçiler mi) özetten anlaşılmıyor.",
+        "Dell CEO'su daha önce şirketin fiyatları \"sektörde en son ve en düşük oranda\" artırdığını savunmuştu (sayfa okunamadı; arama özeti). Dört şirketten de bu habere yanıt görülmedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "FT: Novartis CEO'su Narasimhan, Anthropic ve DeepMind liderlerinin \"5–10 yılda kanser tedavisi\" iddialarını reddetti; Narasimhan Anthropic yönetim kurulunda, metin okunamadı.",
+      "kaynak": "FT, 23 Kasım"
+    },
+    {
+      "metin": "Bloomberg: Çinli fiziksel AI girişimi Simplexity Robotics, Ant Group öncülüğündeki turda 100 milyon dolar topladı; şirketten teyit yok, metin okunamadı.",
+      "kaynak": "Bloomberg, 23 Kasım"
+    },
+    {
+      "metin": "Victoria Liberal Partisi, muhalefet lideri Jess Wilson'ın Molly Meldrum taziyesinin \"arama ve AI ile\" taslaklanıp sonra düzenlendiğini doğruladı; Pangram metni yüzde 100 AI saydı.",
+      "kaynak": "The Guardian, 23 Kasım"
+    },
+    {
+      "metin": "Binding of Isaac: Repentance Plus'taki Suno üretimi müzikler Steam'de inceleme bombardımanı sonrası kaldırıldı, yaratıcı McMillen \"haberim yoktu\" dedi, Valve'ın AI bildirimi yapılmamıştı.",
+      "kaynak": "The Verge, 22 Kasım"
+    },
+    {
+      "metin": "Semafor: Trump cuma günü Çin'le AI'de \"ortak korkuluklar\" geliştirileceğini söyledi; eylülde iş birliğini reddetmişti, açıklamanın tam metni görülmedi.",
+      "kaynak": "Semafor, 22 Kasım"
+    }
+  ]
+}

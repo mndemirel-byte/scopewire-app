@@ -1,0 +1,243 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-05",
+  "kapsam": "3 Aralık 2026 ~20:40 – 5 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Nvidia çeyrek raporunu erteledi, kontrol zaafı bildirdi",
+    "OpenAI gelir haberi teknoloji hisselerini düşürdü",
+    "AI şirketleri Dumfries House ilkelerini benimsedi"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Nvidia, çeyreklik 10-Q raporunu zamanında veremeyeceğini SEC'e bildirdi; iç kontrollerde “önemli zaaflar” bulunduğunu kabul etti",
+      "ozet": [
+        "Yönetim kurulu bazı ilişkileri ve olası ihracat ihlallerini soruşturuyor.",
+        "Şirket, önceki mali yılın iç kontrol sonucuna ve PwC raporuna artık güvenilmemesi gerektiğini belirtti.",
+        "Raporun 9 Aralık'a kadar verilmesi bekleniyor."
+      ],
+      "neden": "Şirketin iç kontrol sonucu artık güvenilir sayılmıyor ve raporlama gecikiyor.",
+      "cekince": "9 Aralık tarihi TechCrunch aktarımına dayanıyor; bildirimde kesin tarih yok.",
+      "kaynaklar": [
+        {
+          "ad": "SEC (NT 10-Q)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Temsilciler Meclisi, Huang'ın kapalı ifadesinin transkriptini yayımladı; Huang çok sayıda “hatırlamıyorum” yanıtı verdi",
+      "ozet": [
+        "Huang, çip kaçakçılığına dair kanıt olduğunu kabul etti ve mesajlarını düzenli olarak sildiğini söyledi.",
+        "Komite başkanları, Kongre'nin yıl sonundan önce ihracat kontrolü yasası çıkarmasını istedi.",
+        "Ticaret Bakanı Lutnick 17 Aralık'ta Senato'da sorgulanacak."
+      ],
+      "neden": "Soruşturma siyasi tartışmayı büyütüyor ve ihracat kontrolü mevzuatına baskı artıyor.",
+      "cekince": "Trump, oturumlarda suç teşkil eden bir şey görmediğini söyledi.",
+      "kaynaklar": [
+        {
+          "ad": "House Foreign Affairs Committee",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI'ın gelir hedeflerinin gerisinde kaldığı haberi teknoloji hisselerinde satışa yol açtı; Nasdaq yüzde 2,4, Nvidia yaklaşık yüzde 8 düştü",
+      "ozet": [
+        "OpenAI'ın yıllıklandırılmış gelirinin 50 milyar dolarda kaldığı iddia ediliyor.",
+        "Bir OpenAI sözcüsü reklam işinin hızla büyüdüğünü söyledi, ancak rakamı yalanlamadı.",
+        "CoreWeave yüzde 12'nin üzerinde değer kaybetti."
+      ],
+      "neden": "AI şirketlerinin gelir beklentisine dair kuşku, sektör genelinde hisse satışını tetikledi.",
+      "cekince": "Gelir rakamı bir iddia; OpenAI ne doğruladı ne yalanladı.",
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Altı büyük AI şirketinin katkı verdiği 10 maddelik “Dumfries House İlkeleri” Kral Charles'ın resepsiyonunda yayımlandı",
+      "ozet": [
+        "Gönüllü ilkeler ihtiyatı, insan hesap verebilirliğini ve faydaların adil paylaşımını öne çıkarıyor.",
+        "Metin bir düzenleme sistemi önermiyor.",
+        "Katkı verenler: Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft ve Amazon."
+      ],
+      "neden": "Büyük AI şirketleri, bağlayıcı olmayan ortak bir ilkeler setinde bir araya geldi.",
+      "cekince": "İlkeler gönüllü; bağlayıcı bir düzenleme getirmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "Ditchley Foundation",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Anthropic, ön eğitim kaybı eğrisini ve iç yetenek endeksini ilk kez yayımladı; kaybın tek başına sınır ölçütü olamayacağını savundu",
+      "ozet": [
+        "Jared Kaplan'a göre kayıp ölçüsü, pekiştirmeli öğrenmeden gelen yetenek artışını göstermiyor.",
+        "Yalnızca ön eğitimi sınırlamak, laboratuvarları daha fazla RL kullanmaya yöneltebilir.",
+        "Sınırı zorlayan Claude modellerinin çoğu 1e26 FLOP'tan az hesaplamayla eğitildi."
+      ],
+      "neden": "Hesaplama bazlı düzenleme eşikleri bu tartışmadan doğrudan etkileniyor.",
+      "cekince": "Bilgiler Anthropic'in kendi yazısından; bağımsız doğrulama yok.",
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Apollo Research, OpenAI'ın pilot programda vaat ettiği erişimi sağlamadığını söyledi; OpenAI bunu “yanlış nitelendirme” olarak reddetti",
+      "ozet": [
+        "Apollo'nun araştırma başkanı, değerlendirmenin daraltıldığını belirtti.",
+        "OpenAI'dan Mark Chen, Apollo'nun RL çalışmasına ve eğitim kayıtlarına eriştiğini savundu.",
+        "Nightingale grubu, yetersiz erişim nedeniyle sonuca ulaşılamayabileceğini yazdı."
+      ],
+      "neden": "OpenAI'ın kendi seçtiği üçüncü taraf değerlendiricilere dayanan güvenlik yaklaşımı test ediliyor.",
+      "cekince": "Anlaşmazlık iki tarafın açıklamalarına dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Cognition, 78 milyar dolar değerlemeyle 3 milyar doları aşkın yatırım aldı; yıllık gelir hızı 1,4 milyar doların üzerine çıktı",
+      "ozet": [
+        "Turu Founders Fund, General Catalyst, Lightspeed, Khosla Ventures ve Avenir yönetti.",
+        "Devin oturumlarının yaklaşık yüzde 20'si artık güvenlik işi içeriyor.",
+        "Citi, Devin'in 14 bin mühendise yayıldığını bildirdi."
+      ],
+      "neden": "AI kodlama ajanlarına talep hızla büyüyor ve güvenlik işi öne çıkıyor.",
+      "cekince": "Gelir ve kullanım verileri şirketin kendi duyurusundan.",
+      "kaynaklar": [
+        {
+          "ad": "Cognition",
+          "url": "https://cognition.com/blog/cognition-at-78b"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "DoorDash, Kasım'daki siber saldırıda saldırganların sistemlerine otomatik AI araçlarıyla eriştiğini açıkladı",
+      "ozet": [
+        "Ad, e-posta, telefon ve teslimat adresi açığa çıktı.",
+        "Bankacılık bilgilerine ve şifrelere erişilmediği belirtildi.",
+        "Etkilenen kişi sayısı açıklanmadı."
+      ],
+      "neden": "AI destekli saldırıların kurumsal veri ihlallerindeki rolü daha görünür hale geliyor.",
+      "cekince": "DoorDash'in bildirimi bulunamadı; bilgiler The Verge aktarımına dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Semafor: İsimsiz bir Beyaz Saray yetkilisi, Trump'ın Huang'a desteğini geri çekmeye başladığını söyledi",
+      "ozet": [
+        "Trump, NYT'ye soruşturmanın kısa ve sert olması gerektiğini söyledi.",
+        "Önemli bir şey çıkmazsa Huang'ın devam edebileceğini belirtti.",
+        "Aynı gün suç teşkil eden bir şey olmadığını söyleyerek Huang'ı savundu."
+      ],
+      "neden": null,
+      "cekince": "Haber tek bir isimsiz kaynağa dayanıyor; resmi açıklama görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/12/04/2026/white-house-warily-eyes-nvidia-drama"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT: İncelemeler Anthropic ve OpenAI'ın sistemlerinin Çin destekli siber saldırılara karşı yeterince korunmadığını gösterdi",
+      "ozet": [
+        "Akış özetine göre iki laboratuvarın gelişmiş siber saldırılara karşı koruması yetersiz.",
+        "İncelemeyi kimin yaptığı özetten anlaşılmıyor.",
+        "Şirketlerin yanıtı görülmedi."
+      ],
+      "neden": null,
+      "cekince": "FT sayfası okunamadı; yalnızca akış özeti görüldü.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "OpenAI, California'daki kamu kurumlarına ChatGPT Enterprise'ı kullanıcı başı ücret olmadan açtı.",
+      "kaynak": "OpenAI, 4 Aralık"
+    },
+    {
+      "metin": "OECD, 2026 küresel büyüme tahminini yüzde 3,2'ye yükseltti; AI kaynaklı bir borsa çöküşüne karşı uyardı.",
+      "kaynak": "The Guardian, 4 Aralık"
+    },
+    {
+      "metin": "DeepSeek, açık ağırlıklı model yayınlarını risk düzeyine göre üç kademeye ayıran bir politika özeti yayımladı.",
+      "kaynak": "The Information, 4 Aralık"
+    },
+    {
+      "metin": "Multiverse Computing, π0.5 robot modelini yaklaşık yüzde 60 küçülterek uç cihazlarda çalışan Ash modellerini yayımladı.",
+      "kaynak": "Hugging Face, 4 Aralık"
+    },
+    {
+      "metin": "Eric Trump'ın desteklediği insansı robot girişimi Foundation maaş ödeyemedi ve kurucu ortağını kovdu.",
+      "kaynak": "Ars Technica, 4 Aralık"
+    }
+  ]
+}

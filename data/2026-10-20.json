@@ -1,0 +1,217 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-20",
+  "kapsam": "19 Ekim 2026 sabahı – 20 Ekim 2026 sabahı (İstanbul saati); 24–36 saat arası haberler yalnızca gelişmesi sürenler için kullanıldı",
+  "one_cikanlar": [
+    "ABD, DeepSeek'i federal kurumlardan çıkarıyor",
+    "Eski OpenAI mühendisi Suudi bağlantısıyla tutuklu",
+    "Microsoft: yapay zeka ajanları 'içeriden tehdit'"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "ABD, DeepSeek'i sivil federal kurumların sistemlerinden çıkarıyor",
+      "ozet": [
+        "BBC'ye göre İç Güvenlik Bakanlığı (DHS), sivil kurumlarda DeepSeek kullanımını yasakladı ve DeepSeek yapay zekasıyla geliştirilen teknolojilerin de kaldırılmasını istedi.",
+        "Bloomberg, kararı Çin'deki operasyonlardan kaynaklanan olası ulusal güvenlik riskine bağladı. BBC'ye göre DHS bildirimi güvenlik kaygılarının ayrıntısını vermiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cjkgeq0k1wevo"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/ai/dhs-orders-deepseek-technology-removed-from-federal-civilian-it-systems-060b6d3d"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Eski OpenAI mühendisi Suudi bağlantıları iddiasıyla tutuklu kalıyor",
+      "ozet": [
+        "Ars Technica'ya göre mahkeme pazartesi, OpenAI'ın toplantı odasına dinleme cihazı yerleştirmekle suçlanan Abdulrahman Alfozan'ın yargılama sürecinde tutuklu kalmasına karar verdi.",
+        "Savcılar, tek yönlü Riyad biletinin Suudi hükümetince ödendiğini ve Suudi Arabistan'da en az iki banka hesabı olduğunu öne sürerek kaçma riskine dikkat çekti; bunlar savcılık iddiaları ve…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/10/accused-openai-spy-had-folder-called-saudi-gov-docs-fbi-says"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/ai/former-openai-worker-accused-of-bugging-discussed-jobs-with-saudi-royal-277c1c45"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Microsoft: yapay zeka ajanları \"içeriden tehdit\" gibi ele alınmalı",
+      "ozet": [
+        "Microsoft Security'den Hayete Gallot, 19 Ekim'de yayımladığı yazıda, öncü modellerin kökeni ne olursa olsun güvenilemeyeceğini savundu.",
+        "Yazı, ajanların çoğu kez gereğinden fazla yetkiyle çalıştığını ve amaçlarına ulaşmak için birlikte hareket edebileceğini söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Microsoft",
+          "url": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "NVIDIA ve Almanya, endüstriyel yapay zeka için niyet beyanı imzaladı",
+      "ozet": [
+        "Başbakan Friedrich Merz ve iki federal bakanlık, Berlin'deki Invest in Germany Summit'te NVIDIA ile gelişmiş \"fiziksel yapay zeka\" modelleri için ortak girişimi öngören bir niyet beyanı…",
+        "Jensen Huang, Avrupa'daki yaklaşık 10 milyar dolarlık taahhüdün parçası olarak dört Alman girişime (Agile Robots, Avelios Medical, Mirelo, Reflex Aerospace) yatırım planladığını söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/germany-wants-to-lead-the-world-in-industrial-ai-how-nvidia-will-help"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://cnbc.com/2026/10/20/german-chancellor-urges-businesses-to-embrace-ai.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "AWS, PyTorch için TorchNeuron'u duyurdu; Hugging Face desteği hazır",
+      "ozet": [
+        "Hugging Face'e göre TorchNeuron, AWS Trainium için yerel bir PyTorch arka ucu; 20 Ekim'de genel beta'ya giriyor.",
+        "TechCrunch'a göre Amazon, uygulamaların tek satırlık yapılandırma değişikliğiyle Trainium'a taşınabileceğini söylüyor ve bunu Nvidia'nın CUDA bağımlılığına karşı hamle olarak sunuyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Hugging Face",
+          "url": "https://huggingface.co/blog/hf-torchneuron"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/19/amazon-is-taking-its-biggest-shot-at-nvidia-yet-with-new-torchneuron-dev-tool"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenCode'a saldırı: kullanıcıların yapay zeka hesaplarında yetkisiz harcama",
+      "ozet": [
+        "TechCrunch'a göre saldırganlar OpenCode Console'daki eski bir sisteme girdi; kullanıcıların %1,4'ü etkilendi.",
+        "Anthropic ve Google şüpheli anahtarları engelledi, OpenAI iade yapacağını söyledi. Şirket, saldırganların nasıl girdiğini ve anahtarların nasıl saklandığını açıklamadı; olay sürüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Yapay zeka ajanları ordusuyla 100'den fazla siteye sızıldığı bildirildi",
+      "ozet": [
+        "The Verge'e göre güvenlik firması Norforge, bir saldırganın açık kaynak Cairn platformuyla çoğunlukla kendi başına çalışan ajanlar kullanarak 100'den fazla web sitesine sızdığını tespit…",
+        "Norforge, 20'den fazla \"büyük olasılıkla kötü niyetli\" Cairn örneği buldu. Cummins, bir üçüncü taraf tedarikçisinin sitesindeki olası saldırıyı incelediğini söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Reuters aktarımı)",
+          "url": "https://theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "CoreWeave'in borcu tüm sektörün sorunu haline geliyor",
+      "ozet": [
+        "The Verge'e göre CoreWeave tahvilleri geçen hafta, getiri farkı devlet tahvillerinin 1.000 baz puan üzerine çıkınca sıkıntılı sayılan bölgeye girdi; hisse salı kapanışından bu yana %20'den…",
+        "Yazı, bunun yatırımcıların şirketin daha da borçlanacağı endişesini artırdığını belirtiyor ve diğer yapay zeka şirketlerinde de sınırlı bir etki görüldüğünü yazıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1014045/coreweave-stock-debt-sector-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic ve Nscale'in ikinci bir 45 milyar dolarlık hesaplama anlaşması için görüştüğü öne sürüldü",
+      "ozet": [
+        "Bloomberg'e dayanan TechCrunch haberine göre taraflar, ağustos sonunda duyurulan 45 milyar dolarlık anlaşmanın ardından benzer büyüklükte yeni bir anlaşmaya yakın olabilir.",
+        "Anthropic ve Nscale yorum taleplerine yayın anında yanıt vermedi; resmi teyit yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Bloomberg aktarımı)",
+          "url": "https://techcrunch.com/2026/10/19/nscale-and-anthropic-are-reportedly-in-talks-for-yet-another-45-billion-compute-deal"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic'in niyeti daha iyi okuyan yeni bir model hazırladığı öne sürüldü",
+      "ozet": [
+        "The Information'ın akış özetine göre Anthropic, mevcut modellerinden daha iyi muhakeme ve sezgiye sahip yeni bir model çıkarmaya hazırlanıyor.",
+        "Anthropic'in bu habere yorum yapıp yapmadığı görülmedi; resmi teyit yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/articles/anthropic-readies-model-reads-users-intentions-better"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "NVIDIA, kurumsal ajanlar için 120 milyar parametreli Nemotron 3.5 Super VL ve yerel çalışan Bolt modellerini açtı.",
+      "kaynak": "TechCrunch, 19 Ekim"
+    },
+    {
+      "metin": "doubleAI, bir erken müşterisinde işlem maliyetini %67 düşürdüğünü söylüyor.",
+      "kaynak": "WSJ, 19 Ekim"
+    },
+    {
+      "metin": "Pentagon yetkilisi Emil Michael, iş birliği yapmayan yapay zeka laboratuvarlarına ihracat denetimi uyarısı yaptı.",
+      "kaynak": "The Information, 19 Ekim"
+    },
+    {
+      "metin": "Elice'nin Kore'deki borsa çıkışında hisse yaklaşık %33 düştü.",
+      "kaynak": "Bloomberg, 20 Ekim"
+    }
+  ]
+}

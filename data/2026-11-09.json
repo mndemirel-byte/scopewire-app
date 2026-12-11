@@ -1,0 +1,201 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-09",
+  "kapsam": "7 Kasım 2026 akşamı – 9 Kasım 2026 sabahı (İstanbul saati); Nvidia soruşturması haberleri 6–8 Kasım'dan, gelişmesi sürdüğü için.",
+  "one_cikanlar": [
+    "Nvidia kurulu Jensen Huang soruşturmasını başlattı",
+    "İstihbarat notu: Çin, Huang'ı gözetlemek için yönetici devşirdi",
+    "Seçim sonrası veri merkezi karşıtlığı büyüyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Nvidia yönetim kurulu, CEO Jensen Huang'ın Çinli bir yöneticiyle ilişkisi hakkında bağımsız soruşturma başlattı",
+      "ozet": [
+        "Nvidia'nın yönetim kurulu, Huang'ın ilişkisine dair ulusal güvenlik kaygıları nedeniyle bağımsız soruşturma başlattı.",
+        "Not, Huang'ın şirketin başında kalmaya kararlı olduğunu söylüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Huang'ın notunun tam metni)",
+          "url": "https://theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "ABD istihbarat notuna göre Çin, Megaspeed yöneticisi Alice Huang'ı Jensen Huang'a karşı devşirdi",
+      "ozet": [
+        "TechCrunch'a göre NYT'nin 6 Kasım'da duyurduğu nota, Çin Devlet Güvenlik Bakanlığı Singapur merkezli Megaspeed'in yöneticisi Alice Huang'ı Jensen Huang'ı gözetlemek için devşirdi.",
+        "Nvidia sözcüsü NYT'ye etkileşimlerin \"olağandışı olmadığını\" ve şirketin gizli bilgiyi müşterilerle paylaşmadığını söyledi. İki Huang'ın akrabalığı belirtilmiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (NYT ve FT aktarımı)",
+          "url": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "NVIDIA ve Güney Kore, egemen yapay zeka iş birliğini genişletiyor",
+      "ozet": [
+        "NVIDIA ve Kore Bilim ve BİT Bakanlığı iş birliğini yarı iletkenler, veri merkezi altyapısı, yetenek, girişimler, modeller, ajanlar ve güvenliği kapsayacak şekilde genişletti.",
+        "SK Telecom ve Rebellions, Kore modelleri için NVLink Fusion tabanlı egemen altyapı kuracak."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Elvis Presley ve Eminem hak sahipleri Suno'ya dava açtı",
+      "ozet": [
+        "Presley'in hak sahipleri, Suno'nun sanatçının sesini ve tarzını taklit ettiğini ve Tennessee'nin ses klonlamayı yasaklayan ELVIS Yasası'nı ihlal ettiğini öne sürüyor.",
+        "Suno'nun Sony, UMG ve Jason Isbell'in davalarına bu iki dava ekleniyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Seçim sonrası veri merkezi karşıtlığı AI altyapı yatırımlarını sorgulatıyor",
+      "ozet": [
+        "Guardian'a göre seçimde onlarca yerel oylama veri merkezi genişlemesine sınır getirilmesini onayladı.",
+        "TechCrunch podcast'inde Texas'ın seçilmiş valisi Gina Hinojosa'nın veri merkezlerini kısıtlama sözüyle kazandığı belirtiliyor; OpenAI gizlilik anlaşmalarını bırakacağı bir \"compute campus\"…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/business/2026/nov/08/us-midterms-ai-datacentres-broligarchy-voter-backlash"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "İngiltere'de kamu kurumları yapay zekayla üretilmiş şikâyet yağmurundan şikâyetçi",
+      "ozet": [
+        "Bir İşçi Partisi milletvekilinin kıdemli yardımcısına göre ofise gelen e-postaların yarısı bir ölçüde yapay zekayla yazılıyor.",
+        "Berlin'deki Hertie School ve GovAI araştırmacıları kamu kurumlarının bu şekilde bombalanmasına \"agentic flooding\" diyor. Yerel yönetimler şikâyet arttı diye ek bütçe almıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/08/ai-clog-public-bodies-local-authorities-onslaught-chatbot-generated-correspondence"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic, veri merkezleri için gazla çalışan elektrik üretimine 3,4 milyar dolarlık anlaşma yaptı",
+      "ozet": [
+        "FT başlığına göre Anthropic, veri merkezlerini besleyecek gaz santrali üretimi için 3,4 milyar dolarlık anlaşma imzaladı. Makale okunamadı; taraflar ve kapasite ayrıntısı doğrulanamadı.",
+        "Haber, AI şirketlerinin elektrik tedarikini kendilerinin kurmasına yönelik eğilimin devamı. Anthropic'in resmi açıklaması görülmedi (sayfa okunamadı; akış başlığı)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/41bf5c6a-9735-4f1a-a8e3-2bcccad58ba0"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Mitsui Chemicals ve DBJ, çip malzemesi üreticisi JSR'yi 12 milyar dolara satın alıyor",
+      "ozet": [
+        "Bloomberg'e göre Japonya'nın Mitsui Chemicals'ı ve kalkınma bankası DBJ, çip üretiminin kilit malzeme tedarikçisi JSR'yi yaklaşık 12 milyar dolara devralacak.",
+        "JSR, yarı iletken üretiminde kullanılan fotorezist gibi malzemelerle biliniyor. Ayrıntılar akış başlığından alındı (sayfa okunamadı)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-09/japan-s-mitsui-chemicals-dbj-to-buy-jsr-for-12-billion"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Apple'ın Siri'yi ajan olarak geliştirmek için hızlandırdığı bildiriliyor",
+      "ozet": [
+        "Bloomberg'den Mark Gurman'a göre CEO John Ternus, Craig Federighi'ye Siri yol haritasını hızlandırması için baskı yapıyor.",
+        "Apple'dan resmi teyit yok; iddia Gurman'ın isimsiz kaynaklarına dayanıyor ve The Verge aktarımından okundu."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Bloomberg aktarımı)",
+          "url": "https://theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Yale'den Sonnenfeld: Huang'ın görevde kalma ihtimali \"yaklaşık yarı yarıya\"",
+      "ozet": [
+        "TechCrunch başlığına göre Yale'den Jeffrey Sonnenfeld Huang'ın işini kaybetme ihtimalini \"yaklaşık 50-50\" görüyor. Bu bir uzman tahmini; resmi bir karar veya teyitli bilgi değil.",
+        "Nvidia yönetim kurulu soruşturma sonucu hakkında bir açıklama yapmadı (sayfa okunamadı; akış başlığı)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/08/is-jensen-huangs-job-on-the-line-yales-jeffrey-sonnenfeld-estimates-its-about-a-50-50"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Nvidia'nın ABD'nin onay verdiği Çinli alıcı New Matrix'in ofisinin boş olduğu bildirildi.",
+      "kaynak": "The Verge, 8 Kasım"
+    },
+    {
+      "metin": "Apple'ın Siri planları Dots, Muse ve Grok ile kıyaslanıyor.",
+      "kaynak": "The Verge, 8 Kasım"
+    },
+    {
+      "metin": "WSJ, Huang'ın çocuklarının Nvidia'da çalıştığını yazdı.",
+      "kaynak": "WSJ, 9 Kasım"
+    },
+    {
+      "metin": "Rubio'nun yetkilileri Huang'ın casus bağlantısı konusunda uyardığı bildirildi.",
+      "kaynak": "NYT, 9 Kasım"
+    }
+  ]
+}

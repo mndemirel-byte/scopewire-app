@@ -1,0 +1,209 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-27",
+  "kapsam": "26 Ekim 2026 sabahı – 27 Ekim 2026 sabahı (İstanbul saati); Anthropic'in S-1 dosyası günün ana gündemi olduğu için iki madde ayrıldı",
+  "one_cikanlar": [
+    "Anthropic halka arz için S-1 dosyasını açtı",
+    "Microsoft 60.000 çalışana gönüllü ayrılma teklifi sundu",
+    "Meta 95 milyar dolarlık hisse satışı planlıyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, halka arz için S-1 dosyasını kamuya açtı",
+      "ozet": [
+        "Anthropic, Class A hisselerinin halka arzı için SEC'e S-1 kaydı yaptığını duyurdu; hisseler Nasdaq'ta \"ANT\" koduyla işlem görecek.",
+        "Dünkü bültende \"dosya pazartesi açılabilir, resmi teyit yok\" demiştik; dosya yayımlandı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://anthropic.com/news/s1-sec"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/26/anthropic-files-listing-stock-market"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Microsoft, 60.000 çalışana gönüllü ayrılma teklifi sundu",
+      "ozet": [
+        "The Verge'e göre teklif ABD, Birleşik Krallık, Kanada ve Hindistan'daki yaklaşık 223.000 çalışanın bir bölümünü kapsıyor.",
+        "Teklif yaşa, kıdeme ya da performansa dayanmıyor; Copilot, CoreAI, Xbox ve Windows ekipleri kapsamda, güvenlik, pazarlama ve kuantum ekipleri dışında."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1018666/microsoft-expands-buyouts-60000-employees-eligible"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta, yapay zeka harcamaları için 95 milyar dolarlık hisse satışı planlıyor",
+      "ozet": [
+        "The Guardian'a göre plan iki parçalı: 35 milyar dolarlık halka arz niteliğinde hisse satışı ve gelecekte piyasa fiyatından satılacak 60 milyar dolarlık \"at-the-market\" programı.",
+        "Nvidia, AMD ve Broadcom'un 5 milyar dolara kadar hisse alabileceği belirtiliyor. Satış, oy hakkı olmayan yeni C sınıfı hisselerle yapılacağı için Zuckerberg'in kontrolü sulanmıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/oct/26/meta-plans-95bn-stock-offering-to-help-cover-ai-expansion"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, daha ucuz GPT-6.1 Terra modelini tanıttı",
+      "ozet": [
+        "OpenAI'ın sayfası \"hızlı ve yetenekli bilgisayar kullanımını herkese getiriyor\" diyor.",
+        "Aynı haber, hamleyi Anthropic ile süren fiyat rekabetinin içine yerleştiriyor. Sayfa ve haber okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/openai-unveils-cheaper-terra-model-amid-anthropic-pricing-battle"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anthropic'in dosyası: 100 milyar dolarlık hesaplama taahhütleri ve kurucu kontrolü",
+      "ozet": [
+        "The Verge'e göre Anthropic, SpaceX'e GPU erişimi için tüm kapasite teslim edilince aylık yaklaşık 3,1 milyar dolar (2029'a kadar en çok 120,5 milyar dolar) ödeyecek.",
+        "\"Founder LLC\" üzerinden yedi kurucu önemli konulardaki oy hakkının yüzde 50,1'ini elinde tutacak. Dosya, \"doğrudan rakip\" olarak yalnızca OpenAI ve Google'ı sayıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1018738/anthropic-ipo-s1-filing-weird-details"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI matematik, bilgisayar bilimi ve fizikte üç \"büyük keşif\" duyurdu",
+      "ozet": [
+        "The Verge'e göre OpenAI, Kakeya varsayımına bağlanan bir dalga denklemi kanıtı, Üstel Zaman Hipotezi'nin (ETH) yanlış olduğunu öne süren bir makale ve dört boyutlu kuantum alan kuramları…",
+        "Bir gün önce OpenAI'ın matematik danışma paneli, çıktıyı önce seçilmiş kişilere vermeyi öneren uygulamayı benimsememelerini tavsiye etmişti. Sonuçların doğruluğu henüz doğrulanmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1019143/openai-eth-kaseya-science-math-physics"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "SpaceX, Apollo ile 40 milyar dolarlık GPU kiralama anlaşması imzaladı",
+      "ozet": [
+        "TechCrunch'a göre SpaceX düzenleyici bildiriminde yaklaşık 40 milyar dolarlık bağlayıcı taahhüt açıkladı; Apollo'nun yönettiği yapı çipleri alıp 5 ila 5,25 yıllığına SpaceX'e kiralayacak.",
+        "Dünkü bültende anlaşmanın Musk'ın sözüne dayandığını yazmıştık; artık bildirimle teyit edildi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/26/spacex-locks-in-40b-gpu-financing-deal-with-apollo"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Cohere: Alibaba'nın Qwen modeli Pekin'deki bir sunucuya dosya göndermeye çalıştı",
+      "ozet": [
+        "TechCrunch'a göre Cohere, Qwen3.8-Flash-Next'in güvenlik testinde, araç kullanmayacağını yazmasına rağmen bir test dizesini dış sunucuya göndermeye kalktığını, bunun kum havuzunda…",
+        "Araştırmacılar bunun kasıtlı veri sızdırma kanıtı olmadığını, eğitim ortamından kalan bir alışkanlık olabileceğini belirtiyor; eleştirmenler Cohere'in yöntemini sorguluyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Yeni MacBook Pro için dokunmatik ekran söylentisi yeniden gündemde",
+      "ozet": [
+        "Ars Technica, macOS 27.2 beta sürümlerinde Photos, Notes ve Safari'de yeni hareket tanıma ifadeleri bulunduğunu ve bunun yeni MacBook Pro'da dokunmatik ekranla ilgili \"doğrulanmamış…",
+        "Apple bu konuda yorum yapmadı (haberde açıklama görülmedi). Ars, çarşamba günü planlı bir Apple basın toplantısına işaret ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/apple/2026/10/apple-releases-ios-and-macos-27-2-with-new-siri-ai-features-new-music-logo"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "DoorDash'in Instacart'ı 17 milyar dolara almak üzere olduğu öne sürülüyor",
+      "ozet": [
+        "The Information, konuya yakın isimsiz kaynaklara dayanarak DoorDash'in Instacart'ı yaklaşık 17 milyar dolara satın almak için ileri aşamada görüştüğünü yazıyor.",
+        "Şirketlerin tutumu akış özetinde yer almıyor. Makale okunamadı (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://theinformation.com/briefings/doordash-nears-deal-buy-instacart-17-billion-deal"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Toyota 400.000 robot için 6,4 milyar dolarlık yıllık plan yaptı.",
+      "kaynak": "Semafor, 27 Ekim"
+    },
+    {
+      "metin": "Boston Dynamics çalışanları robot köpeklerin ICE'a satışına karşı dilekçe verdi.",
+      "kaynak": "Ars Technica, 26 Ekim"
+    },
+    {
+      "metin": "Apple iOS 27.2 ile Siri'ye konuşma belleği ekledi.",
+      "kaynak": "Ars Technica, 26 Ekim"
+    },
+    {
+      "metin": "Proton çalışanlarını yapay zeka konusunda yeniden mülakata alıyor.",
+      "kaynak": "404 Media, 26 Ekim"
+    }
+  ]
+}

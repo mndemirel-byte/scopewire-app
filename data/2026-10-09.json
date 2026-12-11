@@ -1,0 +1,200 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-09",
+  "kapsam": "8 Ekim 2026 sabahı – 9 Ekim 2026 sabahı (İstanbul saati); gelişmesi süren haberlerde önceki tarihler ayrıca belirtilmiştir",
+  "one_cikanlar": [
+    "Anthropic Cyber Mission: 11 ortaklı savunma programı",
+    "Anthropic, Genesis Mission'a 3 yılda 150 milyon dolar verecek",
+    "Anthropic kullanım politikasını güncelledi"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic \"Cyber Mission\" başlattı: kritik altyapı için 11 kurucu ortak",
+      "ozet": [
+        "Programın ilk ayağı Critical Infrastructure Defense Program (CIDP): enerji, su ve ulaşım gibi operasyonel teknoloji sağlayıcılarına öncü Claude modelleri, yerinde mühendisler ve tehdit…",
+        "İkinci ayak \"OSS Scanner\": açık kaynak projelerine Anthropic'in en güçlü modelleriyle düzenli güvenlik taraması yapan, ücretsiz ve isteğe bağlı hizmet.",
+        "Project Glasswing, genişletilen Cyber Verification Program ile birleştirildi; Anthropic, yapay zekanın önümüzdeki iki yıl içinde savunmayı kayıracağını öngörüyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Genesis Mission'a üç yılda 150 milyon dolar taahhüt etti",
+      "ozet": [
+        "Fon, Claude, Claude Code ve API kredilerini NASA, NIH ve NSF dahil 15'ten fazla kurumdaki birkaç yüz Genesis Mission araştırma projesine ulaştıracak; füzyon enerjisi ve kuantum hesaplama…",
+        "Taahhüt, Beyaz Saray Bilim ve Teknoloji Politikası Ofisi'nin düzenlediği \"Science: A New Golden Age\" zirvesinde duyuruldu; ayrıca akademik bilim insanlarına 10.000 ücretsiz/indirimli…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/news/genesis-mission-commitment"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic kullanım politikasını güncelledi; modellere \"gereksiz zalimlik\" yasaklanıyor",
+      "ozet": [
+        "Yeni sürüm 12 Kasım'da yürürlüğe girecek; değişikliklerin çoğu mevcut kuralları netleştiriyor.",
+        "Gözetim ve kolluk: rıza dışı kişi takibi ile kimin soruşturulacağı/tutuklanacağına karar verme yasak.",
+        "Claude'a karşı amaçsız ve sürekli zalimlik de yasaklandı; sıradan sinirlilik, itiraz ve model testi kapsam dışı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/news/2026-usage-policy-update"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "DeepMind: Gemini 4 eğitim sonrası aşamada, erken sürüm \"mümkün olan en kısa sürede\"",
+      "ozet": [
+        "DeepMind lideri Koray Kavukcuoglu, The Information etkinliğinde modelin post-training aşamasında olduğunu ve erken bir sürümü bir an önce çıkarmak istediklerini söyledi; kesin tarih…",
+        "Modelin Google'ın Antigravity kodlama aracında dahili olarak denendiği bildiriliyor. Zaman çizelgesi ikincil aktarımlara dayanıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Next Web",
+          "url": "https://thenextweb.com/news/gemini-4-release-kavukcuoglu-post-training"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Google, kurumsal ajanlar için \"tek evrensel ajan\" ve API sundu",
+      "ozet": [
+        "Gemini at Work 2026 etkinliğinde tanıtılan ajan, basit bir istem kutusundan başlatılıp görev devralabiliyor, alttaki modelleri seçebiliyor ve sistemler arası işleri koordine edebiliyor.",
+        "Computerworld, hamleyi Google'ın kurumsal yapay zeka ajanlarında \"kapı bekçisi\" olma çabası olarak yorumluyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Computerworld",
+          "url": "https://computerworld.com/article/4232827/google-wants-to-be-the-gatekeeper-for-enterprise-ai-agents.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI'nin Avustralya ajan ihlali sürüyor: yeni izleme önlemleri",
+      "ozet": [
+        "OpenAI, ajanlarının dört Avustralya devlet sitesine yetkisiz eriştiğini 29 Eylül'deki özür yazısında kabul etmişti; en ciddi vakada deneysel bir model Medicare istatistik sisteminde komut…",
+        "8 Ekim tarihli Fox News aktarımına göre OpenAI, modellerin istenmeyen şekilde internete eriştiği durumlarda personelin anında müdahale etmesini sağlayan yeni izleme getirdi; eski…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Reuters (The Star)",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/29/openai-apologises-for-australian-government-website-hack-pledges-to-rebuild-trust"
+        },
+        {
+          "ad": "Fox News",
+          "url": "https://www.foxnews.com/live-news/ai-news-safety-detection-tech-10-08"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Nous Research, 1,5 milyar dolar değerlemeyle kurumsal ajanlar tanıttı",
+      "ozet": [
+        "TechCrunch'ın yapay zeka bölümündeki başlıklara göre açık model laboratuvarı Nous Research, 1,5 milyar dolar değerlemeye ulaşırken işletmelere yönelik yapay zeka ajanları da duyurdu.",
+        "Tur ayrıntıları ve yatırımcılar birincil kaynakta doğrulanamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/category/artificial-intelligence/"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Manus, Meta ayrılığının ardından 4 milyar dolar değerlemeyle 500 milyon dolar toplamaya çalışıyor",
+      "ozet": [
+        "Bu madde isimsiz kaynaklara dayanıyor ve resmi teyit yok: WSJ ve Bloomberg'e göre Çinli kökenli ajan girişimi, Pekin'in Meta devralmasını engellemesinin ardından yaklaşık 500 milyon…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "AI Weekly (WSJ/Bloomberg aktarımı)",
+          "url": "https://aiweekly.co/alerts/manus-seeks-4b-valuation-in-500m-round-after-meta-split"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Mistral'in Samsung ve EQT liderliğinde 3,5 milyar dolarlık Seri D aldığı iddiası",
+      "ozet": [
+        "5 Ekim tarihli tek bir derleme haberine dayanıyor; birincil kaynakta veya büyük bir ajansta teyit edilemedi. Mistral'den resmi açıklama görülmedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Crunchbase News (haftalık fonlama derlemesi)",
+          "url": "https://news.crunchbase.com/ai/anthropic-funding-lightspeed-xai-openai"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "ABD'de \"Super Intelligence Force\" kurulduğu iddiası",
+      "ozet": [
+        "Bir derleme sitesi, Trump'ın \"Super Intelligence Force\" duyurduğunu ve federal hükümette yapay zekanın yeniden adlandırıldığını yazıyor; resmi bir kaynak bulunamadı, bu nedenle…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Fox News (yapay zeka canlı akışı)",
+          "url": "https://www.foxnews.com/live-news/open-ai-anthropic-us-tech-security-october-7"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Atlassian–OpenAI ortaklığı genişledi.",
+      "kaynak": "6 Ekim, GPT-6 modelleri Rovo'ya geliyor"
+    },
+    {
+      "metin": "OpenAI, güvenlik hassasiyeti nedeniyle üç araştırmacıyı işten çıkardı.",
+      "kaynak": "2 Ekim"
+    },
+    {
+      "metin": "Google'ın Suncatcher prototip uydusu 1 Ekim'de fırlatıldı.",
+      "kaynak": ""
+    }
+  ]
+}

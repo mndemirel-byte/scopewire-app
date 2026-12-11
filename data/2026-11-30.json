@@ -1,0 +1,225 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-30",
+  "kapsam": "29 Kasım 2026 ~08:00 – 30 Kasım 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli; hafta sonu ve ABD'de Şükran Günü tatilinin uzaması nedeniyle akış zayıf",
+  "one_cikanlar": [
+    "Huang bu hafta Kongre'de: 1 Aralık kapalı, 3'ü açık",
+    "Matematikçiler AI çözüm dalgasıyla boğuşuyor",
+    "Musk'ın RSA-2048 söylentisine uzmanlardan itiraz"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Jensen Huang bu hafta Kongre'de: 1 Aralık Salı üç Temsilciler Meclisi komitesine kapalı kapılar ardında",
+      "ozet": [
+        "Senato Bankacılık Komitesi'nin sayfasına göre tam komite oturumu 3 Aralık saat 10.00'da Dirksen Senato Ofis Binası 106 numaralı salonda, açık ve karma (hibrit) biçimde yapılacak ve canlı…",
+        "The Verge'e göre Temsilciler Meclisi'ndeki Demokratlar ve Senato Azınlık Lideri Chuck Schumer konuyu kapatmaya niyetli değil; Cumhuriyetçiler de Huang'ın CEO'luğa dönüşüne ve Başkan…"
+      ],
+      "neden": "Sorgunun ekseni Huang'ın Çin adına casusluk yaptığından şüphelenilen Alice Huang'la ilişkisi ve Nvidia'nın çiplerinin aracılar üzerinden Çin'e kaçırılmış olabileceği iddiaları.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "ABD Senatosu Bankacılık Komitesi (oturum sayfası)",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/29/2026/huang-to-testify-before-congress-amid-mounting-scrutiny"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Hindistan'ın Lovable ve Replit rakibi \"vibe coding\" girişimi Rocket 31 Aralık'ta kapanıyor",
+      "ozet": [
+        "TechCrunch'ın 29 Kasım tarihli haberine göre Rocket, kullanıcılarına e-postayla 31 Aralık'a kadar kod ve verilerini indirmelerini bildirdi, yeni plan satışını durdurdu; şirket sözcüsü…"
+      ],
+      "neden": "Rocket, 2021'de DhiWise adıyla kuruldu, Haziran 2025'te vibe coding platformunu betaya açtı ve Eylül 2025'te Salesforce Ventures liderliğinde, Accel ve Together Fund katılımıyla 15 milyon…",
+      "cekince": "TechCrunch'ın aktardığına göre Moneycontrol geçen hafta durum tespitinde gelir, pazarlama harcaması ve tedarikçi ödemelerinde tutarsızlıklar bulunduğunu, ARR'nin…",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Guardian: Ekim sonunda Royal Society'de aceleyle toplanan 300'ü aşkın matematikçi (700'ü çevrim içi) AI'ın matematiğe etkisini \"kataklizmik\" diye tartıştı",
+      "ozet": [
+        "Guardian'ın 29 Kasım tarihli haberine göre toplantıyı düzenleyen Oxford'lu Jon Keating, OpenAI'ın Navier-Stokes çözümünün ardından yüzlerce makaleyi internete bırakmasını \"neredeyse…",
+        "NYU'dan Nestor Guillen tehdidin AI değil AI şirketleri olduğunu, OpenAI ve Anthropic'in değerlemelerini desteklemek için \"emeğin yerini alma\" anlatısı kurduğunu söylüyor; Duminil-Copin \"bu…"
+      ],
+      "neden": "Eski Amerikan Matematik Derneği başkanı Bryna Kra, incelediği AI kanıtlarının \"zarif olmadığını, fikirleri gömdüğünü\" söyleyip asıl değerin kanıtı anlaşılır hale getirmekte olduğunu…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "China Telecom'un AI birimi, 8.192 Huawei Ascend 910C çipi ve MindSpore çerçevesiyle eğitildiğini söylediği 285 milyar parametreli (17 milyar aktif) açık ağırlıklı Xing4.1-Preview…",
+      "ozet": [
+        "Hugging Face model kartına göre model, Multi-head Latent Attention ile DeepSeek Sparse Attention'ı birleştiren seyrek uzman karışımı mimarisine sahip, yerel 1 milyon token bağlam…"
+      ],
+      "neden": "Reuters 26 Kasım'da, ABD çip kısıtlamaları ve distilasyon önlemlerinin Çinli laboratuvarların model takvimini geciktirdiğini, Z.ai'nin GLM-5.5'i kasımda çıkaramadığını yazmıştı (Reuters…",
+      "cekince": "Kıyaslama puanları şirketin kendi değerlendirmesi, üçüncü taraf ölçüm yok ve model kartı karşılaştırma puanlarının farklı kaynak ve koşum ortamlarından geldiğini not…",
+      "kaynaklar": [
+        {
+          "ad": "Hugging Face (model kartı)",
+          "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+        },
+        {
+          "ad": "MLQ.ai",
+          "url": "https://mlq.ai/news/china-telecom-open-sources-a-285b-ai-model-trained-on-8192-huawei-chips/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Microsoft araştırmacıları kodlama ajanlarının \"fazla düzenleme\" yapıp yapmadığını ölçtü",
+      "ozet": [
+        "25 Kasım'da arXiv'e yüklenen makaleye göre Aakash Goel, Benjamin Steenhoek ve Yu Hu, her yama parçasını onu yazan adıma bağlayıp geri alarak testleri yeniden çalıştıran \"Delta Residue…",
+        "Görünür testlerle budama gereksiz kodun yüzde 67'sini yakalıyor ama kesinlik yüzde 46; ajanın kendini denetlemesi daha kesin (yüzde 66) ama daha az etkili (yüzde 36)."
+      ],
+      "neden": "Ajan yamalarının insan yamalarından büyük olduğu biliniyordu ama boyut, eklemelerin gerekli olup olmadığını söylemiyordu.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "arXiv (makale)",
+          "url": "https://arxiv.org/abs/2611.34875"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "FT: NHS'in Londra veri ortaklığı OneLondon, ABD'li girişim Reflection ile hastaların kayıtlarını AI ile tarayıp klinik ilaç denemelerine aday bulma anlaşması yaptı",
+      "ozet": [
+        "FT'nin 30 Kasım sabahı yayımlanan haberinin akış özetine göre sistem hasta kayıtlarını analiz edip yeni ilaç ve tedavileri test etmeye uygun kişileri belirleyecek; amaç deneme katılımcısı…"
+      ],
+      "neden": "Birleşik Krallık'ta ticari klinik deneme katılımının son yıllarda gerilediği tartışılıyor; NHS kayıtlarının ticari bir AI şirketine açılması veri yönetişimi ve hasta onayı sorularını…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/39bb51eb-cd14-4ef4-acb8-4799319ab5a2"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Guardian analizi: Anthropic'in halka arzı yedi kurucuya kişi başı 20 milyar doların biraz üzerinde servet getirdi",
+      "ozet": [
+        "Eduardo Porter'ın 29 Kasım tarihli analizine göre Bloomberg sayımında Dario Amodei'den zengin 100'den fazla milyarder var; \"saf AI oligarklarının\" ilk kuşağı henüz zirvede değil ama…"
+      ],
+      "neden": "Analiz, Nobel ödüllü Daron Acemoğlu'nun AI'ın toplam faktör verimliliğine on yılda yüzde 1'in altında katkı öngörüsünü, Microsoft Research'ten Glen Weyl ve Chicago'dan James Evans'ın…",
+      "cekince": "Guardian'ın \"analiz\" etiketli yazısı; yorum içeriyor, yeni bir veri açıklaması yok. Anthropic hisselerine ilişkin rakam Guardian'ın ifadesi, kapanış fiyatı verilmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian (analiz)",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Musk, \"öncü bir AI laboratuvarı 2048 bitlik RSA şifrelemesini kırdı\" söylentisine X'te \"bunu birkaç kişiden duydum\" yanıtı verdi",
+      "ozet": [
+        "İddia: Digital Today'in 30 Kasım tarihli haberine göre söylenti, AI mühendisi Franz Bruckhoff'un \"öncü laboratuvarlardan birinin RSA-2048'i kırdığına ilişkin söylentiler hâlâ dolaşıyor\"…",
+        "Bağlam: 28 Kasım tarihli bültende Scott Aaronson'ın AI laboratuvarlarının şifrelemeye ilişkin \"bomba\" sonuçlar saklayabileceği iddiasını aktarmıştık; Axios 28 Kasım'da \"AI modellerinin…"
+      ],
+      "neden": null,
+      "cekince": "Tek dayanak isimsiz söylentiler ve Musk'ın ikinci el ifadesi; resmi teyit yok.",
+      "kaynaklar": [
+        {
+          "ad": "Digital Today",
+          "url": "https://www.digitaltoday.co.kr/en/view/132587/musk-rsa-2048-decryption-rumor-ai"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/29/2026/ai-math-cyber-progress-raises-encryption-fears"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "WSJ: Microsoft, LinkedIn'in bülten ve içerik üretici işini güçlendirmek için geçen yıl Substack'i satın almak üzere ön görüşmeler yaptı, Substack görüşmeleri sürdürmedi",
+      "ozet": [
+        "İddia: TechCrunch ve The Information'ın aktardığına göre WSJ'nin 28 Kasım tarihli haberinde görüşmelerin dağıldığı, Substack'in bunun yerine 2025'te topladığı 100 milyon dolarlık C…",
+        "Bağlam: WSJ'nin aktardığı Omeda verisine göre bülten açılma oranları 2025 başından bu yana yüzde 34'ten 33'e geriledi; Beehiiv'in raporu \"AI araçlarının yayıncıların içeriğini her…"
+      ],
+      "neden": null,
+      "cekince": "WSJ sayfası okunamadı, isimsiz kaynaklı; Microsoft'un yanıtı TechCrunch haberinde yok, Substack kamuya açıklama yapmadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (WSJ aktarımı)",
+          "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+        },
+        {
+          "ad": "The Information (WSJ aktarımı)",
+          "url": "https://www.theinformation.com/briefings/microsoft-considered-buying-substack"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Verge: Samsung'un One UI 9.5 betasında, çekilmiş fotoğrafın açısını sonradan değiştiren \"Recompose\" adlı üretken AI özelliğine ait kod bulundu",
+      "ozet": [
+        "İddia: Verge'ün 28 Kasım tarihli haberine göre Android Authority, Samsung Photo Editor uygulamasının beta kodunda mevcut Move aracına eklenen Recompose seçeneğine ve \"perspektifi…",
+        "Bağlam: Fotoğrafın çekim sonrası üretken AI ile yeniden kurgulanması, Google'ın Pixel'deki Reimagine gibi araçlarıyla yaygınlaşan eğilimin devamı; Android Authority'ye göre işlem bulutta…"
+      ],
+      "neden": null,
+      "cekince": "Beta koduna dayalı bulgu, Samsung'dan duyuru veya yorum yok; kodda görülen özellikler her zaman yayına çıkmıyor. Hangi cihazlarda ve ne zaman sunulacağı bilinmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "The Information'a göre AI eğitim verisi şirketi Mercor, Çinli model geliştiriciler dahil bölgedeki müşterilerini artırmak için gelecek yıl Asya'da ofis açmayı planlıyor; \"plana aşina iki kişi\".",
+      "kaynak": "The Information, 29 Kasım; okunamadı"
+    },
+    {
+      "metin": "FT'ye göre Güney Kore'nin hisse istikrar fonunu yaklaşık 15 milyar dolara çıkarmaya hazırlanması ve Cuma günü ABD hisselerindeki toparlanma AI hisselerine iyimserliği geri getirdi, Asya teknoloji hisseleri yükseldi.",
+      "kaynak": "FT, 30 Kasım; okunamadı"
+    },
+    {
+      "metin": "FT, dünkü bültende aktardığımız Japonya AI yasası taslağının arka planındaki siber saldırı dalgasını yazdı: AI destekli yüzlerce veri sızıntısı popüler uygulama ve siteleri çevrim dışı bıraktı, kişi başı oran ABD'yi geçti.",
+      "kaynak": "FT, 29 Kasım; okunamadı"
+    },
+    {
+      "metin": "Bloomberg'in özel dosyasına göre Amazon, AI çiplerini başka şirketlere satmaya hazırlanıyor ama silikonunun yeterince iyi olduğuna ikna etmesi gerekiyor.",
+      "kaynak": "Bloomberg, 29 Kasım; akış özeti"
+    },
+    {
+      "metin": "WSJ, AI ilaç keşfine milyarlar yatıran yatırımcıların \"biyolojinin daha dağınık\" olduğunu gördüğünü yazdı.",
+      "kaynak": "WSJ, 29 Kasım; okunamadı"
+    },
+    {
+      "metin": "NYT ve TechCrunch, Manhattan'lı bir hedge fon yöneticisinin flört profilini ve randevularını ChatGPT ve Claude ile yönettiğini, randevularını gizlice kaydettiğini anlattı; TechCrunch \"bunu yapmayın\" diyor.",
+      "kaynak": "NYT ve TechCrunch, 29 Kasım"
+    }
+  ]
+}

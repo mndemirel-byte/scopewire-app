@@ -1,0 +1,255 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-15",
+  "kapsam": "14 Kasım 2026 sabahı – 15 Kasım 2026 sabahı (İstanbul saati); hafta sonu olduğu için resmi duyuru azdı, gündemi Nvidia'daki yönetim krizinin ikinci günü belirledi.",
+  "one_cikanlar": [
+    "Nvidia yatırımcıları Huang'ın dönüşünü istiyor",
+    "DeepSeek V4 ve Kimi K3'te yasaklı Blackwell izi bulundu",
+    "Tesla, Cybercab'i 29.990 dolara kişisel kullanıma açtı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Altimeter ve Atreides, Nvidia kuruluna \"Huang'ın olası dönüşünü\" değerlendirmesini yazdı; \"Stand with Jensen\" mektubu 135 bin imzayı geçti",
+      "ozet": [
+        "CNBC'ye göre Altimeter Capital CEO'su Brad Gerstner ile Atreides Management'tan Gavin Baker 13 Kasım'da X'te yayımladıkları mektupta kurula \"Nvidia'nın gelecekteki liderliği konusunda…",
+        "standwithjensen.com'daki açık mektup kuruldan üç şey istiyor: bağımsız soruşturma sürerken Huang'ı CEO olarak göreve döndürmek (ya da uzaklaştırmanın şirketin çıkarına olduğunu kanıta…",
+        "TechCrunch'a göre imzacılar arasında Elon Musk, Replit CEO'su Amjad Masad, Epic Games CEO'su Tim Sweeney ve Y Combinator CEO'su Garry Tan var; Baker da 14 Kasım'da imzalamış."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Stand with Jensen (açık mektup)",
+          "url": "https://standwithjensen.com"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/14/nvidia-investors-jensen-huang-return-board-letter.html"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Kongre Huang'ı Ocak'tan önce dinlemek istiyor: Mast cuma akşamına kadar süre verdi, Warren kurulun da \"hesap vermesini\" istedi",
+      "ozet": [
+        "CNBC'ye göre Cumhuriyetçiler Ocak'ta çoğunluğu Demokratlara devretmeden önceki altı haftada Huang'ı Washington'da görmek istiyor.",
+        "Demokratlar tarafında Senatör Elizabeth Warren Huang'ın, Nvidia yöneticilerinin ve kurulun ihracat kontrolü uyumu konusunda Kongre'ye \"hâlâ cevap borçlu olduğunu\" söyledi; Warren ve Chris…",
+        "CNBC'nin ayrı haberine göre Lutnick ailesinin firması Cantor Fitzgerald'ın Nvidia hissesi 2024 sonunda 3,5 milyon adetken Eylül 2025–Mart 2026 arasında yaklaşık yüzde 49 azalıp 1,78…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/13/nvidia-jensen-huang-washington-congress.html"
+        },
+        {
+          "ad": "CNBC (Lutnick–Cantor)",
+          "url": "https://www.cnbc.com/2026/11/13/howard-lutnick-nvidia-jensen-huang-china-cantor-fitzgerald.html"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/6034dd16-8c7d-4b3e-bc4e-942a6c8529dd"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Microsoft, 70'ten fazla ülkeyi etkileyen kesintinin ardından hizmetlerin \"tamamen\" geri geldiğini açıkladı; olay sonrası rapor sözü verdi",
+      "ozet": [
+        "BBC'ye göre Microsoft 14 Kasım sabahı erken saatlerde temel sorunun giderilmesine yönelik çalışmaların tamamlandığını, Outlook, Teams ve Copilot kullanıcılarının artık etkilenmemesi…",
+        "BBC'nin aktardığı zaman çizelgesine göre Microsoft, Amerika kıtasındaki kullanıcıların Exchange Online posta kutularına erişemediğini 12 Kasım 17.54 GMT'de kabul etti, 13 Kasım 04.36'da…",
+        "Microsoft sözcüsü \"Bu olayın müşterilerimize ve iş ortaklarımıza yaşattığı aksaklıktan derin üzüntü duyuyoruz\" dedi; inceleme tamamlandığında tam olay sonrası raporu yayımlanacak."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrg51rkz09o"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Tesla, direksiyonsuz Cybercab'i \"seçili müşterilere\" 29.990 dolar artı ayda 299 dolarlık otonomi aboneliğiyle satışa açtı; araç yalnızca Robotaxi bölgelerinde çalışıyor",
+      "ozet": [
+        "Electrek'e göre Tesla'nın Robotaxi hesabı 13 Kasım'da seçili müşterileri kişisel kullanım için Cybercab satın almaya davet etti: vergiler öncesi 29.990 dolar, 1.000 dolar iade edilmeyen…",
+        "Musk 2024'teki tanıtımda \"30 bin doların altında\" Cybercab sözü vermişti; etiket fiyatı bu sözü tutuyor ama abonelik o zaman anılmamıştı.",
+        "NHTSA, Tesla'dan fren pedalı olmayan aracın bunu zorunlu kılan federal güvenlik standartlarına uyduğunu yeminli kanıtlamasını istemişti; Tesla 30 Ekim'de yanıt verip gizlilik talep etti…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Electrek",
+          "url": "https://electrek.co/2026/11/13/tesla-cybercab-personal-use-orders-299-subscription-geofence"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/tesla-announces-cybercab-personal-use"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Unemployment Labs: DeepSeek V4, Kimi K3, MiniMax M3 ve Ant'ın Ling-3.1 modellerinin ağırlıkları yasaklı Blackwell GPU'ların parmak izini taşıyor",
+      "ozet": [
+        "Eski OpenAI araştırmacısı Will DePue'nun 12 Kasım tarihli raporuna göre PyTorch, ağırlıkları Nvidia GPU'larda cuRAND'ın Philox üreteciyle başlatıyor ve her değerin düştüğü konum çipin iş…",
+        "Altı modelde Blackwell izi bulundu: DeepSeek V4-Flash (148 SM) ve V4-Pro (152), Moonshot Kimi K3 ve K3.1-Pro (152), MiniMax M3 (148), Ant Group Ling-3.1-flash (152); aynı laboratuvarların…",
+        "Rapor, yöntemin yalnızca başlangıç ağırlıklarını üreten donanımı gösterdiğini, çiplerin kime ait olduğunu ya da nerede bulunduğunu söyleyemediğini (Blackwell sistemleri Çin dışındaki veri…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Unemployment Labs",
+          "url": "https://unemploymentlabs.com/checkpoint-forensics"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "FAA, yapay zekâ destekli SMART rota önerilerini 22 bölge merkezinin tamamına yaydı; kontrolörler sendikası tasarım ve testte yer almadığını söylüyor",
+      "ozet": [
+        "Ars Technica'ya göre FAA 10 Kasım tarihli açıklamasında, Eylül'de Washington bölgesinde başlayan SMART sisteminin artık ülkedeki 22 hava trafik kontrol merkezinin tamamının hava sahasında…",
+        "FAA bilgi notuna göre bulut tabanlı SMART, hava durumu, uçuş yolları, trafik akışı ve kontrolör kadro verilerini (Flying'e göre 200'den fazla veri akışı) birleştirip çizelgeleme önerileri…",
+        "15 binden fazla üyeli Ulusal Hava Trafik Kontrolörleri Birliği (NATCA) Flying'e SMART'ın \"tasarımı, testi ya da uygulanmasında\" danışılmadığını, iş gücüne etkisi hakkında görüş…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace"
+        },
+        {
+          "ad": "Flying",
+          "url": "https://www.flyingmag.com/faa-smart-ai-now-active-at-22-artccs-nationwide/"
+        },
+        {
+          "ad": "Airways",
+          "url": "https://airwaysmag.com/new-post/faa-smart-nationwide-22-centers"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Asya hükümetleri Huang'ın ayrılığına tepki verdi: Güney Kore 260 bin GPU taahhüdünün teyit edildiğini açıkladı, Singapur Megaspeed soruşturmasının sürdüğünü söyledi",
+      "ozet": [
+        "TechCrunch'a göre Güney Kore Bilim Bakanlığı Nvidia'nın ülkeye 260 bin ileri GPU sağlama planını ve ortak yapay zeka projelerini yeniden teyit ettiğini açıkladı; hükümetin yapay zeka…",
+        "Çin Dışişleri Bakanlığı 10 Kasım'da casusluk iddialarını \"dayanaksız ve Pekin'e karalama\" diye reddetmişti; cuma günü sözcü küresel tedarik zincirlerini bozan ihracat kontrollerine…",
+        "Singapur polisi TechCrunch'a göre Haziran 2025'te sunucu alımlarına ilişkin olası yanlış beyan soruşturmasında Alice Huang'ın pasaportuna el koymuş, Şubat 2026'da yanlış beyan suçu için…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Avustralya'da Liberal senatör McLachlan, yapay zeka için telif hakkı gevşetilmesine karşı çıktı: \"Sanat küresel şirket kârının sunağında kurban edilmemeli\"",
+      "ozet": [
+        "Guardian'a göre Güney Avustralyalı Liberal senatör Andrew McLachlan, İşçi Partisi hükümeti yılsonuna kadar açıklanması beklenen yapay zeka paketinde telif değişikliklerini düşünürken…",
+        "Haberin önemi, iki büyük partinin yapay zekada büyük ölçüde uzlaşmasına koalisyon içinden gelen ilk belirgin itiraz olması; Guardian'a göre Senatör David Pocock partilerin \"danışıklı…",
+        "Koalisyondan Ross Cadell ve Michaelia Cash da plak sektörü birliği Aria'nın edinim kaygısını destekliyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/15/art-over-profit-ai-policy-debate-andrew-mclachlan"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT: Fermi America'nın 600 MW'lık \"yatırım notlu hiper ölçekli\" müşterisi Amazon; Fermi adı doğrulamadı, hisse yüzde 20'den fazla yükseldi",
+      "ozet": [
+        "Financial Times 13 Kasım'da Rick Perry destekli Fermi America'nın Texas'taki Project Matador kampüsü için 12 Kasım'da duyurduğu 600 MW'lık güç anlaşmasının karşı tarafının Amazon olduğunu…",
+        "İddia önemli çünkü Amazon Aralık 2025'te aynı projeden çekilmiş, hisse yüzde 35 düşmüş, CEO Toby Neugebauer Nisan'da görevden alınmış ve TensorWave ile Ağustos'ta imzalanan 222 MW'lık kira…",
+        "Fermi müşterinin Amazon olduğunu kamuoyuna doğrulamadı, Amazon'dan açıklama görülmedi; FT'nin kaynağının niteliği bilinmiyor. Resmi teyit yok."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/692fbfe8-da52-42c0-b436-9c4aff21fbdb"
+        },
+        {
+          "ad": "Crypto Briefing (FT aktarımı)",
+          "url": "https://cryptobriefing.com/amazon-fermi-600-mw-project-matador/"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Semafor: Nvidia hukuk müşaviri Teter, H200 lisanslarının \"hızlı gitmesi\" için Trump'ın adını kullandı; Nvidia yorum yapmadı, BIS \"tamamen rutin\" dedi",
+      "ozet": [
+        "Semafor'un mevcut ve eski yetkililere dayandırdığı haberine göre Teter Ocak'ta bir düzineden fazla yetkilinin katıldığı aramada Trump'ın H200 ihracat lisanslarının \"hızlı gitmesini\"…",
+        "Eski bir kongre çalışanı Nvidia'nın konum doğrulama özelliğinin \"teknik olarak mümkün olmadığı\" savını \"büyük ölçüde gaslighting\" diye tanımladı; Reuters Aralık 2025'te şirketin bu…",
+        "Nvidia iddialar ve konum doğrulama teknolojisi hakkında yorum yapmadı; Beyaz Saray yanıt vermedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/13/2026/how-nvidias-jensen-huang-and-trump-jumped-the-guardrails"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "TechCrunch'a konuşan yatırımcılara göre Nvidia'nın girişim yatırımları (PitchBook'a göre bu yıl 105 tur; Reflection AI'a 800 milyon, Crusoe'nun 1,4 milyar dolarlık E serisi) Huang sonrası daralabilir, geçici CEO Kress \"çok daha…",
+      "kaynak": "TechCrunch, 13 Kasım"
+    },
+    {
+      "metin": "Nvidia'nın dört yıllık güvenlik şefi David Reber Ağustos'ta sağlık gerekçesiyle ayrılmıştı; halefi Saša Zdjelar ve Nvidia güvenlik ekibinin ne bildiğine ilişkin sorulara yanıt vermedi.",
+      "kaynak": "TechCrunch, 14 Kasım"
+    },
+    {
+      "metin": "Eski OpenAI kurul üyesi Helen Toner Decoder'da güvenlik planının \"tek bir kişinin güvenilirliğine\" dayanmasının felaket olacağını söyledi; söyleşi Nvidia soruşturması öncesinde kaydedildi.",
+      "kaynak": "The Verge, 14 Kasım"
+    },
+    {
+      "metin": "Wired, tam otomatik fidye yazılımı henüz yokken deneyimsiz saldırganların yapay zeka araçlarıyla hasar verdiğini yazdı.",
+      "kaynak": "yalnızca başlık/özet; Wired, 14 Kasım"
+    },
+    {
+      "metin": "NVIDIA ekibi Isaac Sim 6.2 ve SimReady varlıklarıyla, GPT-6 Sol destekli ajanla robot kol al-yerleştir simülasyonu kuran bir öğretici yayımladı.",
+      "kaynak": "Hugging Face, 13 Kasım"
+    },
+    {
+      "metin": "FT'ye göre Hindistan \"dijital sömürge\" olmamak için hükümet destekli Sarvam'a güveniyor.",
+      "kaynak": "yalnızca başlık/özet; FT, 14 Kasım"
+    }
+  ]
+}

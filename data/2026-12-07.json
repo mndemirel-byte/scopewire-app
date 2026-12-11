@@ -1,0 +1,243 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-07",
+  "kapsam": "5 Aralık 2026 ~20:40 – 7 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "İngiltere frontier AI için yeni yasayı reddetti",
+    "ABD Başsavcısı: Nvidia'nın suç işlediğine kanıt yok",
+    "Vibe-coding girişimi Anything kapanıyor"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "İngiltere İş ve Ticaret Bakanı Jonathan Reynolds, frontier AI modellerini düzenleyecek yeni bir yasa çağrılarını reddetti",
+      "ozet": [
+        "Reynolds, böyle bir yasanın yurt dışındaki en ileri modellere İngiltere'nin erişimini riske atacağını savundu.",
+        "Ona göre modellerin piyasaya çıkmadan önce zorunlu bağımsız testten geçmesi de sonuç vermezdi.",
+        "Seçim bölgesindeki bir veri merkezine olumlu baktığını ekledi."
+      ],
+      "neden": "Açıklama, MI6 uyarısı ve AI güvenliğine ilişkin bir haftalık tartışmanın ardından geldi.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "ABD Başsavcısı Todd Blanche, Nvidia'nın ya da CEO Jensen Huang'ın suç işlediğine dair kanıt olmadığını söyledi",
+      "ozet": [
+        "Blanche, Nvidia'nın ceza hukukunu ihlal ettiğine dair kanıt bulunmadığını belirtti.",
+        "Huang'ın Kongre ifadelerinde ihlal görmediğini söyledi.",
+        "Adalet Bakanlığı, sunucuların Çin'e nasıl ulaştığına dair birden fazla soruşturma yürütüyor."
+      ],
+      "neden": "Açıklama, Kongre komite başkanlarının Huang'ı suçlamasının ardından geldi.",
+      "cekince": "Blanche daha önce Trump'ın savunma avukatlığını yapmıştı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Vibe-coding girişimi Anything, AI uygulama oluşturucusunu kapatıyor; editör 11 Aralık'ta, barındırma 4 Ocak'ta kapanacak",
+      "ozet": [
+        "Yeni kayıtlar kapatıldı; projeler 4 Mart'a kadar dışa aktarılmazsa silinecek.",
+        "Şirket, kullanıcılara projelerini rakip Replit'e taşımalarını öneriyor.",
+        "Anything geçen yıl 100 milyon dolar değerlemeyle 11 milyon dolar yatırım almıştı."
+      ],
+      "neden": "100 milyon dolar değerlemeye ulaşmış bir girişimin kapanışı finansman baskısını gösteriyor.",
+      "cekince": "Şirketin yeni yönü ve kararda finansmanın rolü açıklanmadı.",
+      "kaynaklar": [
+        {
+          "ad": "Anything",
+          "url": "https://www.anything.com/docs"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Japon bellek çipi üreticisi Kioxia, 2,2 trilyon yene kadar hisse geri alımı ve ABD'de ADS ile borsaya açılma hazırlığını duyurdu",
+      "ozet": [
+        "Kioxia, 21 Aralık 2026 ile 31 Mart 2027 arasında en fazla 400 milyon hisse geri alacak.",
+        "Aynı gün ABD'de ADS kotasyonu için SEC'e gizli F-1 taslağı sundu.",
+        "Bloomberg'e göre hisseler pazartesi sabahı yüzde 12'ye kadar yükseldi."
+      ],
+      "neden": "Geri alım ve ABD listelemesi, şirketin sermaye stratejisinde önemli bir adım.",
+      "cekince": "Zamanlama, büyüklük ve fiyat belirlenmedi; hisse hareketi akış özetine dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Kioxia (geri alım)",
+          "url": "https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf"
+        },
+        {
+          "ad": "Kioxia (F-1)",
+          "url": "https://ssl4.eir-parts.net/doc/285A/tdnet/2926374/00.pdf"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/kioxia-shares-poised-to-advance-after-14-billion-buyback-plans"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Etsy'nin satıcı içeriklerini AI eğitiminde kullanmaya izin veren yeni koşulları nedeniyle bazı sanatçılar Noel dönemine rağmen mağazalarını kapatıyor",
+      "ozet": [
+        "16 Aralık'ta yürürlüğe girecek koşullar, satıcı içeriğini AI geliştirmesi için lisanslıyor.",
+        "Bazı satıcılar en yoğun satış döneminde mağazalarını kapattı.",
+        "Etsy, içeriğin yaratıcılığın yerini alacak modellerde kullanılmayacağını söylüyor."
+      ],
+      "neden": "Değişiklik, satıcıların platformdan ayrılmasının en zor olduğu dönemde geldi.",
+      "cekince": "Etsy'nin güvencesi şirketin kendi açıklaması.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Bloomberg: SoftBank'ın kredi riski göstergesi, OpenAI'ın gelir büyümesindeki yavaşlama kaygısıyla 2009'dan bu yana en yüksek düzeye çıktı",
+      "ozet": [
+        "Yatırımcılar, SoftBank'ın özellikle OpenAI'a yaptığı yatırımların getirisini sorguluyor.",
+        "OpenAI'ın gelir hedeflerinin gerisinde kaldığı haberi önceki gün teknoloji hisselerinde satışa yol açmıştı.",
+        "FT'ye göre OpenAI 20 milyar dolarlık bir yatırım turunu kapatmakta zorlanıyor."
+      ],
+      "neden": "SoftBank'ın OpenAI'a yaptığı büyük yatırımların geri dönüşü sorgulanıyor.",
+      "cekince": "Bilgiler akış özetlerine ve diğer yayıncıların aktarımına dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes"
+        },
+        {
+          "ad": "Semafor (FT aktarımı)",
+          "url": "https://www.semafor.com/article/12/06/2026/meta-looks-to-deepen-ai-hardware-push"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Semafor: Meta, Muse AI ajanı etrafında akıllı telefona benzer bir cihaz geliştirmeyi değerlendiriyor",
+      "ozet": [
+        "Meta'nın CTO'su, Muse ajanını merkeze alan bir cihaz ekosistemi öngördüklerini söyledi.",
+        "OpenAI'ın Jony Ive ile bir ev hoparlörü geliştirdiği bildiriliyor.",
+        "AI şirketleri iPhone'u ana arayüz olmaktan çıkarmaya çalışıyor."
+      ],
+      "neden": "Frontier AI şirketleri, modellerle etkileşim için yeni donanım arayüzleri arıyor.",
+      "cekince": "Meta bu cihazı yalnızca değerlendiriyor.",
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/06/2026/meta-looks-to-deepen-ai-hardware-push"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "İngiltere'de Amazon'un kullanacağı Bedfordshire veri merkezine karbon emisyonları gerekçesiyle hukuki itiraz hazırlanıyor",
+      "ozet": [
+        "Foxglove, izinde çevresel etki değerlendirmesi yapılmadığını savunarak yargısal denetim istiyor.",
+        "Foxglove'a göre tesis yılda 117 bin tona kadar CO2 salabilir.",
+        "Central Bedfordshire Belediyesi kararını savunacağını söyledi."
+      ],
+      "neden": "Yerel itirazlar, hükümetin veri merkezi yatırımlarını destekleyen tutumuyla çatışıyor.",
+      "cekince": "Dava henüz açılmadı; itiraz hazırlık aşamasında.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Reuters: NSA, AI şirketlerinin kriptografi araştırmalarına geniş kısıtlamalar getirmeyi değerlendiriyor; haber isimsiz kaynaklara dayanıyor",
+      "ozet": [
+        "Olası kurallar, hassas kriptografi üzerinde çalışan AI çalışanlarına hükümet şartı getirebilir.",
+        "Axios, en az üç şirketin NSA ve CAISI'yi konudan haberdar ettiğini yazdı.",
+        "WSJ, iki şirketin araştırmaya erişimi kısıtladığını bildirdi."
+      ],
+      "neden": null,
+      "cekince": "Resmi teyit yok; Reuters ve Axios metinleri okunamadı, yalnızca akış özetleri kullanıldı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information (Reuters aktarımı)",
+          "url": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says"
+        },
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg'den Mark Gurman: Apple, AI ajanları için bir App Store kurmayı konuşuyor; Apple'ın resmi açıklaması yok",
+      "ozet": [
+        "Gurman'a göre Apple, Siri'ye bağlanabilen AI ajanlarını uygulamalarla birlikte paketlemeyi düşünüyor.",
+        "Gurman bu yaklaşımı eski usul yazılım anlayışı olarak niteledi.",
+        "Yeni HomeView ekranının uygulama ızgarası etrafında kurulduğunu örnek gösterdi."
+      ],
+      "neden": null,
+      "cekince": "Gurman kaynağını belirtmiyor; Apple'dan resmi açıklama yok.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Bloomberg aktarımı)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Tidal, tamamen AI ile üretildiğini tespit ettiği yaklaşık 29 milyon şarkıyı 9 Aralık'tan itibaren kaldırmaya başlıyor.",
+      "kaynak": "Wired, 6 Aralık"
+    },
+    {
+      "metin": "AI detektörü Pangram'ın CEO'su Max Spero, aracın yanılmaz olmadığını söyledi.",
+      "kaynak": "TechCrunch, 6 Aralık"
+    },
+    {
+      "metin": "Neocloud şirketlerinin 2030'a kadarki harcamalarının öngörünün yaklaşık yüzde 40 altında kalması bekleniyor.",
+      "kaynak": "Bloomberg, 7 Aralık"
+    },
+    {
+      "metin": "Bloomberg Intelligence, çip kısıtlamaları nedeniyle Çinli AI şirketleriyle ABD arasındaki farkın 2027'de açılacağını öngördü.",
+      "kaynak": "Bloomberg, 6 Aralık"
+    },
+    {
+      "metin": "Çinli AI çip üreticisi Moore Threads'in hisseleri büyük bir ürün teslimatı duyurusuyla yükseldi.",
+      "kaynak": "Bloomberg, 7 Aralık"
+    }
+  ]
+}

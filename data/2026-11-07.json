@@ -1,0 +1,205 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-07",
+  "kapsam": "6 Kasım 2026 sabahı – 7 Kasım 2026 sabahı (İstanbul saati); gelişmesi süren bir haber için 5 Kasım akşamından bir madde",
+  "one_cikanlar": [
+    "OpenAI 1,25 trilyon dolar değerlemeye ulaştı",
+    "Anthropic halka arzında değerleme beklentisi düşüyor",
+    "Microsoft, Oracle'dan bulut kiralamayı bitiriyor"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "OpenAI, 1,25 trilyon dolar değerlemeyle 11 milyar dolarlık yatırım turunu kapattı",
+      "ozet": [
+        "Bloomberg'e göre OpenAI yeni turun ilk bölümünde yaklaşık 11 milyar dolar topladı ve değerlemesi 1,25 trilyon dolara ulaştı.",
+        "OpenAI'ın tutarı 20 milyar dolara çıkarmak için yatırımcı aradığı, başlangıçta 1,4 trilyon dolar değerlemeyle 30 milyara kadar hedeflediği aktarılıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Bloomberg aktarımı)",
+          "url": "https://theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "NVIDIA, ajan iş yükleri için tasarlanan Vera CPU'nun sonuçlarını açıkladı",
+      "ozet": [
+        "NVIDIA'ya göre Vera, 100 MW'lık bir veri merkezinde en hızlı x86 işlemciye kıyasla watt başına 1,6 kat fazla ajan çalıştırıyor; en verimli x86 işlemciye göre ajan hızı 2 kat yüksek.",
+        "Ortak sonuçları da şirket paylaştı: Perplexity ajan tabanlı kodlamada 1,5 kat hız, Daytona 1.000 ajan sandbox'ını 10,8 saniyede (x86'da 88,4 saniye) ayağa kaldırma, Modal çekirdek başına 2…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "NVIDIA, Cosmos 3 ailesine dört açık ağırlıklı dünya simülasyonu modeli ekledi",
+      "ozet": [
+        "Modeller Cosmos 3 Nano'dan türetildi, 16 milyar eğitilebilir parametreye sahip ve OpenMDW 1.1 lisansıyla ticari ve ticari olmayan kullanıma açık.",
+        "Sürüş tarafında Transfer-Auto 11 kameraya kadar eşzamanlı video ve LiDAR üretiyor; Sim-Auto onun akış veren, damıtılmış sürümü."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Hugging Face (NVIDIA blogu)",
+          "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Amazon, Alexa for Shopping'e SMS ile sipariş özelliği getiriyor",
+      "ozet": [
+        "The Verge'e göre kullanıcılar aranan ürünü yazıyor veya fotoğrafını gönderiyor; Alexa for Shopping Amazon ilanlarında arıyor, öneriyi mesajla bildiriyor ve kullanıcı adına sipariş veriyor.",
+        "Özellik ABD'de küçük bir müşteri grubuna bugün açılıyor, \"önümüzdeki haftalarda milyonlarca müşteriye\" yayılacak."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1028587/amazon-alexa-shopping-ai-text-orders"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta, yapay zeka eğitimi için ticari şartlar güncellemesini askıya aldı",
+      "ozet": [
+        "Meta sözcüsü Reuters'a \"değişiklikleri durduruyoruz, mevcut şartlar geçerli\" dedi.",
+        "Ars Technica'ya göre Brezilya ve Norveç mahkemeleri şartlara ön tedbir verdi, İngiltere'nin CMA'sı soruşturma açtı, Senatörler Schiff ve Blackburn Zuckerberg'e geri çekme çağrısı yaptı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Microsoft, Oracle'dan yapay zeka bulut kapasitesi kiralama anlaşmasını sonlandırıyor",
+      "ozet": [
+        "Bloomberg ve The Information'ın başlıklarına göre Microsoft, Oracle'dan yapay zeka işlem gücü kiralama düzenlemesini sonlandırıyor; bu, milyarlarca dolarlık bulut taahhüdünün daha geniş…",
+        "CNBC başlığında Microsoft'un iş ortağı \"neocloud\" sayısını azaltıp kilit tedarikçileri seçeceği ve kendi veri merkezlerine odaklanacağı yazıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-06/microsoft-is-winding-down-oracle-deal-to-rent-ai-cloud-capacity"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Yatırımcılar Anthropic'in 1,5 trilyon dolarlık halka arz değerlemesine şüpheyle bakıyor",
+      "ozet": [
+        "WSJ başlığına göre büyük yatırımcılar 1,5 trilyon dolara ulaşılabileceğinden kuşkulu; Bloomberg başlığı değerlemenin 1,2 trilyon dolara kadar inebileceğini, CNBC ise yatırımcıların 1,5…",
+        "WSJ özeti, bazı yatırımcıların ekim ayı finansal sonuçlarının piyasadaki düşüşün etkisini hafifletebileceğini düşündüğünü aktarıyor (sayfalar okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b?mod=rss_Technology"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Ramp verisi: yapay zeka harcaması ağustos-eylülde durağanlaştı",
+      "ozet": [
+        "TechCrunch'a göre Ramp'in verisinde token harcaması ağustos ve eylülde toplam yalnızca yüzde 1,5 arttı; temmuzda aylık artış yüzde 42'ydi.",
+        "Ramp ekonomisti Ara Kharazian nedeni talep düşüşü değil, OpenAI ve Anthropic fiyat indirimleri ve rekabet olarak gösteriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/06/ramp-data-shows-ai-spending-stalling-just-as-anthropic-nears-its-ipo"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Palo Alto Networks'ün Clutch'ı 500 milyon dolara almak için görüştüğü bildiriliyor",
+      "ozet": [
+        "TechCrunch, isimsiz bir kaynağa dayanarak Palo Alto Networks'ün yapay zeka ajanlarının sistem erişimini güvenceye alan Clutch Security'yi nakit 500 milyon dolar ve hedefe bağlı ek…",
+        "Resmi teyit yok; iki şirket de yorum talebine yanıt vermedi. Aktarılan rakamlara göre Clutch yıllık yinelenen gelirinin yaklaşık 50 katıyla değerlenecek."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Groq'un değerlemesini üç ayda ikiye katlamayı hedeflediği öne sürülüyor",
+      "ozet": [
+        "Bloomberg başlığı, \"neocloud\" olarak nitelenen Groq'un üst düzey bir yöneticisinin değerlemeyi yaklaşık üç ayda 8 milyar dolara, yani ikiye katlamaya çalıştığını ve rakipleri eleştirdiğini…",
+        "Resmi teyit yok; iddia Bloomberg'in özetine dayanıyor, şirketin tutumu görünmüyor (sayfa okunamadı; akış özeti)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-06/neocloud-groq-aims-to-double-value-to-8-billion-amid-ai-selloff"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "NYT'ye göre Çin istihbaratı Megaspeed yöneticisi Alice Huang'ı Jensen Huang'ı izlemek için devşirdi; üç Meclis komitesi Huang'dan kapalı oturum istedi.",
+      "kaynak": "The Verge, 6 Kasım"
+    },
+    {
+      "metin": "Amsterdam'da Microsoft'un veri merkezi şantiyesine yaklaşık 100 protestocu girdi.",
+      "kaynak": "The Verge, 6 Kasım"
+    },
+    {
+      "metin": "Meta, Muse için \"Spaces\" özelliğini başlattı.",
+      "kaynak": "TechCrunch, 6 Kasım"
+    },
+    {
+      "metin": "Google, Crusoe'nun Wyoming veri merkezi projesini devraldı.",
+      "kaynak": "Bloomberg, 7 Kasım"
+    },
+    {
+      "metin": "S&P 500 nisan 2025'ten bu yana en büyük haftalık düşüşünü yaşadı.",
+      "kaynak": "Bloomberg, 6 Kasım"
+    }
+  ]
+}

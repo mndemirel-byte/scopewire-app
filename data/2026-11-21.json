@@ -1,0 +1,267 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-21",
+  "kapsam": "20 Kasım 2026 sabahı – 21 Kasım 2026 sabahı (İstanbul saati); cuma gündemini Anthropic'li matematikçi Levent Alpöge'nin Claude ile Riemann Hipotezi'ni kanıtladığı iddiası, Nasdaq'ı 2026 kazançlarını silen teknoloji…",
+  "one_cikanlar": [
+    "Anthropic çalışanı Claude ile Riemann'ı çözdüğünü öne sürdü",
+    "Nasdaq yüzde 5,3 düştü, Anthropic 88 dolara geriledi",
+    "Trump yurt dışı veri merkezlerine ağır vergi tehdidi"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic'te çalışan matematikçi Levent Alpöge, Claude ile Riemann Hipotezi'ni kanıtladığını iddia etti: kanıt yalnızca Lean biçiminde ve 250 bin sayfayı aşıyor",
+      "ozet": [
+        "Alpöge, 20 Kasım'da sitesinde yayımladığı dört sayfalık notta \"Claude ile çalışarak Riemann Hipotezi'nin bir kanıtını bulduğuma inanıyorum\" yazdı; yönteme göre kanıt Genelleştirilmiş…",
+        "İkinci iddia ve çekince: Aynı gün Stanford'dan Ravi Vakil, blogunda Alessandro Masullo'nun GRH için \"tamamen insan yapımı, AI'sız\" kanıt taslağını \"aceleyle\" yayımladı; Brian Conrad'ın…"
+      ],
+      "neden": "1859'dan kalan Riemann Hipotezi, Clay Enstitüsü'nün 1 milyon dolar ödüllü yedi Milenyum Probleminden en ünlüsü; The Verge'e göre bugüne kadar yalnızca Poincaré sanısı resmen çözüldü…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Levent Alpöge (açıklama metni, PDF)",
+          "url": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "ad": "Terence Tao (blog)",
+          "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
+        },
+        {
+          "ad": "Ravi Vakil (blog)",
+          "url": "https://math216.wordpress.com/"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Teknoloji satışı derinleşti: Nasdaq cuma yüzde 5,3 düşerek 2026 kazançlarını sildi, S&P 500 ve Dow düzeltme bölgesine girdi",
+      "ozet": [
+        "BBC'ye göre 20 Kasım'da S&P 500 yüzde 3,7, Dow yüzde 1,9, Nasdaq yüzde 5,3 düştü; S&P ve Dow son zirveden yüzde 10'dan fazla aşağıda, yani düzeltme bölgesinde kapattı.",
+        "Kapanış belgesi: Anthropic 20 Kasım'da halka arzın kapandığını duyurdu: 83 dolardan 1,127 milyar Class A hisse satıldı; aracı kurumlar 147 milyon hisselik ek satış (greenshoe) hakkını…"
+      ],
+      "neden": "Dünkü bültende halka arzın \"AI işlemini canlandırmadığını\" yazmıştık; bugün tablo daha sert.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic (halka arz kapanış duyurusu)",
+          "url": "https://anthropic.com/news/ipo-close"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/c6808ym10vzgo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Trump, ABD şirketlerinin yurt dışında veri merkezi kurmasını yasaklamakla ve \"muazzam bir vergi\" koymakla tehdit etti: \"Çin hepsini alır\"",
+      "ozet": [
+        "Trump 20 Kasım'da, Xi ve Putin'le zirvesinin ardından Beyaz Saray'da düzenlediği basın toplantısında \"Şirketlerimizin ülkemiz dışında veri merkezi kurmasına izin vermeyeceğiz… Bunu…"
+      ],
+      "neden": "The Verge'e göre ABD'de eyaletler ve kentler veri merkezi başvurularına moratoryum ve kısıtlama getiriyor (Loudoun County aynı hafta yeni başvuruları durdurdu); veri merkezleri 3 Kasım ara…",
+      "cekince": "Yasal dayanak, oran, kapsam ve takvim yok; BBC politikanın nasıl uygulanacağının belirsiz olduğunu yazıyor. Meta ve Google'dan yorum alınamadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/policy/1038892/trump-foreign-data-centers-tax"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cmde1lw9y54ko"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI, \"düşmanca distilasyon\"a karşı savunmasını açıkladı: GPT-6.2 Astra'da akıl yürütme sızdırma saldırılarının başarı oranı yüzde 54'ten yüzde 0,2'ye düştü",
+      "ozet": [
+        "OpenAI 20 Kasım'da yayımladığı yazıda, bir aktörün sınır modelinin çıktılarıyla izinsiz ikinci bir model eğitmesini \"düşmanca distilasyon\" olarak tanımlıyor ve özellikle korunan akıl…",
+        "Ağ geçidi kuralı: OpenAI'ın 21 Ekim'de güncellediği kullanım politikaları 20 Kasım'da yürürlüğe girdi: üçüncü taraflara OpenAI modellerine doğrudan erişim sağlayan servisler (model…"
+      ],
+      "neden": "OpenAI yıl içinde \"çok sayıda izinsiz kampanya\" gördüğünü, haftalık yaptırımların \"binlerce ila on binlerce hesap\" arasında değiştiğini ve yaz boyunca arttığını yazıyor; şubatta Kongre'ye…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI (distilasyon yazısı)",
+          "url": "https://openai.com/index/combatting-adversarial-distillation"
+        },
+        {
+          "ad": "OpenAI (kullanım politikaları)",
+          "url": "https://openai.com/policies/usage-policies"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/20/2026/openai-tightens-grip-on-model-resellers"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Signal, Siri AI ve Gemini'nin uygulama ekranını okumasını engelliyor",
+      "ozet": [
+        "Signal Başkanı Meredith Whittaker'ın 20 Kasım tarihli yazısına göre işletim sistemlerine gömülen ajanlar (Google'ın Gemini Intelligence'ı, Apple'ın Siri AI \"Onscreen Awareness\" özelliği)…"
+      ],
+      "neden": "Signal, Apple, Google ve Microsoft'tan iki şey istiyor: uygulamaların ekran okuma, dosya sistemi, bildirim ve API erişimi dahil AI veri işlemesinden çekilmesini sağlayan, temel işlevi…",
+      "cekince": "Signal önlemin \"eksik\" olduğunu kabul ediyor; ajanlar cihazdaki dosyalar gibi başka yollardan veriye ulaşabilir. macOS'ta ekran görüntüsü güvenilir biçimde…",
+      "kaynaklar": [
+        {
+          "ad": "Signal (blog yazısı)",
+          "url": "https://signal.org/blog/protecting-your-privacy/"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "METR'in Q4 raporu: sınır modellerinin \"zaman ufku\" 40 saate ulaştı ve her 3,6 ayda ikiye katlanıyor",
+      "ozet": [
+        "METR'in 20 Kasım'da yayımladığı rapora göre GPT-6 Astra ve Opus 5.5'e kadar 15 kamuya açık model birleşik TH1.1 + TH2 görev kümesinde değerlendirildi: yüzde 50 başarıyla tamamlanan görev…"
+      ],
+      "neden": "Rapor, \"mevcut kamuya açık kanıtların önümüzdeki birkaç yılda hızlı AI Ar-Ge ivmesini dışlamaya yetmediğini\" ve eskiden riskleri \"genel yetersizlik\" üzerinden sınırlayan yöntemlerin artık…",
+      "cekince": "Doğrulaması pahalı görevlerde zaman ufku yaklaşık 2,9 kat düşük; model yargıçlar benzer güçteki modellerin işini insana göre cömert puanladı.",
+      "kaynaklar": [
+        {
+          "ad": "METR (Q4 2026 yetenek raporu)",
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+        },
+        {
+          "ad": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Dragos araştırmacısı HD Moore, AI tedarik zincirine 2 milyon \"kanarya\" sır ekti",
+      "ozet": [
+        "Dragos'un araştırma şefi HD Moore'un 19 Kasım tarihli yazısına göre temmuz–kasım 2026 arasında yaklaşık 2 milyon prompt gönderildi; her birine yalnızca o isteğe özgü AWS anahtarı, DNS adı…",
+        "Çekince ve öneriler: Yazı ihlale uğrayan sağlayıcıları ve Çinli laboratuvarı adlandırmıyor; bir sağlayıcı ön bildirim yayımladı, yaklaşık bir düzine sağlayıcıyla çalışılıyor."
+      ],
+      "neden": "Prompt'lar aktarımda şifreli olsa da her durakta (yönlendirici, model havuzu, barındırma) düz metne çevriliyor ve kaydedilebiliyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Dragos (araştırma yazısı)",
+          "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Meta, 2030 net sıfır hedefinin takvimini \"yeniden değerlendiriyor\"",
+      "ozet": [
+        "Meta'nın 19 Kasım'da yayımladığı raporun girişinde veri merkezlerinden sorumlu başkan yardımcısı Rachel Peterson ve net sıfır başkanı Blair Swedeen \"Uzun vadeli hedeflerimiz değişmedi ama…"
+      ],
+      "neden": "Ars Technica'ya göre Amazon, Google ve Microsoft şimdilik asıl hedeflerine bağlı kaldı; Meta'nın yüzde 39'luk yıllık artışı dört büyük ABD teknoloji şirketi arasında en yükseği (Microsoft…",
+      "cekince": "Rapor yeni bir hedef tarih vermiyor; \"yol evrilebilir ama hedefler değişmedi\" diyor.",
+      "kaynaklar": [
+        {
+          "ad": "Meta (2026 Sürdürülebilirlik Raporu, PDF)",
+          "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Wired: Nvidia kurulunu harekete geçiren \"casusluk\" değil Huang'ın \"yalan söylemesi\" oldu; Reuters'a göre SEC şirketin muhasebe uygulamalarını inceliyor",
+      "ozet": [
+        "İddia: Wired, kurul tartışmalarına yakın iki isimsiz kaynağa dayanarak Jensen Huang'ın görevden ayrılmasında asıl etkenin \"ekim 2025'ten bugüne uzanan\" bir \"açık sözlülük eksikliği\"…",
+        "Kaynağın niteliği ve şirketin tutumu: Wired'ın haberi isimsiz kaynaklara dayanıyor; Jones yanıt vermedi, Nvidia sözcüsü John Rizzo yorum yapmadı, Huang'ın temsilcisi yalnızca \"gönüllü…",
+        "Bağlam: Wired'a göre Trump cuma \"Bazı kötü kararlar verdi ama parlak bir insan… Jensen'ın büyük bir özür dilemesini isterim\" dedi; Semafor kurulda küçük bir grubun Huang'ı geri getirmek…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://wired.com/story/jensen-huangs-lying-alarmed-nvidia-board-ahead-of-his-resignation"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/c6808ym10vzgo"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/9b28ed72-aac4-4291-9734-bf60b66645ab"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Kodlama ajanı Devin'in geliştiricisi Cognition, 75 milyar dolar değerlemeyle yeni tur için görüşüyor; eylülde 48 milyar dolardı; resmi teyit yok, şirket yorum yapmadı",
+      "ozet": [
+        "İddia: Bloomberg 20 Kasım'da Cognition'ın yeni finansman turunda 75 milyar dolar değerleme için görüşmelerde olduğunu yazdı (makale metni okunamadı; yalnızca başlık).",
+        "Kaynağın niteliği ve şirketin tutumu: Haber isimsiz kaynaklara dayanıyor; Cognition'dan açıklama görülmedi, tur kapanmadı ve değerleme değişebilir.",
+        "Bağlam: Gerçekleşirse değerleme iki ayda yüzde 56 artmış olur; karşılaştırma için SpaceX, Cursor'ı 60 milyar dolara satın almıştı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "OpenAI, tıbbi kimya ölçütü MedChemBench'i yayımladı: 117 makale ve patentten 99 problem, GPT-6.2 Astra yüzde 84,5 ile ilk sırada, bileşik seçme ve sayısal özellik tahmininde puanın yaklaşık yarısı.",
+      "kaynak": "OpenAI, 20 Kasım"
+    },
+    {
+      "metin": "Thinking Machines Lab, 26 milyar toplam/3 milyar aktif parametreli, 1 milyon token bağlamlı çok modlu Inkling 2 Mini'yi açık ağırlıklarla yayımladı; 48 ölçütün 32'sinde Gemma 4 31B ve Qwen3.8-27B'nin önünde olduğu iddia ediliyor.",
+      "kaynak": "Hugging Face, 20 Kasım"
+    },
+    {
+      "metin": "NVIDIA ve Microsoft Ignite'ta iş birliğini genişletti: Vera Rubin NVL72 Azure'da, Nemotron 3.5 ailesi Foundry'de, EY'nin satın alma kayıtlarını sınıflandırmada doğruluğu yüzde 55 artırıp maliyeti 15 kat düşürdüğü aktarılıyor.",
+      "kaynak": "NVIDIA, 19 Kasım"
+    },
+    {
+      "metin": "Senatörler Cantwell ve Rounds, Ulusal İstihbarat Direktörü Clayton'a mektup yazarak AI destekli siber tehditlere karşı \"ulusal çaba\" istedi; CISA direktör adayı LoSapio'ya Tillis ve Wyden bloke koydu.",
+      "kaynak": "Semafor, 20 Kasım"
+    },
+    {
+      "metin": "Spotify kurucusu Daniel Ek, eski DeepMind araştırmacısı Nantas Nardelli'nin darbeli güç yaklaşımıyla füzyon santrali geliştiren Londra merkezli Europa Fusion'ına yatırım yaptı; tutar açıklanmadı.",
+      "kaynak": "TechCrunch, 20 Kasım"
+    },
+    {
+      "metin": "The Information'a göre SoftBank'ın Masayoshi Son'u SK Hynix için 1 trilyon dolarlık satın alma fikrini araştırdı; isimsiz kaynaklar, resmi teyit yok, metin okunamadı.",
+      "kaynak": "20 Kasım"
+    }
+  ]
+}

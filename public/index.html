@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr" data-mode="newsprint" data-o="l">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scopewire — Günlük Yapay Zeka Bülteni</title>
+<meta name="description" content="Son 24 saatin en önemli 10 yapay zeka haberi, her sabah Türkçe ve poster destesi olarak. Dört görünüm modu: Newsprint, Terminal, E-paper, OLED.">
+<meta name="theme-color" content="#03213a">
+<meta property="og:title" content="Scopewire — Günlük Yapay Zeka Bülteni">
+<meta property="og:description" content="Son 24 saatin en önemli 10 yapay zeka haberi, her sabah poster destesi olarak.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="icons/icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&family=IBM+Plex+Mono:wght@400;500;700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&family=Playfair+Display:ital,wght@0,500..900;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="brand">Günlük Yapay Zeka Bülteni</div>
+  <div class="grp" role="group" aria-label="Görünüm modu" id="modes">
+    <button class="btn" type="button" data-m="newsprint">Newsprint</button>
+    <button class="btn" type="button" data-m="terminal">Terminal</button>
+    <button class="btn" type="button" data-m="epaper">E-paper</button>
+    <button class="btn" type="button" data-m="oled">OLED</button>
+  </div>
+  <button class="btn" id="fsBtn" type="button" aria-pressed="false" aria-label="Tam ekran"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4"/></svg><span> Tam ekran</span></button>
+</header>
+
+<main class="deck" id="deck" tabindex="0" aria-label="Günün posterleri"></main>
+
+<footer class="nav">
+  <button id="first" type="button" aria-label="İlk poster"></button>
+  <button id="prev" type="button" aria-label="Önceki poster"></button>
+  <div class="ind" aria-live="polite">
+    <span class="num" id="num"></span>
+    <span class="segs" id="segs"></span>
+    <span class="ascii" id="ascii" aria-hidden="true"></span>
+  </div>
+  <button id="next" type="button" aria-label="Sonraki poster"></button>
+  <button id="last" type="button" aria-label="Son poster"></button>
+</footer>
+
+<footer class="menu">
+  <img class="logo lg-newsprint" src="logo-newsprint.png" alt="Scopewire" width="485" height="112">
+  <img class="logo lg-terminal" src="logo-terminal.png" alt="" width="485" height="112">
+  <img class="logo lg-epaper" src="logo-epaper.png" alt="" width="485" height="112">
+  <img class="logo lg-oled" src="logo-oled.png" alt="" width="485" height="112">
+  <div class="grp"><button class="btn" id="todayBtn" type="button" aria-pressed="false">Bugün</button><button class="btn" id="archBtn" type="button" aria-pressed="false">Arşiv</button></div>
+  <button class="btn" id="setBtn" type="button" aria-pressed="false">Ayarlar</button>
+</footer>
+<button class="btn fsx" id="fsExit" type="button">✕ Tam ekrandan çık</button>
+
+<dialog class="sheet" id="archDlg" aria-labelledby="archH">
+  <div class="sh-head"><h2 id="archH">Arşiv</h2><button class="btn" type="button" data-close>Kapat</button></div>
+  <div class="sh-body" id="archList"></div>
+</dialog>
+<dialog class="sheet" id="setDlg" aria-labelledby="setH">
+  <div class="sh-head"><h2 id="setH">Ayarlar</h2><button class="btn" type="button" data-close>Kapat</button></div>
+  <div class="sh-body">
+    <div class="set"><h3>Poster yönü</h3><p>Otomatik seçenekte geniş ekranda yatay, dar ekranda dikey poster kullanılır.</p>
+      <div class="opts" data-pref="o"><button class="btn" type="button" data-v="auto">Otomatik</button><button class="btn" type="button" data-v="l">Yatay</button><button class="btn" type="button" data-v="p">Dikey</button></div></div>
+    <div class="set"><h3>Sayfa geçiş animasyonu</h3>
+      <div class="opts" data-pref="anim"><button class="btn" type="button" data-v="on">Açık</button><button class="btn" type="button" data-v="off">Kapalı</button></div></div>
+    <div class="set"><h3>Klavye kısayolları</h3>
+      <dl class="keys"><dt>← →</dt><dd>Önceki / sonraki poster</dd><dt>Home / End</dt><dd>İlk / son poster</dd><dt>Shift + ← →</dt><dd>Önceki / sonraki gün</dd><dt>1 – 4</dt><dd>Görünüm modu</dd><dt>F</dt><dd>Tam ekran aç / kapat</dd><dt>Esc</dt><dd>Tam ekrandan çık</dd></dl></div>
+  </div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

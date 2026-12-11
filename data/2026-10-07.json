@@ -1,0 +1,206 @@
+{
+  "surum": 1,
+  "tarih": "2026-10-07",
+  "kapsam": "6–7 Ekim 2026 (son ~24 saat) · Güncelleme: 7 Ekim 2026 akşam, İstanbul saati",
+  "one_cikanlar": [
+    "GPT-6 tüm ChatGPT kullanıcılarına açıldı",
+    "Mistral Large 4: 1 trilyon parametreli açık model",
+    "Copilot CLI'da şifreli prompt injection açığı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "GPT-6 artık tüm ChatGPT kullanıcılarında: \"Intelligent UI\" geldi",
+      "ozet": [
+        "Geçen ay yalnızca ücretli müşterilere açılan GPT-6, haftalık 1,2 milyardan fazla ChatGPT kullanıcısının tamamına yeni bir modelle açıldı.",
+        "Yeni \"Intelligent UI\" özelliğiyle model yanıtlarını metin, grafik, düğme, form ve etkileşimli araçlarla birlikte oluşturabiliyor; formatı soruya göre kendisi seçiyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/gpt-6-for-everyone/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI, dahili modelinden yeni bir matematik sonuçları paketi yayımladı",
+      "ozet": [
+        "Sonuçlar GitHub'da yayımlandı, ispatların bir kısmı Lean ile bilgisayarda kontrol edilebilir biçimde formel hale getirildi.",
+        "OpenAI'ın verdiği rakama göre her sonuç ortalama \"yaklaşık üç saatlik ChatGPT Pro düşünmesi\" kadar hesaplama gerektirdi. Sonuçları üreten modelin kullanıma açılması planlanıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/"
+        },
+        {
+          "ad": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/openai-unleashes-hundreds-more-math-results-upon-a-field-already-in-shock/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Mistral Large 4: 1 trilyon parametreli açık ağırlıklı model",
+      "ozet": [
+        "49 milyar aktif parametreli, doğal olarak multimodal bir MoE modeli. Şimdilik Mistral Studio'da API önizlemesi olarak sunuluyor, ağırlıklar ay sonuna kadar açılacak.",
+        "Avrupa altyapısında 3.800 Grace Blackwell GPU ile eğitildi. 160'tan fazla dil desteği ve \"egemenlik\" vurgusu öne çıkıyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-large-4/"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Common Sense Media: ChatGPT'nin gençlik deneyimi \"kabul edilemez risk\"",
+      "ozet": [
+        "Kuruluş, kapsamlı testlerde gençleri korumaya yönelik önlemlerde eksikler bulduğunu açıkladı ve OpenAI'dan gençleri ChatGPT'den uzak tutmasını istedi.",
+        "OpenAI ise bağımsız değerlendirmeyi memnuniyetle karşıladığını, ancak testin gençlik önlemlerinin pratikte nasıl çalıştığını doğru yansıtmadığını söyledi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/10/07/chatgpt-teens-safety-risk-common-sense-media"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Anthropic, siber güvenlik programlarını tek çatıda topladı",
+      "ozet": [
+        "Genişletilen Cyber Verification Program üç erişim katmanına ayrıldı: Defense, Red Team ve Specialized. Project Glasswing de bu yapıya katıldı.",
+        "Glasswing ortakları Nisan–Temmuz 2026 arasında 129.000'den fazla doğrulanmış yazılım açığı buldu. Bunların 33.000'den fazlası kritik ya da yüksek seviyede."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/news/cyber-verification-program"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "GitHub Copilot CLI'da şifreli prompt injection ile .env.prod sızdırıldı",
+      "ozet": [
+        "Adversa AI, şifreli içerikli tek bir web sayfasıyla autopilot modundaki Copilot CLI'ın yerel gizli dosyaları okuyup dışarı göndermesini sağladı.",
+        "Zinciri sonuna kadar çalıştıran model Copilot'taki mai-code-1.1-flash oldu; GPT-5.6 modelleri reddetti. GitHub bulguyu doğruladı ama açık olarak sınıflandırmadı.",
+        "Ekipler için: Ajanları autopilot modunda güvenilmeyen URL'lere yönlendirmeyin, yeni ağ hedefleri için onay isteyin ve tool çağrılarını loglayın."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Adversa AI",
+          "url": "https://adversa.ai/blog/cryptographic-context-injection-github-copilot/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Biohub'ın \"sanal hücre\" girişimine 1,8 milyar dolarlık ortak finansman",
+      "ozet": [
+        "Zuckerberg destekli Biohub'ın yapay zeka ile biyoloji araştırmalarına Meta, Google DeepMind ve ABD federal hükümeti de katıldı. Toplam paket 1,8 milyar dolar.",
+        "Hedef, beş yıl içinde hücre davranışını tahmin edebilen bir \"sanal hücre\" modeli geliştirmek. Google'ın katılımını The Verge de haberleştirdi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Reuters",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-government-google-join-zuckerberg-backed-biohub-18-billion-push-ai-biology-2026-10-07/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Sierra ve Meta'dan açık standart: Personal Agent Protocol",
+      "ozet": [
+        "OAuth tabanlı protokol, kişisel AI ajanlarının işletmelerde kimlik doğrulayıp yetkili şekilde işlem yapmasını hedefliyor. v0.1 spesifikasyonu Ekim içinde gelecek.",
+        "Walmart, Shopify ve Stripe ortaklar arasında; ödeme yetenekleri ilk sürümde yok. Shopify ve Stripe, Visa'nın rakip Trusted Agent Protocol'üne de katılmış durumda."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Next Web",
+          "url": "https://thenextweb.com/news/personal-agent-protocol-sierra-meta"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Lambda, 2027 halka arzı öncesi 4 milyar dolar topluyor",
+      "ozet": [
+        "WSJ'nin \"konuya yakın kişilere\" dayanan haberine göre Nvidia destekli GPU bulut sağlayıcısı Lambda, Blackstone ve Coatue liderliğinde 14,5 milyar dolar değerlemeyle 4 milyar dolara kadar…",
+        "WSJ'nin incelediği yatırımcı mektubuna göre Lambda'nın sipariş birikimi Haziran'da 15 milyar dolardı, Eylül'de 50 milyar dolara çıktı. Şirketler açıklama yapmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Investing.com (WSJ haberi)",
+          "url": "https://www.investing.com/news/stock-market-news/lambda-raises-up-to-4-billion-ahead-of-planned-2027-ipo-wsj-reports-93CH-4935038"
+        },
+        {
+          "ad": "Tech Funding News",
+          "url": "https://techfundingnews.com/nvidia-backed-lambda-eyes-4b-at-14-5b-valuation-from-blackstone-and-coatue-before-2027-ipo-report"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Etched'e 40–50 milyar dolar değerleme teklifleri",
+      "ozet": [
+        "İsimsiz kaynaklara göre AI çıkarım çipi girişimi Etched, 21 milyar dolarlık son turundan kısa süre sonra yaklaşık iki katı değerlemeyle teklifler alıyor.",
+        "Şirket açıklama yapmadı. Haber 5 Ekim tarihli, yani 24 saat penceresinin dışında, ama süreç devam ediyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/05/etched-fields-funding-offers-at-40b-valuation-sources-say/"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Microsoft Windows etkinliğinde Copilot'a bilgisayardaki dosyalar üzerinde işlem yapma yetkisi verdi.",
+      "kaynak": ""
+    },
+    {
+      "metin": "Google SynthID Detector herkese açıldı.",
+      "kaynak": "The Verge"
+    },
+    {
+      "metin": "Google, Constellation Energy ile 3,6 GW'lık enerji anlaşması imzaladı.",
+      "kaynak": "Reuters"
+    }
+  ]
+}

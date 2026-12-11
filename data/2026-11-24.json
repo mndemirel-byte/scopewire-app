@@ -1,0 +1,298 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-24",
+  "kapsam": "23 Kasım 2026 ~08:00 – 24 Kasım 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Nvidia kurulu Jensen Huang'ı 11 gün sonra CEO yaptı",
+    "ABD, Megaspeed ve 6 bağlı şirketi kara listeye aldı",
+    "Oregon ve Virginia, Grok için SpaceX'e dava açtı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Nvidia yönetim kurulu, 12 Kasım'da istifa eden Jensen Huang'ı oybirliğiyle yeniden başkan, CEO ve kurul üyesi yaptı",
+      "ozet": [
+        "23 Kasım tarihli bültene göre kurul \"bir dizi görüşme ve toplantının\" ardından Huang'ın \"açık sözlülüğünden ve liderlik yeteneğinden\" tatmin oldu; Harvey Jones kurul başkanı kalıyor…",
+        "Trump Truth Social'da \"ABD hükümetinin Jensen'ın dönüşünün ulusal güvenlik riski oluşturduğuna inanmak için hiçbir nedeni yok\" yazdı, Adalet Bakanı Blanche'ın \"yasa dışı davranış kanıtı…",
+        "BBC'ye göre hisse yüzde 31'den fazla yükseldi, Nasdaq yüzde 6,5, S&P 500 yüzde 4,75 arttı; Guardian piyasa değerindeki artışı 1 trilyon doların üzerinde veriyor, hisse bir ay öncesine göre…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cq62pn6j42jko"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/23/2026/huangs-return-scrambles-congress-oversight-plans"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://theguardian.com/technology/2026/nov/23/nvidia-jensen-huang-return-ceo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "ABD Ticaret Bakanlığı BIS, Megaspeed International ile Malezya",
+      "ozet": [
+        "Federal Register'da 25 Kasım'da yayımlanacak nihai kural 7 şirketi sıralıyor: Malezya'da MSFusion, PT Megaspeed International ve Speedmatrix; Singapur'da Apex Enterprise Solutions…",
+        "Karar, Huang'ın geri dönüşüyle aynı güne denk geldi. Semafor'a göre Ticaret Bakanı Lutnick, Hazine Bakanı Bessent başta olmak üzere yönetim içinden baskı görüyordu; Bessent bu ay Hazine…",
+        "Al Jazeera'ya göre Malezya Ticaret Bakanlığı PT Megaspeed International'ın kayıtlarında Malezya şirketi olmadığını açıkladı ve veri merkezi işletmecilerine listedeki firmalara hizmet…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Federal Register / BIS (PDF)",
+          "url": "https://public-inspection.federalregister.gov/2026-23999.pdf"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist"
+        },
+        {
+          "ad": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/11/24/us-adds-megaspeed-firm-at-centre-of-nvidia-scandal-to-export-control-list"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cv98xpg5dg5zo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Virginia ve Oregon, Grok'un rızasız cinsel görüntü ve çocuk istismarı materyali üretmesi nedeniyle SpaceX'e (X ve xAI'nin ana şirketi) ayrı ayrı tüketici koruma davası açtı",
+      "ozet": [
+        "Virginia Başsavcısı Jones davayı Richmond Şehir Mahkemesi'nde, Oregon Başsavcısı Rayfield Multnomah İlçe Mahkemesi'nde açtı.",
+        "Ars Technica'nın aktardığı dilekçelere göre Grok için red-team yapan X Safety ekibi iki-üç kişiye indirildi; Virginia soruşturması Grok'un \"moderasyonu aşmak için istem taslağı yazma\"…",
+        "Verge'ün aktardığı X Safety açıklaması, materyali üretenlerin hizmet şartlarını \"bilerek ihlal edip korumaları aşmaya çalıştığını\", korumaların \"reşit olmayanlar ve gerçek kişiler için…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Virginia Başsavcılığı",
+          "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
+        },
+        {
+          "ad": "Dava dilekçesi (PDF)",
+          "url": "https://www.oag.state.va.us/files/Grok-SpaceX-Complaint-As-Filed.pdf"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "CrowdStrike, Zscaler'ı yaklaşık 43,9 milyar dolarlık tamamı hisse anlaşmayla satın alıyor",
+      "ozet": [
+        "Ortak bültene göre her Zscaler hissesi 1,135 CrowdStrike hissesine çevrilecek, bu 20 Kasım kapanışına göre hisse başına 260,41 dolar ve yaklaşık yüzde 34 prim demek; CrowdStrike…",
+        "Şirketler, kullanıcıların, uygulamaların ve AI ajanlarının veri merkezini atlayıp doğrudan buluta bağlandığını, güvenlik duvarı ve VPN'in bu trafiği denetleyemediğini söylüyor; Zscaler'ın…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CrowdStrike–Zscaler ortak bülteni (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://semafor.com/article/11/23/2026/crowdstrike-to-buy-zscaler-for-44b-in-cyber-mega-merger"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/pro/cybersecurity/crowdstrikes-44-billion-zscaler-deal-reflects-a-new-imperative-in-cybersecurity-5669e9db"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Anthropic, Claude Ship'i duyurdu: PR açıldıktan sonrasını Claude devralıyor",
+      "ozet": [
+        "Duyuruya göre Claude Approvals \"daha akıllı bir CODEOWNERS dosyası\" gibi çalışıyor: ekip doğal dilde yazdığı politikayla hangi değişikliklerin otomatik onaylanacağını, hangilerinin insana…",
+        "Anthropic, Claude Code ekibinde birleştirilen PR sayısının haziran–eylül arasında iki kattan fazla arttığını, geri alınan PR oranının yüzde 40'tan fazla düştüğünü söylüyor; TELUS ve…",
+        "TechCrunch, AI'nin ürettiği kod yığılırken insan onayının darboğaz olduğunu ve asıl yeniliğin onay ajanı olduğunu yazıyor; Anthropic duyuruda ürünün AI kullandığını ve hataları ya da…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://claude.com/resources/articles/introducing-claude-ship"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "OpenAI ve Cisco, Linux sistemlerini yama çıkmadan önce koruyan açık kaynaklı eBPF çalışma zamanı Shirudo'yu yayımladı",
+      "ozet": [
+        "OpenAI'ın açıklamasına göre bir yamanın test edilip dağıtılması günler-haftalar sürüyor ve istismar ile meşru istek aynı Linux işlemini kullanabildiği için işlemi tümden kapatmak hizmeti…",
+        "Brockman, bir açığın bulunmasının her sistemin hemen yamalanabileceği anlamına gelmediğini, ortak araçla bir ekibin bulduğu yöntemin başkalarınca yeniden kurulmak zorunda kalmayacağını…",
+        "Duyuru, Semafor'un dünkü bültende aktardığımız \"AI ile açık bulan saldırganlar\" tartışmasının ve Microsoft'un \"bir yılda 30 yıllık açık\" uyarısının ardından geldi; WSJ projeyi \"ajan…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/introducing-shirudo"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google, Search'teki Personal Intelligence'ı Wallet, Drive ve Gemini uygulamasına genişletiyor",
+      "ozet": [
+        "Google'ın yazısına göre bağlantılar isteğe bağlı ve Arama Kişiselleştirme ayarlarından açılıp kapatılıyor; Wallet erişimi salt okunur, \"AI Mode paranızı taşıyamaz, yönetemez, yatıramaz\".",
+        "TechCrunch'a göre hamle, Google'ın ekosisteminde zaten duran kullanıcı verisini AI yanıtlarına bağlıyor; vergi dönemi hazırlığı veya kredi kartı puanı örnekleri veriliyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "ABD savcılığı: OpenAI'ın toplantı odasına dinleme cihazı koymakla suçlanan eski mühendis Abdulrahman Alfozan'ın bilgisayarında yüzlerce ses dosyası ve eylül 2026'ya ait \"onlarca\"…",
+      "ozet": [
+        "FT, NYT ve Bloomberg'in metinleri okunamadı; madde akış özetlerine ve arama özetlerine dayanıyor.",
+        "14 Ekim ve 8 Kasım bültenlerinde aktarmıştık: Suudi vatandaşı Alfozan 9 Ekim'de tutuklandı, tek bir \"sözlü iletişimi dinleme\" suçlamasıyla yargılanıyor, suçsuz olduğunu savundu ve Suudi…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-23/openai-staffer-likely-captured-secrets-on-hidden-bug-us-says"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/f860152a-6bd6-43f7-8ba1-4a6ae94d6565"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://nytimes.com/2026/11/23/technology/openai-engineer-secret-recordings.html"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Amazon, İsrailli Decart'ın çip optimizasyon yazılımı ve ekibi için 7,5 milyar dolar ödüyor",
+      "ozet": [
+        "Amazon'un 23 Kasım tarihli duyurusu, Decart Optimization Stack'in (DOS) teknolojisinin satın alındığını, kurucu ortaklar Dean Leitersdorf, Moshe Shalev ve Orian Leitersdorf ile araştırmacı…",
+        "TechCrunch'a göre hamle, Amazon'un Trainium çiplerini Nvidia'ya alternatif olarak müşterilere satmaya hazırlanmasıyla ilgili: DOS, modellerin Nvidia, Amazon ve Google donanımında verimli…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Amazon",
+          "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
+        },
+        {
+          "ad": "TechCrunch (Bloomberg aktarımı)",
+          "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-23/amazon-is-said-to-pay-7-5-billion-for-ai-startup-decart-s-tech"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT ve NYT: Trump, Huang'ın dönüşünün ardından Nvidia hisselerinden 15 milyon dolara kadar kazanç sağlamış olabilir",
+      "ozet": [
+        "FT'nin özetine göre Trump'ın yatırım hesapları, Nvidia hissesinin pazartesi yüzde 31,5 yükselmesiyle 15 milyon dolara varan kazanç elde etti; NYT'nin özeti \"başkanın hisse portföyü…",
+        "Senatör Gallego, Semafor'a göre Trump'ı borsayı yüksek tutmak için ulusal güvenliği riske atmakla suçladı; Senatör Reed, Huang–Trump iletişimlerinin açıklanmasını istedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://ft.com/content/67b0a070-c2a9-4229-885a-383cca657763"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://nytimes.com/2026/11/23/technology/trump-nvidia-stock-purchases.html"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Sierra, Greenoaks ve Lightspeed liderliğinde 1,75 milyar dolarlık F turuyla 30 milyar dolar değerlemeye ulaştı; şirket yıllık yinelenen gelirin 400 milyon doları aştığını söylüyor.",
+      "kaynak": "TechCrunch, 23 Kasım"
+    },
+    {
+      "metin": "150'den fazla çocuk güvenliği kuruluşu Amazon ve eBay'e Noel öncesi AI oyuncak satışını durdurma çağrısı yaptı; Amazon adı geçen ürünleri kaldırdığını açıkladı.",
+      "kaynak": "The Guardian, 23 Kasım"
+    },
+    {
+      "metin": "Gina Raimondo'nun RAISE US grubu ve Burning Glass Institute: AI'nin yaygın kullanıldığı sektörlerde 2021–2026 arasında kariyer başı fırsatlar ortalama yüzde 3–8 azaldı.",
+      "kaynak": "Semafor, 23 Kasım"
+    },
+    {
+      "metin": "Senatör Schiff, \"AI balonu patlarsa kurtarma paketi yok\" kararı sunacağını açıkladı.",
+      "kaynak": "Semafor, 23 Kasım"
+    },
+    {
+      "metin": "ARTEX adlı açık kaynaklı AI saldırı çerçevesinin orijinal yazarı depoyu kaldırdı ama kopyaları dağıtanlar \"silmeyeceğiz\" diyor; FBI bu ay uyarı yayımlamıştı.",
+      "kaynak": "404 Media, 23 Kasım"
+    },
+    {
+      "metin": "Google'ın patent başvurusu, izleyiciyi \"ana karakter\" yapan 7/24 kişiselleştirilmiş AI TV kanalı tarif ediyor.",
+      "kaynak": "404 Media, 23 Kasım"
+    }
+  ]
+}

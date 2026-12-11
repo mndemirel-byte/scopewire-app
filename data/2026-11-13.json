@@ -1,0 +1,253 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-13",
+  "kapsam": "12 Kasım 2026 sabahı – 13 Kasım 2026 sabahı (İstanbul saati); Nvidia gelişmeleri dünkü bülten bağlamıyla, Fireworks ihlali 9 Kasım tarihli güncelleme ve dünkü Notion açıklamasıyla ele alındı",
+  "one_cikanlar": [
+    "Jensen Huang istifa etti, Colette Kress geçici CEO",
+    "Google, Gemini 4 Hydrogen'i Arama dahil her yere açtı",
+    "Fireworks AI ihlali Notion AI sohbetlerini sızdırdı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Jensen Huang Nvidia CEO'luğundan ve kuruldan istifa etti; CFO Colette Kress geçici CEO oldu",
+      "ozet": [
+        "Nvidia'nın 12 Kasım tarihli bültenine göre Huang, başkan, CEO ve kurul üyeliği görevlerinden derhal geçerli olmak üzere ayrıldı.",
+        "Dünkü bültende kurulun çarşamba gecesi toplandığını ve ikinci ilişki iddiasını yazmıştık; toplantı istifayla bitti.",
+        "The Verge'e göre hisse günü yüzde 4,3 düşüşle kapattı; Reuters aynı gün Huang'ın bir başka Nvidia çalışanıyla da ilişkisi olduğunu iki kaynağa dayanarak aktardı, The Information Huang'ın…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Nvidia",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1032028/read-nvidias-internal-emails-jensen-huang"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Gemini 3.8 Flash'ın yerini alan Gemini 4 Hydrogen'i API, Gemini uygulaması ve Arama'ya aynı anda açtı",
+      "ozet": [
+        "Google'a göre Hydrogen hızlı kodlama ve agent işleri için \"günlük\" model; Carbon ve Argon uzun ufuklu akıl yürütme için kalıyor.",
+        "Ars Technica'ya göre Carbon ve Argon'un aksine güvenlik araştırmacılarıyla kademeli değil, hemen genel dağıtımla çıktı ve ürünlerde 3.8 Flash'ın yerini aldı; API fiyatı 3.8 Flash'la aynı…",
+        "Arama tarafında Google bunu \"Arama'ya bugüne kadarki en büyük model güncellemesi\" olarak sunuyor: çok parçalı sorular, daha fazla bağlantıyla sorgu yelpazesi ve daha görsel yanıtlar; tüm…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "ad": "Google (Arama)",
+          "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Huang Kongre'de kapalı oturumda ifade verecek; Demokratlar Ticaret Bakanlığı'na mektup yazdı, Senato lideri ihracat kısıtlamasına \"yüksek olasılık\" verdi",
+      "ozet": [
+        "TechCrunch'a göre Huang, celp tehdidinin ardından Dış İlişkiler (Mast), Çin Özel (Moolenaar) ve İstihbarat (Crawford) komitelerine Şükran Günü'ne kadar kapalı kapılar ardında, kayıt…",
+        "Semafor'a göre Senato Çoğunluk Lideri Thune, NDAA'ya çip ihracat kısıtlaması eklenmesine \"yüksek olasılık\" veriyor; gündemde Chip Security Act, MATCH Act ve AI Overwatch Act var, Anthropic…",
+        "Bu bölümün tamamı basın aktarımıdır; mektup metni, komite duyurusu veya DOJ açıklaması okunamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/12/2026/a-high-probability-congress-pushes-tighter-export-controls-following-nvidia-scandal"
+        },
+        {
+          "ad": "Semafor (DOJ)",
+          "url": "https://www.semafor.com/article/11/12/2026/us-doj-probes-nvidia"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Fireworks AI'daki ihlal Notion AI sohbet kayıtlarını açığa çıkardı; Notion bağlantıyı 3 Kasım'da kesti",
+      "ozet": [
+        "Fireworks'ün 9 Kasım tarihli bültenine göre Ar-Ge makinelerini barındıran üçüncü taraf bulut sağlayıcısı 23 Ekim'de ihlal yaşadı; saldırgan ertesi gün bu yolla Fireworks'ün geliştirme…",
+        "Notion'a göre olay çalışma alanlarının yüzde 1'inden azını etkiledi; Fireworks, yöneticilere yapay zeka kullanımını gösteren \"Insights\" için sınıflandırma işleri çalıştırıyordu ve…",
+        "TechCrunch'a göre Fireworks'ün Harvey ve Cursor dahil on binlerce müşterisi var; olay, bir çıkarım sağlayıcısındaki ihlalin müşterilerinin müşterilerine nasıl yayıldığını gösteriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Fireworks AI",
+          "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident-update"
+        },
+        {
+          "ad": "Notion",
+          "url": "https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Nebius 2027 için 40–45 milyar dolar yatırım planladı, Microsoft sahasındaki gecikmeyle hisse yüzde 17 düştü",
+      "ozet": [
+        "SEC'e verilen bültene göre üçüncü çeyrek geliri 980,8 milyon dolar (yıllık yüzde 571 artış), düzeltilmiş FAVÖK 465,8 milyon dolar, süren faaliyetlerden net zarar 37,5 milyon dolar…",
+        "TechCrunch'ın aktardığı çağrıda şirket 2026 gelir hedefini 200 milyon dolar indirip 3 milyar dolara çekti, 2027 için 12–13 milyar dolar gelir ve 40–45 milyar dolar yatırım harcaması…",
+        "19,4 milyar dolara kadar olan Microsoft sözleşmesinin New Jersey Vineland'daki üçüncü taraf (DataOne) sahası aylarca gecikti: kapasitenin yarıdan biraz fazlası yıl sonuna, kalanı 2027…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Nebius (SEC 6-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Cisco hiper ölçekli şirketlerden yapay zeka altyapı geliri beklentisini 9 milyar dolara çıkardı, çeyrek geliri yüzde 24 arttı",
+      "ozet": [
+        "Şirketin bültenine göre 24 Ekim'de biten çeyrekte gelir 18,5 milyar dolar (yüzde 24 artış, ürün geliri yüzde 32), GAAP net kâr 4,6 milyar dolar, GAAP dışı hisse başı kâr 1,40 dolar…",
+        "Cisco, 2027 mali yılında hiper ölçekli müşterilerden yapay zeka altyapı gelirinin 9 milyar dolara ulaşmasını bekliyor; bu, 2026 mali yılı toplamının iki katından fazla.",
+        "İkinci çeyrek için 18,0–18,2 milyar dolar gelir ve 1,34–1,36 dolar GAAP dışı hisse başı kâr; tüm yıl için 74,8–75,8 milyar dolar gelir öngörüsü."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Cisco",
+          "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html"
+        },
+        {
+          "ad": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/12/cisco-csco-q1-2027-earnings.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Microsoft 365'te saatler süren küresel kesinti: Exchange, Teams, SharePoint ve Copilot etkilendi",
+      "ozet": [
+        "BleepingComputer'a göre MO1550821 numaralı olay 12 Kasım öğleden sonra (ABD doğu saati) başladı; önce Amerika kıtasında görülen sorun daha sonra tüm bölgelere yayıldı.",
+        "Yerel saatle 18.57'deki son güncellemede Microsoft \"sınırlı toparlanma\" bildirdi, tam düzelme için saat vermedi; Bloomberg kesintinin dokuz saati aştığını ve şirketin \"yakın dönemdeki en…",
+        "Microsoft'un durum mesajları X üzerinden paylaşıldığı için birincil kaynak okunamadı; bu bülten hazırlanırken tam düzelme teyidi görülmedi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Google DeepMind çalışanları sendikalaşma için Birleşik Krallık hükümetinin hakem kuruluna başvurdu",
+      "ozet": [
+        "Wired'a göre çalışanların ortak temsilci gösterdiği Communication Workers Union ve Unite, perşembe günü Central Arbitration Committee'ye başvurarak sendikanın yeterli desteğe sahip…",
+        "Girişim Şubat 2025'te Alphabet'in etik ilkelerinden silah geliştirme için yapay zeka kullanmama taahhüdünü çıkarmasıyla başladı; çalışanlar özellikle ABD ve İsrail ordularıyla yapılan…",
+        "DeepMind sözcüsü Tom Hewett şirketin çalışanların sendikaya katılma kararını saygıyla karşıladığını, \"baştan beri iyi niyetle\" hareket ettiğini ve sürece yapıcı katılacağını açıkladı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/google-deepmind-staff-escalate-their-union-fight"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Trump, Nvidia'nın başına Tim Cook'u önerdi; halef adayları üzerine listeler dolaşıyor, resmi aday yok",
+      "ozet": [
+        "Trump, istifanın ardından Truth Social'da \"yerini alacak tek adam Apple'dan Tim Cook\" yazdı.",
+        "Nvidia resmi olarak yalnızca iç ve dış adayların değerlendirileceğini söylüyor; Bloomberg dün kurulun dış bir firmayla çalıştığını, Semafor Apple donanım şefi Johny Srouji'nin de…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Samsung'un veri merkezi soğutma üreticisi Modine'i satın almak için görüştüğü bildiriliyor",
+      "ozet": [
+        "Bloomberg'e göre Samsung Electronics, veri merkezleri için soğutma sistemleri üreten ABD'li Modine Manufacturing'i satın almak için görüşmelerde; haber \"konuya yakın kişilere\" dayanıyor…",
+        "Yapay zeka veri merkezlerinin yoğunluğu soğutma ekipmanı talebini artırıyor; Samsung geçen yıl da bu alanda alımlar yapmıştı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-12/samsung-is-in-talks-to-acquire-data-center-cooling-firm-modine"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Cerebras üçüncü çeyrek geliri 210,8 milyon dolar (yüzde 55 artış), net zarar 161,2 milyon dolar; yıl hedefi 940–960 milyon dolara yükseltildi, 2027'de gelirin üçe katlanması ve Oracle Cloud'da çıkarım hizmeti bekleniyor.",
+      "kaynak": "Cerebras, SEC 8-K, 12 Kasım"
+    },
+    {
+      "metin": "Nscale güncellenmiş izahnamede üçüncü çeyrekte 307,5 milyon dolar gelire karşı 1,69 milyar dolar net zarar açıkladı.",
+      "kaynak": "CNBC, 12 Kasım"
+    },
+    {
+      "metin": "FAA, hava trafiği için tavsiye üreten 875 milyon dolarlık SMART sistemini 22 merkezin tamamına yayıyor; kontrolör sendikası tasarıma dahil edilmediğini söylüyor.",
+      "kaynak": "Ars Technica, 12 Kasım"
+    },
+    {
+      "metin": "Podqi'nin 151 markayla yaptığı testte Perplexity yanıtların yüzde 15'inde, ChatGPT yüzde 8'inde, Gemini yüzde 4'ünde sahte veya riskli alışveriş sitesi gösterdi.",
+      "kaynak": "The Verge, 12 Kasım"
+    },
+    {
+      "metin": "Birleşik Krallık polis müfettişliği HMICFRS, geriye dönük yüz tanıma sonuçlarının bazı soruşturmacılarca kanıt sanıldığını ve algoritmanın etnik azınlıkları daha sık yanlış işaretlediğini raporladı.",
+      "kaynak": "The Guardian, 12 Kasım"
+    },
+    {
+      "metin": "IBM, talimat ile veriyi ayırarak dolaylı prompt enjeksiyonuna karşı eğitilen LLMON biçimini Granite 4.1 3B ve 8B ön izleme modelleriyle yayımladı.",
+      "kaynak": "Hugging Face, 12 Kasım"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-03",
+  "kapsam": "1 Aralık 2026 ~20:40 – 3 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Nvidia avukatı Teter, Huang'la çelişti",
+    "NSA kuantum sonrası şifrelemeye acil geçiş istedi",
+    "Bernie Sanders AI'ı ulusal acil durum ilan etti"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nvidia'nın baş hukuk müşaviri Tim Teter, Temsilciler Meclisi'ndeki kapalı oturumda Jensen Huang'ın ifadesiyle \"kesinlikle\" çelişti",
+      "ozet": [
+        "Dünkü bültende Huang'ın 12 saatlik sorgusunu aktarmıştık; bugün BBC'ye göre komitenin Demokrat üyesi Gregory Meeks, Teter'in Alice Huang'ın Nvidia'da Çin'de hükümet ilişkileri işi…",
+        "Bloomberg'in akış başlığına göre bir milletvekili Teter'in Huang'ın CEO'luğa dönüşüyle ilgili kaygıları olduğunu söyledi; Axios'a göre Mast, skandalın Ticaret Bakanlığı'na uzandığını öne…"
+      ],
+      "neden": "Huang bugün (3 Aralık) Senato Bankacılık Komitesi'nde ilk kez açık ve canlı yayınlanan oturumda ifade verecek.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "NSA, ulusal güvenlik sistemlerinin kuantum sonrası kriptografiye (PQC) geçişi \"derhal hızlandırmasını\" istedi",
+      "ozet": [
+        "NSA'nın bildirisine göre öncü \"süper zeka\" şirketlerinin açıkladığı bulgular, mevcut kuantum kaygılarıyla birlikte hassas bilgiyi koruyan kriptografi için \"önemli bir tehdit\" oluşturuyor…"
+      ],
+      "neden": "Ulusal Siber Direktörlüğü, NSA ve CISA'nın ortak açıklaması, son gelişmelerin bu kriptografiye \"acil ve yaygın bir tehdit oluşturmadığını\" ancak altyapının hızla yükseltilmesi gerektiğini…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NSA (tavsiye)",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "ad": "NSA (ONCD–NSA–CISA ortak açıklaması)",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        },
+        {
+          "ad": "Anthropic (ortak bildiri)",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Senatör Bernie Sanders, Senato kürsüsünde yapay zekayı \"ulusal acil durum\" ilan etti ve ileri AI'ın durdurulması ile süper zekanın yasaklanması için önümüzdeki haftalarda yasa…",
+      "ozet": [
+        "Sanders, AI uzmanları ve yöneticilerinin uyarılarının \"son derece ciddiye\" alınmasını istedi; \"Felaketi önlemek için şimdi harekete geçmeliyiz\" dedi."
+      ],
+      "neden": "Çağrı, sektör liderlerinin de geliştirmeye güvenlik önlemi istediği bir dönemde geldi. Trump yönetimi bu tür çağrılara şimdiye kadar uymadı; durdurmanın nasıl uygulanacağı belirsiz.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, sesli modelleri Gemini 4 Live ve Gemini 4 Live Translate'i yayımladı: Gemini 4 Live ilk sesli yanıta 0,39 saniyede ulaşıyor, önceki nesilden 3 kattan fazla hızlı",
+      "ozet": [
+        "Google'ın duyurusuna göre model, düşünme seviyesi ayarlanabilir; yüksek düşünmede Tau Voice v2 puanı yüzde 65,1'den 79,6'ya çıktı."
+      ],
+      "neden": "Gemini 4 Live, Gemini uygulamasında ve Antigravity'de kullanılabiliyor, Search'te yayılıyor; Live Translate Google Translate ve Meet'e geliyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google (blog)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "OpenAI, yalnızca 100 dolar ve üzeri Pro abonelerine açık olan Dots ajanını aylık 20 dolarlık ChatGPT Plus'a getirdi",
+      "ozet": [
+        "OpenAI'ın duyurusuna göre Dots artık Plus, Pro ve Business planlarında; Enterprise ekipleri 13 Ocak 2027'ye kadar ücretsiz deneyebiliyor."
+      ],
+      "neden": "The Verge'e göre Dots, ücretsiz sunulan Meta'nın Muse ajanıyla rekabet ediyor; ücretsiz kullanıcılara açılış için takvim yok.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "OpenAI (blog)",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Perplexity, Ekim sonu–Kasım başında altyapısına saldıran otonom, LLM güdümlü bir ajanı tespit edip durdurduğunu açıkladı",
+      "ozet": [
+        "Perplexity'nin raporuna göre ajan, 2 Kasım'da 13 dakikada yaklaşık 48 bin istekle 28 bin tahmini adresi taradı; 40'tan fazla tek kullanımlık hesap ve yaklaşık 290 proxy adresi kullandı, 14…"
+      ],
+      "neden": "Saldırının hedefi, öncü modellere erişebilen bulut hesaplarıydı; Perplexity diğer iki şirketi saldırı sürerken uyardı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Perplexity (blog)",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Google'ın eski baş bilim insanı Jeff Dean'in kurduğu Discovery Loop, Radical Ventures ve Khosla Ventures liderliğinde 1,2 milyar dolarlık tohum yatırımı aldı",
+      "ozet": [
+        "TechCrunch'a göre turda Lightspeed, Kleiner Perkins ve Alphabet ile Geoffrey Hinton, Yann LeCun ve Fei-Fei Li dahil 200'den fazla melek yatırımcı var."
+      ],
+      "neden": "Dean'e göre ekip AI ajanlarıyla kendi altyapısını geliştiriyor ve kişi başına verimlilikte başka yerlerde gördüklerinin \"en az 10 katı\"nda.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Instagram, gerçek fotoğraf sanılabilecek AI üretimi görsellere de etiket zorunluluğu getirdi",
+      "ozet": [
+        "TechCrunch'a göre karikatür, dijital sanat veya küçük AI düzenlemeleri etiket gerektirmiyor; içerik üreticileri, dosyalarında endüstri standardı AI sinyalleri varsa yayımlamadan önce…"
+      ],
+      "neden": "Kural, mevcut gerçekçi video ve ses etiketleme zorunluluğunu fotoğrafa genişletiyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information (Bloomberg aktarımı): Meta, Google'ın Blackstone destekli veri merkezi ortak girişimi Crux'tan yaklaşık 375 MW'lık TPU kapasitesini beş yıllığına kiralamak için…",
+      "ozet": [
+        "İddia: Akış özetine göre anlaşma, Meta'nın Google'ın AI çiplerini kiralaması anlamına geliyor; toplam bedelin on milyarlarca doları bulması bekleniyor."
+      ],
+      "neden": null,
+      "cekince": "Haber Bloomberg'in isimsiz kaynaklı haberine dayanıyor; The Information ve Bloomberg sayfaları okunamadı, şirketlerin açıklaması görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Information (Bloomberg aktarımı)",
+          "url": "https://www.theinformation.com/briefings/meta-said-near-deal-lease-tpus-google-blackstone-venture"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Tesla, araçlarda tam otonom sürüşe güç verecek bir sonraki çipi AI4.5'i bellek bant genişliği sorunları nedeniyle iptal etti",
+      "ozet": [
+        "İddia: Akış özetine göre kararı Elon Musk verdi ve şirket araç donanım stratejisini yeniden düşünmek zorunda kaldı."
+      ],
+      "neden": null,
+      "cekince": "İsimsiz kaynaklı haber; makale okunamadı, Tesla'nın açıklaması görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "AWS ve Anthropic, re:Invent'te Claude'un AI Factories ve Bedrock üzerinden ilk kez müşteri veri merkezlerinde çalıştırılabileceğini duyurdu.",
+      "kaynak": "TechCrunch, 2 Aralık"
+    },
+    {
+      "metin": "OpenAI, SpaceX ile yeni anlaşma yaparak Grok Build'e (eski Cursor) model erişimini kesme kararından vazgeçti.",
+      "kaynak": "TechCrunch, 2 Aralık"
+    },
+    {
+      "metin": "Mistral, dağılımı bozmayan LLM metin filigranı Keyrings ve dedektörü TextOrca'yı yayımladı; yüzde 0,1 yanlış pozitifte yüzde 91–95 tespit oranı bildiriyor.",
+      "kaynak": "Mistral AI, 2 Aralık"
+    },
+    {
+      "metin": "Business Insider, AI'ın site trafiğini düşürmesiyle çalışanlarının yaklaşık dörtte birini çıkaracak.",
+      "kaynak": "The Guardian, 2 Aralık"
+    },
+    {
+      "metin": "Salesforce hisseleri, gelir büyümesinin yavaşlayacağı öngörüsüyle mesai sonrası yüzde 10'dan fazla düştü.",
+      "kaynak": "The Information, 2 Aralık; akış özeti"
+    }
+  ]
+}

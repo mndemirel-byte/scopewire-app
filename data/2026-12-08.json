@@ -1,0 +1,258 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-08",
+  "kapsam": "6 Aralık 2026 ~20:40 – 8 Aralık 2026 ~08:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Tesla ile SpaceX birleşme görüşmelerini bitirdi",
+    "Nvidia avukatı Teter'in ifade tutanağı yayımlandı",
+    "OpenAI, Nvidia ve Microsoft'tan ajan standardı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Tesla ile SpaceX, değerleme konusunda anlaşamayınca olası birleşme görüşmelerini sonlandırdı",
+      "ozet": [
+        "Tesla'nın 7 Aralık 8-K bildirimine göre özel komiteler değerlemede uzlaşamadı.",
+        "Tesla'nın özel komitesi feshedildi, danışmanların görevine son verildi.",
+        "Semafor'a göre anlaşmazlıklardan biri Musk'ın birleşik şirketteki kontrol düzeyiydi.",
+        "Pazartesi Tesla hisseleri yüzde 9 düştü, SpaceX hisseleri yüzde 2 yükseldi."
+      ],
+      "neden": "Birleşme, Musk'ın AI, robotik, çip ve yörünge veri merkezi projelerini tek çatıda toplayacaktı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Tesla (SEC 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Nvidia'nın baş hukuk müşaviri Tim Teter'in Kongre'deki kapalı oturum tutanağı yayımlandı; Teter, Huang'ın ilişkisini medyadan öğrendiğini söyledi",
+      "ozet": [
+        "Teter, Huang'ın Megaspeed yöneticisiyle ilişkisini haberin çıktığı gün medyadan öğrendiğini söyledi.",
+        "Huang'ın Çin'e kişisel cihazlarla gitmesine şaşırdığını belirtti.",
+        "Megaspeed'i Ekim 2025'te satış yasağı listesine aldığını ve Huang'a hemen haber verdiğini anlattı."
+      ],
+      "neden": "Tutanak, Teter ile Huang arasındaki çelişki iddialarını ilk kez belgeye dayandırıyor.",
+      "cekince": "Bloomberg bilgisi yalnızca akış özetinden alındı; sayfa okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI, Nvidia, Microsoft ve Notion, AI ajanlarının beceri ve eklentilerini platformlar arasında taşıyabilmesi için “Interoperable Context” taahhüdünü açıkladı",
+      "ozet": [
+        "Şirketler, ajanlar arasında beceri, eklenti ve talimat paylaşımını sağlayan standartları benimsemeyi taahhüt etti.",
+        "Metin; MCP, AGENTS.md, Agent Skills ve Agent Plugins'i yalnızca bir başlangıç olarak niteliyor.",
+        "Yönetim yapısı ve takvim açıklanmadı; Anthropic katılımcılar arasında anılmıyor."
+      ],
+      "neden": "Hedef, yeni bir ajana geçen kullanıcının her şeyi baştan öğretmek zorunda kalmaması.",
+      "cekince": "Metin bir niyet beyanı; resmi sayfa bulunamadı, haber The Verge'ün Bloomberg aktarımına dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Bloomberg aktarımı)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "NATO Genel Sekreteri Rutte: AI gelişmeleri ittifakın şifreleme standardını beklenenden erken kırabilir",
+      "ozet": [
+        "Rutte, AI'nın ittifakın askeri sırlarına yönelik tehdidini ciddiye aldıklarını FT'ye söyledi.",
+        "CrowdStrike kurucu ortağı, uyarıların şirketlerde büyük panik yarattığını belirtti.",
+        "Altman, iyi modellerin mevcut kriptografik sistemlerde ciddi açıklar bulacağını öngörüyor."
+      ],
+      "neden": "Gelişme, NSA'nın AI şirketlerinin kriptografi araştırmalarını kısıtlama değerlendirmesiyle bağlantılı.",
+      "cekince": "Rutte'nin açıklamaları Semafor'un FT'den aktardığı ikincil bilgiye dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Semafor (FT aktarımı)",
+          "url": "https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Meta, kişisel AI ajanı Muse'u Avrupa Birliği'nde kullanıma açtı",
+      "ozet": [
+        "Muse, AB'de uygulama ve WhatsApp üzerinden kullanılabiliyor; temel kullanım ücretsiz.",
+        "Ajan, Meta Superintelligence Labs'in ilk modeli Muse Spark ile çalışıyor.",
+        "E-posta gönderme ve satın alma öncesinde onay isteniyor; şifre ve kart bilgilerini göremiyor.",
+        "Her kullanıcının Muse'u bulutta ayrı bir sanal bilgisayarda çalışıyor."
+      ],
+      "neden": "Meta AB'ye küresel bağlayıcıların yanında yerel marka ve perakendeci ortaklarıyla giriyor.",
+      "cekince": "Bilgiler Meta'nın kendi duyurusuna dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI, Tumbler Ridge okul saldırısı davalarının düşürülmesini istedi; ChatGPT'nin saldırgana 1.800'den fazla kez yanıt vermeyi reddettiğini savundu",
+      "ozet": [
+        "OpenAI, kolluğu uyarma gibi yasal bir yükümlülüğü olmadığını savundu.",
+        "Hakim, geçen hafta sohbet kayıtlarının gizli tutulması talebini reddetmişti.",
+        "OpenAI'a göre ChatGPT 500'den fazla kez profesyonel yardım önerdi; saldırgan sonra başka bir modele geçti.",
+        "WSJ analizine göre saldırgan ChatGPT'nin retlerini yüzlerce kez aştı."
+      ],
+      "neden": "Davalar, sohbet botu üreticilerinin özen yükümlülüğü olup olmadığı sorusunun merkezinde.",
+      "cekince": "Savunmadaki iddialar OpenAI'a ait; yüzlerce ret ifadesi WSJ analizine dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Suno, insan emeği taşıyan şarkılar için “insan yapımı” rozeti ve “Liner Notes” özelliğini duyurdu",
+      "ozet": [
+        "Doğrulanabilir düzeyde insan yaratıcılığı içeren şarkılara isteğe bağlı rozet verilecek.",
+        "Liner Notes, bir şarkıya giden insan emeğini gösteren paylaşılabilir bağlantılar sunacak.",
+        "Şirket, tek bir prompt'la üretilen şarkılar için açıklama zorunluluğunu destekliyor."
+      ],
+      "neden": "Büyük platformlarda etiketsiz AI müziği milyonlarca kez dinlenirken YouTube tamamen AI üretimi müziği gelir dışında bırakıyor.",
+      "cekince": "Platformların bu rozeti kanıt olarak kabul edeceği garanti değil.",
+      "kaynaklar": [
+        {
+          "ad": "Suno",
+          "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "ABD Senatosu'nun yeni çoğunluk lideri Schumer, AI düzenlemesini Demokratların gelecek Kongre önceliklerine aldı",
+      "ozet": [
+        "Schumer, AI düzenlemesini uzlaşmayla çıkarılmak istenen yasalar arasında saydı.",
+        "Demokratlar Ocak'ta Senato'da yıllardır en geniş çoğunluğa sahip olacak.",
+        "Kaliforniya'da AI şirketlerine güvenlik denetçisi yerleştirmeyi öngören tasarılar hazırlanıyor."
+      ],
+      "neden": "Nvidia skandalı, Kongre'nin AI şirketleri üzerindeki denetimini artırdı.",
+      "cekince": "Cumhuriyetçiler filibuster ile Demokrat tasarılarını engelleyebilir.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Semafor: Nvidia yönetim kurulunun bazı üyeleri, ertelenen çeyrek raporu için yasal süreye yetişmek yerine daha fazla zaman istiyor",
+      "ozet": [
+        "Finans ekibi raporu çarşamba günü tamamlamayı bekliyor; değişiklikler risk açıklamalarını ve Megaspeed gelirlerini kapsayabilir.",
+        "Nvidia hisseleri cuma günkü yüzde 8'lik düşüşün ardından pazartesi yüzde 6 daha geriledi.",
+        "Şirketler yalnızca bir kez beş günlük ek süre alabiliyor."
+      ],
+      "neden": null,
+      "cekince": "Haber, konuya yakın isimsiz kaynaklara dayanıyor; Nvidia sözcüsü yorum yapmadı.",
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: JPMorgan, AI ajanlarının Chase kartlarıyla alışveriş yapabilmesi için önde gelen AI şirketleriyle görüşüyor",
+      "ozet": [
+        "Banka, ajanların müşteriler adına Chase kartıyla satın alma yapabilmesi için doğrudan entegrasyon konuşuyor.",
+        "JPMorgan ve AI şirketlerinin açıklaması bulunmuyor.",
+        "Makale metni okunamadı; yalnızca akış özeti kullanıldı."
+      ],
+      "neden": null,
+      "cekince": "Tek bir isimsiz kaynağa dayanıyor; bağlam sınırlı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Cohere, açık kaynak konuşma tanıma modeli Transcribe 2'yi ve cihazda çalışan 450 milyon parametreli Nano sürümünü yayımladı.",
+      "kaynak": "TechCrunch, 7 Aralık"
+    },
+    {
+      "metin": "OpenAI Baş Bilimcisi Jakub Pachocki, laboratuvarlar arasında uygulanabilir bir durma noktası belirlenmesi gerektiğini söyledi.",
+      "kaynak": "MIT Technology Review, 7 Aralık"
+    },
+    {
+      "metin": "Mustafa Suleyman, kendi gelirini üretip işlem gücü satın alan ajanların gelecek yıl mümkün olabileceğini belirtti.",
+      "kaynak": "Semafor, 7 Aralık"
+    },
+    {
+      "metin": "New Hampshire Başsavcılığı, Apple Watch'un ortam seslerini sürekli dinleyen Live Rewind ve Siri Recap özelliklerini inceliyor.",
+      "kaynak": "404 Media, 7 Aralık"
+    },
+    {
+      "metin": "CoreWeave, Jane Street'e hisse ve varant satarak 3,7 milyar dolar topladığını açıkladı.",
+      "kaynak": "The Information, 7 Aralık"
+    }
+  ]
+}

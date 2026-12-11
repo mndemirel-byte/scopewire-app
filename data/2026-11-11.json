@@ -1,0 +1,245 @@
+{
+  "surum": 1,
+  "tarih": "2026-11-11",
+  "kapsam": "10 Kasım 2026 sabahı – 11 Kasım 2026 sabahı (İstanbul saati); Nvidia soruşturması ve Anthropic halka arzı dünkü bülten bağlamıyla ele alındı",
+  "one_cikanlar": [
+    "Anthropic halka arz fiyatını açıkladı: 70–78 dolar",
+    "Nvidia kurulu Huang soruşturması için Wachtell'i tuttu",
+    "Google, Gemini 4 Carbon'u herkese açtı"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic halka arz turuna çıktı: hisse başına 70–78 dolar, Nasdaq'ta \"ANT\" koduyla",
+      "ozet": [
+        "Anthropic 825 milyon A sınıfı hisse satacak (801,4 milyonu şirketten, 23,6 milyonu mevcut hissedarlardan); aracı kurumlara 123,75 milyon ek hisse opsiyonu var.",
+        "TechCrunch'ın güncellenmiş S-1'den aktardığına göre üst banttan tam seyreltilmiş değerleme 1,404 trilyon dolar; brüt gelir 57,75–64,35 milyar dolar.",
+        "Dosyaya göre yıllık gelir hızı 31 Ekim itibarıyla 81 milyar dolar, üçüncü çeyrek geliri 17 milyar dolar, dokuz aylık net zarar 104 milyar dolar."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/news/roadshow-launch"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Nvidia'nın bağımsız kurul üyeleri Huang soruşturması için Wachtell Lipton'ı tuttu",
+      "ozet": [
+        "Kurulun bağımsız üyeleri, eski New York Güney Bölgesi savcı vekili Joon H. Kim ve Wachtell, Lipton, Rosen & Katz'ı \"kapsamlı ve bağımsız bir soruşturma\" için görevlendirdi.",
+        "BBC'ye göre hisse yıl dibine yaklaştı ve cumadan bu yana 500 milyar dolar piyasa değeri silindi; FBI ayrı bir soruşturma yürütüyor.",
+        "Nvidia sözcüsü Huang'ın kendi avukatını tutup tutmadığı sorusuna yorum yapmadı. Wachtell'in Alice Huang'la görüşebileceği belirsiz."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/statement-from-the-independent-members-of-the-nvidia-board"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wvwwl3x0go"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Claude Sheets, Whiteboards ve Data ile ofis yazılımına girdi",
+      "ozet": [
+        "Sheets (çok sekmeli tablolar, formüller, .xlsx/CSV dışa aktarım) ve Whiteboards (ekip beyin fırtınası panosu) beta olarak, eski adı Dashboards olan Claude Data ise genel kullanımda bugün…",
+        "Adobe, Atlassian, Box ve Notion gibi uygulamalar \"etkileşimli bağlayıcı\" ile Claude'un yanında tam ekran açılabiliyor.",
+        "Hamle, OpenAI'ın birkaç hafta önceki iş yeri araçlarından sonra geliyor ve Anthropic'i Microsoft ve Google ile daha doğrudan karşı karşıya getiriyor."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://claude.com/resources/articles/sheets-whiteboards-data"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Gemini 4 Carbon'u tüm geliştiricilere ve AI Ultra abonelerine açtı",
+      "ozet": [
+        "İki hafta önce yalnızca siber güvenlik savunucularına (Fairwind programı) verilen model, Google AI Studio API'si, Gemini Enterprise, Antigravity, Gemini uygulaması ve Arama'daki AI Mode'da…",
+        "Fiyat 30 Kasım'a kadar milyon token başına 2 dolar girdi, 10 dolar çıktı; sonra 4/20 dolara çıkacak. The Verge'e göre bu, dün çıkan Fable 5.2'nin dörtte biri.",
+        "Google'ın kendi ölçümlerine göre Carbon CursorBench 4.0, WANDR ve AutomationBench'te birinci; simüle saldırılarda deneme başına ihlal oranı Argon'daki yüzde 3,1'den yüzde 0,8'e indi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI, ChatGPT'ye doğrulanmış işletme profilleri ve \"Business Agent\"lar getirdi",
+      "ozet": [
+        "The Verge'e göre işletmeler Business Hub üzerinden kurumlarını sahiplenip doğrulatıyor, ürün bilgilerini yönetiyor ve ChatGPT yanıtlarında kaç kez anıldıklarını görüyor.",
+        "TechCrunch bunu Google'ın işletme profillerine benzetiyor; OpenAI'ın komisyonlu alışveriş sepeti denemesi Mart'ta tutmayıp kaldırılmıştı.",
+        "Özellik beta; OpenAI'ın duyuru sayfası bot koruması nedeniyle okunamadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "SoftBank ABD veri merkezi ekipmanı için 3,73 milyar dolar zarar yazdı, yarıyılı net zararla kapattı",
+      "ozet": [
+        "Şirketin yarıyıl raporuna göre ana ortaklığa düşen net zarar 768,0 milyar yen (geçen yıl 2.924 milyar yen kâr).",
+        "SB7'nin bu tedarik için toplam ödemesi 9,48 milyar dolara ulaşmış; karşılığında 10 yılda 2,1 milyar dolara kadar iade hakkı var ama tutar belirsiz olduğu için varlık olarak kaydedilmedi.",
+        "Bloomberg ve CNBC başlıklarına göre çeyrek zararı 7 milyar dolar; yapay zeka yatırımlarının finansmanına ilişkin şüpheler sürerken rapor, veri merkezi inşaatının maliyetine dair somut bir…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "SoftBank Group",
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "CoreWeave geliri yüzde 168 arttı, yıl sonu hedefini yükseltti; net zarar 709 milyon dolar",
+      "ozet": [
+        "SEC'e sunulan basın bültenine göre üçüncü çeyrek geliri 3,661 milyar dolar (geçen yıl 1,365 milyar), düzeltilmiş EBITDA 2,256 milyar dolar, gelir birikimi 132,5 milyar dolar.",
+        "2026 gelir hedefi 13,0–13,3 milyar dolara, yatırım harcaması 37–39 milyar dolara yükseltildi; dördüncü çeyrek faiz gideri 1,05–1,15 milyar dolar bekleniyor.",
+        "Rapor, yapay zeka altyapısında yavaşlama endişelerinin ve Nvidia krizinin ortasında geldi; Bloomberg başlığına göre CEO Intrator, Nvidia ortaklığının değişmesi için \"neden görmediğini\"…"
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CoreWeave (SEC 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Grok Build'in paylaşım bağlantıları 35 binden fazla uygulamanın verisini açığa çıkardı",
+      "ozet": [
+        "Ars Technica'ya göre güvenlik firması Claroc, SpaceXSI'ın kodlama ajanı Grok Build'in grok.me alt alan adlarıyla verdiği \"rastgele\" bağlantıların pasif DNS kayıtlarıyla sayılabildiğini…",
+        "Açığa çıkanlar arasında 3.784 işçinin sağlık muayenesi, Tesla servis teknisyen kartı, ABD Donanması lojistik sözleşmesi personel listesi ve SpaceXSI'ın kendi 24 iç uygulaması (satış bölge…",
+        "Claroc pazar günü bildirdi, yanıt alamadı; SpaceXSI, Ars'ın sorularından saatler sonra kendi 24 uygulamasını kaldırdı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "OpenAI'ın üçüncü çeyrek gelirinin 10 milyar dolara çıktığı, zararın büyüdüğü bildiriliyor",
+      "ozet": [
+        "The Information'a göre OpenAI yatırımcılara gelirin yaklaşık yüzde 50 artışla 10 milyar dolara ulaştığını söyledi; Bloomberg ve WSJ de aynı rakamı verdi.",
+        "Haber \"konuya yakın bir kişiye\" dayanıyor; OpenAI'dan resmi açıklama görülmedi, zarar rakamı okunabilen bölümde yok (sayfalar paywall)."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/openai-revenue-jumps-10-billion-third-quarter"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://wsj.com/business/earnings/openai-continues-to-suffer-heavy-losses-as-revenue-rises-to-10-billion-d2a96bbb"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Anthropic'in bankalarının değerlemeyi 1,5 trilyon dolara çıkarmayı tarttığı iddia ediliyor",
+      "ozet": [
+        "FT'nin haberine göre Goldman Sachs ve Morgan Stanley, yoğun talep nedeniyle fiyat aralığını yükseltmeyi değerlendiriyor; Bloomberg bunu \"1,5 trilyon dolar veya üstü\" diye aktardı.",
+        "Aynı gün Semafor, Goldman'ın Anthropic gelirinin 2030'da 685 milyar dolara çıkabileceğini öngördüğünü yazdı; analiz notunun varsayımları açıklanmadı."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (FT aktarımı)",
+          "url": "https://bloomberg.com/news/articles/2026-11-10/anthropic-targets-64-4-billion-ipo-nearing-spacex-s-record"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/10/2026/anthropic-revenue-could-top-600b-goldman"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "New York'un RAISE yasası için kayıt portalı açıldı; 500 milyon dolar üstü gelirli geliştiriciler 1 Ocak 2027'ye kadar kayıt olmalı, ceza 1–3 milyon dolar.",
+      "kaynak": "TechCrunch, 10 Kasım"
+    },
+    {
+      "metin": "Google, TPU 8tx ve 8i Max çiplerini duyurdu.",
+      "kaynak": "Google, 10 Kasım"
+    },
+    {
+      "metin": "DeepMind, Gemini Robotics 2.5'i ve ASIMOV-Jailbreak kıyaslamasını yayımladı; Mercedes-Benz pilotunda yüzde 96 başarı.",
+      "kaynak": "Google DeepMind, 10 Kasım"
+    },
+    {
+      "metin": "OpenAI seyahat ajanı Odessia'yı satın aldı, kurucusu şirkete katılıyor.",
+      "kaynak": "TechCrunch, 10 Kasım"
+    },
+    {
+      "metin": "Oura, Counsel Health'i 625 milyon dolara alıyor.",
+      "kaynak": "TechCrunch, 10 Kasım"
+    },
+    {
+      "metin": "Amazon'un Ring'i 270 dolarlık ev drone kamerası ve 1.000 dolarlık devriye robotu çıkardı.",
+      "kaynak": "TechCrunch, 10 Kasım"
+    }
+  ]
+}

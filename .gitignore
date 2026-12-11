@@ -1,0 +1,10 @@
+# Derleme çıktısı: scripts/derle.mjs her derlemede data/ klasöründen yeniden üretir
+public/data/
+
+# Ajanın taslak klasörü
+_calisma/
+
+node_modules/
+.vercel/
+.env
+.env.*

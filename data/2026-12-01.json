@@ -1,0 +1,256 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-01",
+  "kapsam": "30 Kasım 2026 ~08:40 – 1 Aralık 2026 ~09:00 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Anthropic sonraki modelin eğitimini ocağa erteledi",
+    "Anthropic kafes kriptografi makalelerini yayımladı",
+    "Nvidia uyum yöneticisi atıyor, Huang bugün Kongre'de"
+  ],
+  "ureten": "ayristirici",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic CEO'su Dario Amodei, bir sonraki modelin ön eğitimini \"en az altı hafta\", kasımdan ocağa ertelediklerini açıkladı ve beş ilkeli bir AI yasası taslağı önerdi",
+      "ozet": [
+        "Amodei'nin 30 Kasım tarihli \"We Must Pace the Frontier, Part 2\" makalesine göre erteleme \"herhangi bir güvenlik olayı ya da makul bir olay şüphesi nedeniyle değil\", model ağırlıklarının…",
+        "Birkaç saat sonra OpenAI'dan Sam Altman ve Greg Brockman, \"People must remain in control of the future\" başlıklı yazıda süper zekânın insanlara göre ne kadar akıllı olabileceğine \"evrilen…"
+      ],
+      "neden": "Anthropic, önerdiği hız sınırının küçük bir sürümünü deneme olarak kendine uyguluyor: sınırı ileri taşıyan her modelin eğitiminden sonraki ilk 14 gün, model gelecekteki modellerin…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Dario Amodei (makale)",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "ad": "OpenAI (blog)",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Haftalık \"RSA-2048 kırıldı\" söylentisinin arkasındaki çalışma çıktı",
+      "ozet": [
+        "Bağımsız kriptograflardan oluşan Cryptography Incident Review Group'un (CIRG) beyanına göre Anthropic sonuçları 16 Kasım'da gruba gösterdi; saldırı NIST standartlarına uygulandığında…",
+        "30 Kasım tarihli bültende aktardığımız Musk'ın RSA-2048 söylentisine karşın, The Verge ve Wired'a göre çalışma RSA'yı etkilemiyor; King's College London'dan Martin Albrecht Wired'a…"
+      ],
+      "neden": "CIRG, önemin asimptotik olduğunu, standartlar belirli bir yönde büyütülürse kuantum güvenliklerinin \"beklenenden çok daha yavaş\" artacağını ve saldırının yakında iyileştirilmesinin…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "CIRG (beyan)",
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "ad": "Anthropic (GitHub, makaleler ve Lean)",
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        },
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Nvidia, Jensen Huang'ın bugünkü kapalı Kongre ifadesinden önce ihracat kontrolleri uyum programını genişletti",
+      "ozet": [
+        "Nvidia'nın 30 Kasım tarihli bültenine göre baş güvenlik sorumlusu artık doğrudan CEO'ya raporlayacak, istihbarat ve ulusal güvenlik topluluğuyla temas kuracak ve ürün, hizmet ve…",
+        "Huang bugün üç Temsilciler Meclisi komitesine kapalı oturumda, 3 Aralık'ta Senato Bankacılık Komitesi'nde açık oturumda ifade verecek."
+      ],
+      "neden": "TechCrunch'a göre yazılım veriyi doğrudan Nvidia'ya göndermiyor ve kaçak envanteri tek başına tespit edemiyor; amaç verinin ABD Sanayi ve Güvenlik Bürosu (BIS) gibi kurumlarca…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "NVIDIA (basın bülteni)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "AI destekli siber saldırılar üç ülkede kamu ve eğitim sistemlerini vurdu",
+      "ozet": [
+        "College Board'un güvenlik sayfasına göre saldırganlar yeni hesap açma ve CSS Profile (burs/finansal yardım başvurusu) sistemlerine erişti, bir kısım kullanıcının temel hesap bilgilerini…",
+        "Guardian'a göre Kanada hükümetinin Bilgi İşlem Başkanlığı Ofisi (Office of the Chief Information Officer) izinsiz faaliyetin son haftalarda tespit edildiğini, bazı kamu sitelerinin yama…"
+      ],
+      "neden": "Guardian ve BBC'ye göre Burnham, Avam Kamarası'nın Liaison Komitesi'ne \"faaliyetin hızı ve niteliğinin\" saldırının AI destekli olduğunu gösterdiğini, bu ay Ulusal Siber Güvenlik Merkezi'ne…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "College Board (güvenlik güncellemesi)",
+          "url": "https://newsroom.collegeboard.org/securityupdate"
+        },
+        {
+          "ad": "The Guardian (DWP)",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o"
+        },
+        {
+          "ad": "The Guardian (Kanada)",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Amazon, Microsoft 365 ve Google Workspace'e karşı AWS Quick içinde AI ajanlarıyla birlikte çalışmak üzere tasarlanmış Quick Docs, Quick Sheets ve Quick Slides'ı duyurdu",
+      "ozet": [
+        "Amazon'un duyurusuna göre araçlar \"ajan öncelikli mimari\" ve canlı veri bağlantısıyla geliyor: ajanlar dosyada veriyi güncel tutabiliyor, yorum bırakıp yanıtlayabiliyor ve izlenen…"
+      ],
+      "neden": "The Verge'e göre AWS'nin ajan AI başkan yardımcısı Swami Sivasubramanian, Word'ün insan-ajan işbirliği için \"doğru araç olmadığını\" söyledi; kullanıcılar Word, Excel ve PowerPoint…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Amazon (duyuru)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google, arama geçmişini açık tutan kullanıcıların verisini üretken AI eğitiminde kullanma politikasından geri adım attı",
+      "ozet": [
+        "Google'ın 30 Kasım tarihli kısa blog notuna göre yeni ayar \"önümüzdeki aylarda\" dünya genelinde kullanıma sunulacak ve yalnızca gelecekteki etkinliği kapsıyor."
+      ],
+      "neden": "Google geri adımın gerekçesini açıklamadı. TechCrunch'a göre Electronic Frontier Foundation ve Consumer Federation of America politikayı eleştirmişti, Migliaccio & Rathod hukuk bürosu da…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google (blog)",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI, Apple'ın ticari sır davasına karşı dava açtı",
+      "ozet": [
+        "The Verge'e göre 27 Kasım Cuma Kaliforniya'da açılan karşı davada OpenAI, Apple'ın çalışanları kişisel iCloud ve iMessage hesaplarını iş için kullanmaya teşvik ederek hemen her eski…"
+      ],
+      "neden": "Apple temmuzda OpenAI'ın donanım şefi Tang Tan dahil eski çalışanlarının ürün ve tedarik zinciri bilgilerini OpenAI'a taşıdığını iddia etmişti; Bloomberg'in akış özetine göre Apple şimdi…",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+        },
+        {
+          "ad": "Ars Technica (FT aktarımı)",
+          "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Çin, 65 kilogramın üzerindeki bacaklı ve tekerlekli robotlar, robot eklemleri ve robot işletim sistemleri",
+      "ozet": [
+        "Ars Technica'ya göre Çin Ticaret Bakanlığı'nın 30 Kasım tarihli açıklaması ulusal güvenliği gerekçe gösteriyor; kapsamda telsiz/uydu iletişimi olan, aşırı sıcak ve soğukta çalışabilen veya…"
+      ],
+      "neden": "Tesla gibi ABD şirketleri insansı robotlarında Çin'de üretilen parçalara büyük ölçüde dayanıyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Semafor: Nvidia'nın yönetim kurulu, Huang'ın görevden alınıp geri dönmesini ele alış biçimine yönelik eleştiriler üzerine kurula yeni üye eklemeyi veya bazı üyeleri değiştirmeyi…",
+      "ozet": [
+        "İddia: Semafor'a göre kurul, şirketi ve CEO'yu yeterince denetlemediği eleştirisini yatıştırmak için genişleme veya üye değişikliği seçeneklerini tartıyor; resmi bir süreç başlatılmadı ve…"
+      ],
+      "neden": null,
+      "cekince": "İsimsiz kaynaklı haber; Nvidia'nın yorumu yer almıyor, kimlerin değerlendirildiği bilinmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: OpenAI araştırma direktörü Mark Chen",
+      "ozet": [
+        "İddia: The Information'ın akış özetine göre Chen, şirketin bu alanda \"dikkatli adım atması\" gerektiğini söyledi; başlık OpenAI'ın kriptografi araştırmasını \"atılımlar yaklaşırken\" duvarla…",
+        "Bağlam: Haber, Anthropic'in kafes makalelerinin (madde 2) yayımlandığı gün çıktı."
+      ],
+      "neden": null,
+      "cekince": "Şirket içi iletişime dayanan tek kaynaklı basın haberi; OpenAI'ın açıklaması görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Apple, Siri AI'ın güncel haber yanıtları için yerel kuruluşlar dahil çok sayıda yayıncıyla anlaşma yaptı; The Information'a göre ödemeler kullanıma göre bir gelir havuzundan yapılıyor.",
+      "kaynak": "TechCrunch, 30 Kasım"
+    },
+    {
+      "metin": "Mistral, görüntü, video ve çok dilli metni birleştiren 1,2 milyar parametreli açık ağırlıklı gömme modeli Clipstral'ı (Mistral Multimodal Embed) duyurdu.",
+      "kaynak": "Mistral AI, 30 Kasım"
+    },
+    {
+      "metin": "Belçikalı Belfort Labs, tam homomorfik şifrelemeyle çalışan ilk LLM olduğunu söylediği Bel-0'ı üç günlük araştırma önizlemesine açtı; normal bir modelden yaklaşık 70 kat yavaş.",
+      "kaynak": "Wired, 30 Kasım"
+    },
+    {
+      "metin": "Valve, AI destekli oyun demolarındaki artış nedeniyle inceleme sürecinin yetişemediğini söyleyerek şubattaki Steam Next Fest'i iptal etti.",
+      "kaynak": "Ars Technica, 30 Kasım"
+    },
+    {
+      "metin": "Axios'a göre FBI, işletmeler, yerel yönetimler ve kamu hizmetlerini AI destekli saldırılara karşı korumak için \"Countershift\" adlı bir program başlatıyor.",
+      "kaynak": "Axios, 30 Kasım; okunamadı"
+    },
+    {
+      "metin": "Moody's, beş büyük ABD hiper ölçekleyicisi ve CoreWeave'in 2027'de 1 trilyon dolardan fazla harcama yapmasını, bunun borçlanmayı ve kredi verenlerin riskini artırmasını bekliyor.",
+      "kaynak": "Bloomberg, 30 Kasım; akış özeti"
+    }
+  ]
+}
