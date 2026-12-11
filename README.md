@@ -1,6 +1,6 @@
 # Scopewire
 
-Günlük Yapay Zeka Bülteni'nin poster destesi olarak okunduğu web uygulaması: https://scopewire.news/
+Günlük Yapay Zeka Bülteni'nin poster destesi olarak okunduğu web uygulaması: https://thescopewire.com/
 
 Her gün bir deste: kapak, 10 haber posteri ve Radarda. Dört görünüm modu: Newsprint, Terminal, E-paper, OLED.
 

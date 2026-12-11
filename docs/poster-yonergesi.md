@@ -4,7 +4,7 @@ Bu belge, günlük bülteni hazırlayan ajanın bülteni yayımladıktan **sonra
 o günün bültenini Scopewire'ın poster destesi için kısa bir gün dosyasına çevirmek ve yayımlamak.
 Zamanlanmış görevin talimatı kısa tutulur; kurallar burada yaşar ve sürümlenir.
 
-Yayın: https://scopewire.news/ · Depo: `scopewire-app` · Bültenin kaynağı: `mndemirel-byte/ai-bulten` · Saat dilimi: Europe/Istanbul
+Yayın: https://thescopewire.com/ · Depo: `scopewire-app` · Bültenin kaynağı: `mndemirel-byte/ai-bulten` · Saat dilimi: Europe/Istanbul
 
 ## İlke: önce bülten, sonra poster
 
@@ -48,7 +48,7 @@ node scripts/markdown-cevir.mjs <ai-bulten>/_posts/${TARIH:0:7}/$TARIH-gunluk-bu
 node scripts/dogrula.mjs data/$TARIH.json
 ```
 
-Push'tan ~2 dakika sonra `https://scopewire.news/data/index.json` adresini kontrol et; ilk kayıtta bugünün tarihi
+Push'tan ~2 dakika sonra `https://thescopewire.com/data/index.json` adresini kontrol et; ilk kayıtta bugünün tarihi
 görünmeli. Görünmüyorsa 2 dakika bekleyip bir kez daha dene.
 
 ## Kısaltma kuralları
@@ -116,4 +116,4 @@ Mevcut günlük talimatın **sonuna** eklenir; öncesi değişmez:
 > dosyasını oku ve "Günlük akış" bölümünü adım adım uygula: bugünün bültenini poster gün dosyasına çevir,
 > dogrula.mjs'ten geçir ve doğrudan main dalına push et. claude/ önekli dal veya PR açma. Bülten yayımlanamadıysa bu adımı
 > atla. Bu adımdaki bir hata bülteni etkilemez; ai-bulten reposuna bu adımda dokunma. Özet mesajına bir satır ekle:
-> poster verisinin durumu (yayımlandı / yedek çıktı kullanıldı / başarısız) ve scopewire.news bağlantısı.
+> poster verisinin durumu (yayımlandı / yedek çıktı kullanıldı / başarısız) ve thescopewire.com bağlantısı.

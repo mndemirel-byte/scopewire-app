@@ -12,7 +12,7 @@ herkese açık bir web uygulamasıdır. Bülteni üreten ai-bulten sitesinden ay
 
 - Her gün bir deste: kapak, 10 haber posteri, Radarda.
 - Dört görünüm modu: Newsprint, Terminal, E-paper, OLED.
-- Adres: scopewire.news (Vercel). Depo: `scopewire-app` (public).
+- Adres: thescopewire.com (Vercel). Depo: `scopewire-app` (public).
 
 ## Durum
 

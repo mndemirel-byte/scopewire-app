@@ -31,9 +31,9 @@ Not: ücretsiz planın ticari kullanım koşullarını kendi durumunuza göre ko
 
 ## 3. Alan adı
 
-1. Vercel projesinde **Settings → Domains** altına `scopewire.news` ekleyin (isterseniz `www` de).
+1. Vercel projesinde **Settings → Domains** altına `thescopewire.com` ekleyin (isterseniz `www` de).
 2. Vercel'in gösterdiği DNS kayıtlarını alan adını aldığınız yerde girin.
-3. Sertifika hazır olunca `https://scopewire.news/` açılmalı.
+3. Sertifika hazır olunca `https://thescopewire.com/` açılmalı.
 
 ## 4. Zamanlanmış görev
 
@@ -47,7 +47,7 @@ Not: ücretsiz planın ticari kullanım koşullarını kendi durumunuza göre ko
 - **Yedek yol:** GitHub'da **Actions → Yedek poster verisi → Run workflow**. O günün dosyası zaten varsa
   "zaten var" deyip çıkar; yoksa bültenden üretip gönderir.
 - **Ajan:** Görevi bir kez elle çalıştırın. Özet mesajındaki poster satırına ve
-  `https://scopewire.news/data/index.json` içindeki ilk tarihe bakın.
+  `https://thescopewire.com/data/index.json` içindeki ilk tarihe bakın.
 
 ## Yerelde çalıştırma
 
