@@ -43,6 +43,26 @@ Site https://thescopewire.com adresinde yayında. Ajan ilk gün dosyasını 12 A
   - Logo her mod için ayrı dosyadır; turuncu çizgi dört modda da aynı kalır. Renk filtresi kullanılmaz.
   - Üst satırda logo yoktur; mod düğmeleri ve Tam ekran düğmesi vardır.
 
+## Ana ekran uygulaması (PWA)
+
+`manifest.webmanifest` içinde `display: standalone`; `sw.js` önce ağdan, olmazsa önbellekten sunar (`scopewire-v1`).
+Çevrimiçi telefonda yeni CSS ve JS bir sonraki açılışta gelir; önbellek sürümünü değiştirmek gerekmez.
+
+iOS ayarları (11 Aralık 2026):
+
+- **`viewport-fit=cover`** (`index.html`): sayfa çentiğin ve ana ekran çubuğunun altına uzanır; güvenli alanlar
+  sayfanın sorumluluğundadır. Bu yüzden:
+  - `body` sol ve sağda `env(safe-area-inset-left/right)` payı alır (yatay tutulan iPhone'da çentik için; tarayıcıda da geçerli).
+  - Tam ekrandan çıkış düğmesi `.fsx` konumuna `safe-area-inset-top/right` eklenir.
+  - Yeni bir `position: fixed` öğe eklenirse o da güvenli alan payı almalıdır.
+- **Üst ve alt boşluk** (yalnızca `display-mode: standalone`): `calc(20px + env(safe-area-inset-top/bottom))`.
+- **`apple-mobile-web-app-status-bar-style: black-translucent`**: arka plan durum çubuğunun arkasına uzanır;
+  durum çubuğu yazısı her zaman beyazdır. iOS bu etiketi yalnızca ana ekrana eklerken okur; değişirse uygulama
+  silinip yeniden eklenmelidir.
+- **Koyu şerit**: beyaz yazı açık modlarda okunmadığı için standalone'da durum çubuğu yüksekliğinde bir `body::before`
+  şeridi vardır. Rengi `--sb` değişkeninden gelir: varsayılan `var(--ink)` (Newsprint, E-paper), Terminal ve OLED'de
+  `transparent`. Yeni bir koyu mod eklenirse `--sb: transparent` listesine eklenmelidir; açık modlar kendiliğinden şerit alır.
+
 ## Repo yapısı
 
 | Yol | İçerik |
@@ -85,12 +105,14 @@ Site https://thescopewire.com adresinde yayında. Ajan ilk gün dosyasını 12 A
 - 66 günün tamamı denetimden geçti.
 - 66 gün × 12 poster, dört modda ve iki ekran boyutunda (1280×800, 390×780) tarandı; taşan poster yok.
 - Derin bağlantı, Arşiv'den gün seçimi, Bugün, hata durumu ve service worker kaydı yerel sunucuda denendi.
-- Denenmeyenler: gerçek dokunmatik cihaz, Vercel üzerinde derleme, yedek iş akışının GitHub'da çalışması,
-  ajanın ikinci adımı.
+- Vercel'de derleme ve `main` push'larında otomatik dağıtım çalışıyor (~3 sn).
+- Yedek iş akışı GitHub'da elle tetiklendi ("zaten var" yolu); üretim adımları yerelde, push edilmeden denendi.
+- Denenmeyenler: gerçek dokunmatik cihaz, iPhone'da ana ekran uygulamasının güvenli alanları ve durum çubuğu şeridi,
+  yedek iş akışının Actions içinden push etmesi, ajanın ikinci adımı (ilk çalışma 12 Aralık 04:40).
 
 ## Sıradaki adımlar
 
-1. `docs/KURULUM.md` adımları: GitHub deposu, Vercel, alan adı, zamanlanmış görev.
+1. iPhone'da ana ekran uygulamasını dört modda denemek: üst ve alt boşluk, durum çubuğu şeridi, yatay kullanım.
 2. İlk hafta ajanın gün dosyalarını izlemek; kısaltma kurallarını gerekirse yönergede düzeltmek.
 3. 2. aşama: e-posta aboneliği. ai-bulten'in RSS beslemesi (`/feed.xml`) bir bülten servisine bağlanarak başlanabilir.
    Kişisel veri toplandığı için açık rıza, abonelikten çıkma ve aydınlatma metni gerekir.
