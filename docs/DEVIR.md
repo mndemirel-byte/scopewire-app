@@ -18,11 +18,11 @@ herkese açık bir web uygulamasıdır. Bülteni üreten ai-bulten sitesinden ay
 
 | Aşama | Kapsam | Durum |
 |---|---|---|
-| 1 | Veriden beslenen okuyucu, şema ve denetim, arşiv çevrimi, ana ekrana eklenebilme, Vercel ayarı, yedek iş akışı, ajan yönergesi | Kod yazıldı ve yerelde denendi; kurulum adımları (`docs/KURULUM.md`) bekliyor |
+| 1 | Veriden beslenen okuyucu, şema ve denetim, arşiv çevrimi, ana ekrana eklenebilme, Vercel ayarı, yedek iş akışı, ajan yönergesi | Yayında (11 Aralık 2026); kurulum tamamlandı (`docs/KURULUM.md`) |
 | 2 | E-posta aboneliği ve bülten gönderimi | Başlanmadı |
 | 3 | Bildirim | Başlanmadı |
 
-Kurulum adımları tamamlanana kadar site yayında değildir ve ajan henüz gün dosyası göndermiyor.
+Site https://thescopewire.com adresinde yayında. Ajan ilk gün dosyasını 12 Aralık 2026 04:40'ta gönderecek; o güne kadarki günler arşiv çevriminden gelir (aşağıda "Arşiv").
 
 ## Kesinleşen kararlar
 
