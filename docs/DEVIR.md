@@ -74,7 +74,7 @@ Kurulum adımları tamamlanana kadar site yayında değildir ve ajan henüz gün
 ## ai-bulten hakkında bilinenler
 
 - Depo `mndemirel-byte/ai-bulten` (public), Jekyll + GitHub Pages. Bültenler
-  `_posts/YYYY-AA/YYYY-AA-GG-gunluk-bulten.md`; her gün ~09:00'da (İstanbul) yayımlanır.
+  `_posts/YYYY-AA/YYYY-AA-GG-gunluk-bulten.md`; her gün 04:40'ta (İstanbul) başlayan görevle ~04:50'de yayımlanır.
 - Ajan bir Claude zamanlanmış görevidir; kuralları `docs/bulten-yonergesi.md`, denetleyicisi `scripts/dogrula.py`.
   Doğrudan `main` dalına gönderir.
 - Biçim sabittir: üç bölüm, 10 madde, etiketli satırlar (Neden önemli, Çekince, Kaynağın niteliği, Kaynak),
