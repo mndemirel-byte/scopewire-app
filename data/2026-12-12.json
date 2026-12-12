@@ -1,0 +1,264 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-12",
+  "kapsam": "10 Aralık 2026 ~16:40 – 12 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "OpenAI, GPT-6.3 Astra'yı kullanıma sundu",
+    "Maryland siber saldırılar nedeniyle OHAL ilan etti",
+    "Huang soruşturması Ticaret Bakanlığı'na uzanıyor"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI yeni amiral gemisi modeli GPT-6.3 Astra'yı çıkardı: ses ve videoyu doğrudan işliyor, saatlerce çalışan \"persistent\" mod geldi",
+      "ozet": [
+        "OpenAI'ın 11 Aralık tarihli duyurusuna göre GPT-6.3 Astra, ChatGPT ve Codex'te Plus, Pro, Business, Edu ve Enterprise kullanıcılarına, API'de ise `gpt-6.3-astra` adıyla açılıyor.",
+        "Model sesi ve videoyu döküm ya da tek tek kareler üzerinden değil, doğrudan token olarak işliyor.",
+        "Yeni \"persistent\" mod, modelin tek bir istek üzerinde saatlerce, kimi zaman bir günden uzun çalışmasına izin veriyor."
+      ],
+      "neden": "Duyurudaki tabloda model Terminal-Bench 4.1'de yüzde 67,3 ile Claude Opus 5.5 ve Claude Fable 5.2'nin (yüzde 65,8) önünde; AA Intelligence Index ve FrontierCode-AA'da ise Claude Fable 5.2 önde.",
+      "cekince": "OpenAI'a göre model siber güvenlikte \"kritik\" eşiğinde ve çoğunlukla düşük ciddiyetli durumlarda uyarılara rağmen devam etmeye daha yatkın çıktı.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Maryland, AI destekli olduğundan şüphelenilen siber saldırılar nedeniyle olağanüstü hal ilan etti",
+      "ozet": [
+        "The Guardian'a göre Vali Wes Moore cuma günü olağanüstü hal ilan etti ve bu adımı atan ilk vali oldu.",
+        "Eyalet işsizlik sigortası portalını geçici olarak kapattı; siber güvenlik uzmanı Ulusal Muhafız personeli görevlendirildi.",
+        "Bloomberg'in akış özetine göre Başkan Trump cuma günü siber savunmada AI kullanımını artırmayı amaçlayan bir memorandum imzaladı; makale ve belge okunamadı."
+      ],
+      "neden": "The Guardian'a göre altı günde en az 17 eyaletin sistemi hedef alındı, en az yedi eyalet portalını kapattı; Semafor'a göre Avustralya'da en az 20 büyük şirket ve iki kamu kurumu saldırıya uğradı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Huang'ın kapalı oturumu vekilleri ikna etmedi; soruşturma Ticaret Bakanlığı'nın ihracat denetimine genişliyor",
+      "ozet": [
+        "TechCrunch'ın aktardığı WSJ haberine göre vekiller, Nvidia'nın Megaspeed sorununu Ticaret Bakanlığı'nın ihracat kontrollerine dair daha geniş bir soruşturmaya dönüştürüyor.",
+        "Cumhuriyetçi Pat Fallon oturumdan sonra \"suç mu yoksa inanılmaz bir ihmal mi bilmiyorum\" dedi.",
+        "The Verge'e göre Senatör Elizabeth Warren, Huang'ın Meclis ve Senato'da tutarsız ifade verdiğini söyledi.",
+        "BBC'ye göre Huang, yeminli ifadesinde güvenlik iznini ne zaman aldığını ve düzeyini hatırlamadığını söyledi."
+      ],
+      "neden": "Semafor'a göre Ticaret Bakanı Howard Lutnick, gelecek haftaki Senato ifadesi öncesinde Hazine Bakanı Scott Bessent'in rolüne işaret ediyor; Hazine sözcüsü Bessent'in suçlanmasını \"imkansız\" diye niteledi.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (WSJ aktarımı)",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google DeepMind, elektrik şebekesindeki sıkışıklığı milisaniyelerde hafifleten iki model tanıttı",
+      "ozet": [
+        "Google DeepMind'ın 11 Aralık tarihli yazısına göre CANOS-PST faz kaydırıcı transformatörlerin ayarlarını, CANOS-Switch ise trafo merkezlerindeki anahtarların durumunu öneriyor.",
+        "Binden fazla trafo merkezli sentetik bir ağda CANOS-PST hat aşırı yüklerini yüzde 31 azalttı ve geleneksel optimizasyonla aynı sonuca 100–1.000 kat hızlı ulaştı.",
+        "CANOS-Switch aşırı yükleri yüzde 21 düşürdü."
+      ],
+      "neden": "Yazıya göre şebeke sıkışıklığının maliyeti 2025'te ABD'de 17 milyar doları aştı; operatörler bugün çoğunlukla pahalı üretim ayarlamalarına başvuruyor.",
+      "cekince": "Sonuçlar simülasyonlardan geliyor; DeepMind, modellerin kontrol odalarında kullanılmadan önce uzmanlarca çevrimdışı test edilmesi gerektiğini yazdı.",
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "OpenAI: Mozilla, GPT-6 Cyber ile üç haftada Firefox'ta 146 hata buldu",
+      "ozet": [
+        "OpenAI'ın 11 Aralık tarihli müşteri yazısına göre Mozilla, GPT-6 Cyber ile güncel Firefox kodunda yaklaşık üç haftada 146 hata buldu; bunların 17'si yüksek ciddiyetteydi.",
+        "2023'te düzeltilen hatalardan türetilen 198 hedefli bir varyant taraması 14 yeni hata çıkardı.",
+        "Bulgunun Firefox'u çökerten bir test üretmesi gerekiyor, ikinci bir ajan geçerliliği denetliyor; yamayı iki mühendis inceliyor."
+      ],
+      "neden": "Aynı sınıftaki modeller saldırılarda da kullanılıyor; bu yazı savunma tarafındaki kullanımı gösteriyor.",
+      "cekince": "Rakamlar Mozilla'dan Brian Grinstead'e dayanıyor ve OpenAI'ın kendi yayınında aktarılıyor; bağımsız bir denetim ya da ham veri yok.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google'ın SynthID Detector'ı artık C2PA içerik kimliklerini de denetliyor",
+      "ozet": [
+        "Google'ın duyurusuna göre SynthID Detector, yüklenen görsel, video ve seslerde SynthID filigranlarının yanında C2PA Content Credentials bilgisini de kontrol ediyor.",
+        "HeyGen yeni SynthID ortağı oldu; diğer ortaklar OpenAI, NVIDIA, Kakao ve Apple.",
+        "Google Cloud, Verify AI API'yi görseller için genel kullanıma açtı."
+      ],
+      "neden": "The Verge'e göre SynthID'yi yalnızca birkaç şirket destekliyor; C2PA ise Adobe Photoshop ile Canon, Nikon ve Sony kameraları dahil daha geniş bir araç listesinde bulunuyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Teksas'ta planlanan veri merkezlerinin çoğunun henüz müşterisi yok; piyasalarda AI yatırımı kaygısı büyüdü",
+      "ozet": [
+        "FT'nin akış özetine göre eyalet şebeke operatörünün verileri, Teksas'ta önerilen veri merkezlerinin çoğunluğunun müşterisi olmadığını gösterdi; makale okunamadı.",
+        "Bloomberg'in akış özetine göre aynı şebeke anketi, veri merkezleri için en az 167 milyar dolarlık saha içi elektrik üretimi planı saptadı.",
+        "Bloomberg'in bir başka akış özetine göre AI hisseleri cuma günü toparlandı."
+      ],
+      "neden": "Semafor'a göre yatırımcılar altyapı harcamalarının hızından ve gelire dönüşmemesinden kaygılı; Teksas verisi teknoloji hisselerindeki satışı besledi.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/11/2026/markets-tank-as-ai-fears-spread-with-us-stock-futures-set-for-further-declines"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Araştırma: Musk'ın Memphis veri merkezini besleyen gaz türbinlerinin kirliliği uydudan saptandı",
+      "ozet": [
+        "The Guardian'a göre MIT ve Carbon Mapper araştırmacıları, SpaceXSI'ın Colossus 2 veri merkezini besleyen Southaven türbinlerinin üzerinde bir azot dioksit bulutu saptadı.",
+        "Bulut sekiz ayda konut bölgelerine ve Memphis'e doğru yayıldı; çalışma PNAS'ta yayımlandı.",
+        "The Guardian'a göre EPA ocak ayında şirketin türbin kullanımını hukuka aykırı bulmuştu; SpaceXSI hava kalitesini bozduğunu reddediyor."
+      ],
+      "neden": "Araştırmacılara göre tesisin 69 türbininden 14'üne Temmuz 2026 itibarıyla azot oksitlerin yüzde 90'ından fazlasını giderebilen SCR sistemi takılmıştı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/elon-musk-mississippi-data-center-wall-d5bd04d3"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Axios: AI'ın \"yumuşak devletleştirilmesi\" görüşülüyor, araştırmacıların güvenlik izni engel olabilir; haber isimsiz kaynaklara dayanıyor",
+      "ozet": [
+        "TechCrunch'ın aktardığı Axios haberine göre ABD'li yetkililer ve AI şirketleri, sınır araştırmaları ulusal güvenlik sırrı sayabilecek bir modeli özel olarak görüşüyor.",
+        "Seçenekler arasında şirketlere ulusal güvenlik personeli yerleştirmek ve en gelişmiş modellerin yayımı için federal onay şartı var.",
+        "Axios'un akış özetine göre üst düzey araştırmacıların birçoğu, geçmişleri ya da yaşam tarzları nedeniyle en hassas güvenlik iznini almakta zorlanır."
+      ],
+      "neden": null,
+      "cekince": "Haber adı verilmeyen sektör ve hükümet kaynaklarına dayanıyor; resmi teyit yok, Axios makalesi okunamadı ve şirketlerin tutumu bilinmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Axios aktarımı)",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai"
+        },
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "WSJ: OpenAI dördüncü çeyrekte kurumsal ürün satış hedefinin yüzde 42 gerisinde kaldı; şirketten resmi teyit yok",
+      "ozet": [
+        "Bloomberg'in aktardığı WSJ haberine göre OpenAI, dördüncü çeyrekte kurumsal ürününde satış hedefini yüzde 42 ıskaladı.",
+        "WSJ'nin akış özetine göre yöneticiler GPT-6.2 Astra'nın kötü karşılandığını kabul etti ve satış büyümesinin yeni modelle yeniden hızlanmasını umuyor.",
+        "GPT-6.3 Astra aynı gün çıktı."
+      ],
+      "neden": null,
+      "cekince": "İddia WSJ'nin gördüğü mali verilere dayanıyor; iki makale de okunamadı, OpenAI'ın yanıtı özetlerde yer almıyor ve resmi teyit yok.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (WSJ aktarımı)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Anthropic kurucu ortağı Tom Brown ve eşi, kişisel Anthropic hisselerini Trump Accounts üzerinden yaklaşık 20 milyon ABD'li çocuğa bağışlayacak.",
+      "kaynak": "Axios, 11 Aralık"
+    },
+    {
+      "metin": "ABD Ticaret Bakanlığı, kuantum bilişimle ilgili dört teknoloji türü için ihracat lisansı kuralı yayımladı.",
+      "kaynak": "The Information, 11 Aralık"
+    },
+    {
+      "metin": "Palantir, Mira Murati'nin Thinking Machines Lab'i ile kurumsal AI ortaklığı kurdu.",
+      "kaynak": "The Information, 10 Aralık"
+    },
+    {
+      "metin": "Çip ihracatına ilişkin iki partili AI güvenlik tasarıları savunma bütçesi yasasında takıldı.",
+      "kaynak": "Axios, 11 Aralık"
+    },
+    {
+      "metin": "Graphcore'un kurucusu Nigel Toon, AI veri merkezleri için ağ teknolojisi geliştiren yeni bir girişim kurdu.",
+      "kaynak": "Financial Times, 11 Aralık"
+    }
+  ]
+}
