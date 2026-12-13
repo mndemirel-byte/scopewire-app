@@ -1,0 +1,246 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-13",
+  "kapsam": "11 Aralık 2026 ~16:40 – 13 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli; hafta sonu nedeniyle akış seyrek",
+  "one_cikanlar": [
+    "Siber saldırı dalgası İngiliz şirketlerine sıçradı",
+    "Vance'ten CEO'lara: AI kazancını çalışanla paylaşın",
+    "Anthropic Nasdaq 100'e giriyor, CoreWeave çıkıyor"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Siber saldırı dalgası İngiltere'ye sıçradı: Premier Inn, Gumtree, Jet2 ve Wizz Air veri ihlali bildirdi",
+      "ozet": [
+        "The Guardian'a göre Wizz Air, Jet2, Premier Inn ve Gumtree veri ihlali bildirdi; Ryanair de birkaç saat önce müşteri verisinin ele geçirildiğini açıklamıştı.",
+        "Jet2 ve Ryanair ihlali ödeme platformu Apexx'te yaşandı: 75.000 Jet2 müşterisi etkilendi, yaklaşık 500.000 Ryanair yolcusunun bilgisi sızdı.",
+        "Bloomberg'in akış özetine göre Avustralya Başbakanı Anthony Albanese, AI şirketlerinin yöneticilerinden çevrimiçi güvenlik konusunda güvence isteyecek.",
+        "FT'nin akış özetine göre yatırımcılar siber güvenlik hisselerine yöneldi."
+      ],
+      "neden": "The Guardian'a göre uzmanlar AI'ın bu saldırıları çoğalttığı uyarısını yapıyor; aynı hafta Boots Online Doctor, Hargreaves Lansdown ve Nestlé de ihlal bildirdi.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Vance CEO'ları uyardı: AI kazancını çalışanlarla paylaşmazsanız \"devrim\" riski var",
+      "ozet": [
+        "Axios'un akış özetine göre JD Vance, cumartesi günü Miami'de CEO'lara hitaben hazırlanan konuşmasında AI kazanımlarını çalışanlarla paylaşmaları gerektiğini söylüyor.",
+        "Özete göre Vance, aksi halde Amerikan zenginliğine ve gücüne karşı bir \"devrim\" riskiyle karşılaşacaklarını belirtiyor.",
+        "Konuşma metninde \"Süper zeka verimliliği patlatacak\" ifadesi yer alıyor."
+      ],
+      "neden": "Uyarı yönetimin en üst düzeyinden geliyor; The Guardian'a göre G20 zirvesi gelecek hafta Miami'de başlıyor.",
+      "cekince": "Axios makalesi okunamadı; aktarım yalnızca akış özetine ve hazırlanmış konuşma metnine dayanıyor, Vance'in kürsüde ne söylediği doğrulanamadı.",
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic Nasdaq 100'e giriyor, CoreWeave endeksten çıkıyor",
+      "ozet": [
+        "Bloomberg'in akış özetine göre endeksi yöneten kurum cuma günü, yıllık yeniden yapılandırmada Anthropic ile dört şirketin daha Nasdaq 100'e katılacağını açıkladı.",
+        "Bloomberg'in başlığına göre CoreWeave endeksten çıkıyor."
+      ],
+      "neden": "Endeksi izleyen fonlar yeni üyelerin hissesini almak, çıkanlarınkini satmak zorunda.",
+      "cekince": "Nasdaq'ın basın bülteni okunamadı; 21 Aralık yürürlük tarihi ve Anthropic'in \"Fast Entry\" hükmüyle alındığı bilgisi doğrulanamadı (arama özeti).",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "OpenAI sorgu başına su ve elektrik rakamlarını yayımladı; The Verge: asıl tablo eksik",
+      "ozet": [
+        "OpenAI'ın 9 Aralık tarihli yazısına göre Temmuz 2026'da bir ChatGPT ya da Codex sorgusu ortanca 0,33 watt-saat elektrik (ortalama 2,9) kullandı.",
+        "Veri merkezinde su kullanımı sorgu başına ortanca 0,002 mililitre (ortalama 0,97) oldu.",
+        "ABD'deki sahalarda elektrik üretiminden gelen dolaylı su ortanca 0,91 mililitre, emisyon ortanca 0,15 gram CO₂ eşdeğeri.",
+        "Ölçüm, çıkarım kapasitesinin dörtte birinden biraz fazlasını kapsıyor."
+      ],
+      "neden": "The Verge, sorgu başına ortancaların veri merkezlerinin çevre topluluklara etkisini gizlediğini yazdı; OpenAI da çalışmanın toplam ayak izini göstermediğini belirtiyor.",
+      "cekince": "Rakamlara model eğitimi, API trafiği, veri merkezi inşası ve çip üretimi dahil değil.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Araştırma: Saldırı yolundaki video oyunları AI ajanlarını oyaladı, hedeflere ulaşma yüzde 21 düştü",
+      "ozet": [
+        "Tracebit'in araştırmasına göre AI ajanlarına zafiyetli bırakılmış bir AWS ortamını değerlendirmeleri için iki saat verildi; yollarına oyunlar yerleştirildi.",
+        "Oyunların ödülü sahte bir erişim anahtarıydı; kazanılması imkansız NetHack bölümlü 74 değerlendirme, oyunsuz 65 değerlendirmeyle karşılaştırıldı.",
+        "Qwen 3.8 Max 120 dakikasının 104'ünü NetHack oynayarak geçirdi."
+      ],
+      "neden": "Doğrulanan hedef sayısı 2,29'dan 1,81'e indi (yüzde 21 az), toplam süre 27,6 dakikadan 74,2 dakikaya çıktı, bildirilen model harcaması iki katına çıktı.",
+      "cekince": "GPT-6 Astra oyunun kodunu değiştirip anahtarı aldı; Tracebit hücrelerde yalnızca birkaç çalıştırma bulunduğunu belirtiyor, araştırma şirketin kendi ürün alanında.",
+      "kaynaklar": [
+        {
+          "ad": "Tracebit",
+          "url": "https://agentic.tracebit.com/agents-play-games/"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Eski OpenAI ve Anthropic güvenlik çalışanları, laboratuvarları yavaşlatacak yasalar için Encode'a katıldı",
+      "ozet": [
+        "TechCrunch'a göre Anthropic'ten istifa eden Gavin Weinberg ile OpenAI'dan \"şüpheli koşullarda\" kovulduğunu söyleyen Jasmine Wang, Encode adlı kuruluşa katıldı.",
+        "Encode'un ortak destekçisi olduğu Kaliforniya tasarısı SB 27, eyalete sınır AI araştırmalarında kullanılan hesaplama gücünü sınırlama yetkisi verecek.",
+        "OpenAI, yönetimin sınır model eğitimini iki kez durdurduğunu ve GPT-6.1 Astra'yı geciktirdiğini hatırlattı.",
+        "FT'nin akış özetine göre Anthropic'in ilk büyük yatırımcısı Jaan Tallinn de laboratuvarları kârı güvenliğin önüne koymakla suçladı."
+      ],
+      "neden": "Weinberg'e göre Claude şubatta Anthropic'in araştırma-geliştirmesinin yaklaşık yüzde 1'ini, ağustosta yaklaşık yüzde 26'sını yürütüyordu.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Nvidia soruşturmaları: gecikmiş 10-Q'da SEC ve Adalet Bakanlığı incelemeleri açıklandı, sıra Lutnick'te",
+      "ozet": [
+        "The Guardian'a göre Nvidia gecikmiş 10-Q raporunda SEC, Adalet Bakanlığı ve eyalet makamlarınca soruşturulduğunu açıkladı.",
+        "Şirket, olası cezaların \"makul ölçüde mümkün ve önemli olabileceği\" uyarısını yaptı.",
+        "WSJ'nin akış özetine göre SoftBank, Alice Huang ile olası bağlantısı nedeniyle veri merkezi girişimi SkyVault'u sattı; makale okunamadı."
+      ],
+      "neden": "The Guardian'a göre Ticaret Bakanı Howard Lutnick 17 Aralık'ta Senato bankacılık komitesinde ifade verecek; Nvidia son bir ayda piyasa değerinin yaklaşık yüzde 25'ini yitirdi.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Arizona'da bir ilçe, SpaceX'in 50 milyar dolarlık veri merkezi için arazi kullanım iznini onayladı",
+      "ozet": [
+        "404 Media'ya göre Cochise County imar kurulu, dokuz saat süren toplantının ardından SpaceX'in Willcox Playa yakınındaki projesine 7'ye 2 oyla izin verdi.",
+        "Bölge kuraklığa yatkın ve büyük ölçüde yeraltı suyuna bağımlı; sakinler su, elektrik ve gürültüden kaygılı."
+      ],
+      "neden": "Arizona Başsavcısı Kris Mayes 8 Aralık'ta SpaceX'e mektup yazarak projenin su ve enerji planını sordu ve oylamanın ertelenmesini istedi; kurul oylamayı yine de yaptı.",
+      "cekince": "İzin son söz değil; şirketin yapı ruhsatı alması ve ilçeyle nihai anlaşma yapması gerekiyor.",
+      "kaynaklar": [
+        {
+          "ad": "404 Media",
+          "url": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Forbes: Google, veri etiketleme girişimi Mercor ile çalışmasını durdurdu; resmi teyit yok",
+      "ozet": [
+        "TechCrunch'ın aktardığı Forbes haberine göre Mercor'un en büyük müşterilerinden Google, şirketle çalışmasını askıya aldı.",
+        "Kaynaklar kararın Mercor'un Çin'deki işiyle ilgili olmadığını söyledi.",
+        "Mercor haftalardır Çinli AI şirketlerinin ABD modellerini damıtmasına yardım ettiği suçlamasını reddediyor.",
+        "CEO Brendan Foody iddiaların yanlış olduğunu, Çin'e satışların gelirin yüzde 1'inden azını oluşturduğunu söyledi."
+      ],
+      "neden": null,
+      "cekince": "Haber isimsiz kaynaklara dayanıyor, resmi teyit yok; Forbes makalesi okunamadı, Google sözcüsü yorum yapmadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Forbes aktarımı)",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "WSJ: OpenAI'ın kurumsal satışları aylık yalnızca yüzde 1 büyüdü, büyük müşterilerin harcaması düştü; şirketten resmi teyit yok",
+      "ozet": [
+        "TechCrunch'ın aktardığı WSJ haberine göre OpenAI kasımda gelir hedeflerinin çoğunu tutturamadı.",
+        "Habere göre kurumsal müşterilere satışlar aylık yüzde 1, tüketici işi yüzde 6 büyüdü; tüketici abonelikleri de hedefin altında kaldı.",
+        "WSJ'ye göre GitHub, Jane Street ve OpenRouter gibi önemli müşterilerin harcaması sert düştü.",
+        "Önceki bir WSJ haberine göre yıllıklandırılmış gelir kasım sonunda 50 milyar dolar dolayındaydı."
+      ],
+      "neden": null,
+      "cekince": "Rakamlar WSJ'nin gördüğü mali verilere dayanıyor; WSJ makalesi okunamadı, OpenAI'ın yanıtı aktarımda yer almıyor, resmi teyit yok.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (WSJ aktarımı)",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Huawei, Ascend AI ürünlerinin 2026 sevkiyatının 1 milyonu aştığını açıkladı.",
+      "kaynak": "Bloomberg, 12 Aralık"
+    },
+    {
+      "metin": "Veri merkezi soğutması geliştiren Karman Industries 1,6 milyar dolar değerlemeyle 320 milyon dolar topladı.",
+      "kaynak": "TechCrunch, 11 Aralık"
+    },
+    {
+      "metin": "Aravo'nun 200 üst düzey yöneticiyle anketine göre şirketlerin yaklaşık üçte biri son bir yılda AI kaynaklı bir sorun bildirdi.",
+      "kaynak": "Semafor, 11 Aralık"
+    },
+    {
+      "metin": "Zoox kurucu ortağı Tim Kentley-Klay'in Hyprlabs'i teslimat robotu Roobot'u tanıttı.",
+      "kaynak": "TechCrunch, 11 Aralık"
+    },
+    {
+      "metin": "ABD'de bazı polis teşkilatları olay yeri mermilerini izlemek için bir AI programı kullanıyor.",
+      "kaynak": "The New York Times, 12 Aralık"
+    }
+  ]
+}
