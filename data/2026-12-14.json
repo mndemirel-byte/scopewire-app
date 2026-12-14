@@ -1,0 +1,247 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-14",
+  "kapsam": "12 Aralık 2026 ~16:40 – 14 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli; pazar günü nedeniyle akış seyrek",
+  "one_cikanlar": [
+    "G20 liderleri AI şirketlerinden siber çözüm istedi",
+    "Anthropic anketi: En büyük talep daha güvenli AI",
+    "Pew: Amerikalıların yüzde 72'si AI fazla hızlı diyor"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "G20 Miami'de başlıyor: Liderler AI şirketlerinden siber saldırılara karşı \"çözüm\" istedi",
+      "ozet": [
+        "The Guardian'a göre Avustralya, Kanada, Almanya ve Meksika liderleri pazar günü Miami'de Sam Altman, Dario Amodei ve Sundar Pichai ile görüştü.",
+        "Liderler, şirketlerden sınır AI modelleriyle güçlenen siber saldırılara karşı hükümetlere yardım etmelerini istedi.",
+        "Avustralya Başbakanı Anthony Albanese şirketlerin \"hızlandırıcı değil, çözüm\" olması gerektiğini söyledi.",
+        "The Guardian'a göre Donald Trump AI'a düzenleme getirilmesine karşı çıkıyor; Mark Carney ise AI risklerini izleyecek bir \"teknoloji istikrar kurulu\" öneriyor."
+      ],
+      "neden": "Semafor'a göre şüpheli siber saldırılar ABD'de 17 eyalette işsizlik ve bordro hizmeti veren kamu sitelerini devre dışı bıraktı; konu artık zirvenin ana gündemi.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic 490.074 kullanıcıyla görüştü: En sık dile getirilen talep daha güvenli AI",
+      "ozet": [
+        "The Anthropic Institute'un 10 Aralık'ta yayımladığı çalışmaya göre 180 ülkeden 490.074 Claude ve Claude Code kullanıcısıyla yaklaşık 15 dakikalık görüşmeler yapıldı.",
+        "Yanıtların yüzde 32'si AI'ın daha güvenli geliştirilmesini, yüzde 27'si erişimin iyileştirilmesini istedi.",
+        "Yüksek gelirli ülkelerde katılımcıların yaklaşık yüzde 6'sı AI geliştirmenin yavaşlatılmasını ya da durdurulmasını açıkça istedi."
+      ],
+      "neden": "Sonuçlar ülke gelirine göre ayrışıyor: Kuzey Amerika, Batı Avrupa ve Okyanusya'da ilk talep güvenlik; Afrika, Latin Amerika, Orta Doğu ve Güney Asya'da daha ucuz ve erişilebilir AI.",
+      "cekince": "Şirket örneklemin temsili olmadığını kabul ediyor: yalnızca kendi kullanıcıları katıldı, katılım gönüllüydü ve yanıtları Claude sınıflandırdı.",
+      "kaynaklar": [
+        {
+          "ad": "The Anthropic Institute",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Düzenleme çağrıları çoğalıyor; Pew: Amerikalıların yüzde 72'si AI'ın fazla hızlı ilerlediğini düşünüyor",
+      "ozet": [
+        "Pew Research Center'ın 9 Aralık tarihli raporuna göre ABD'li yetişkinlerin yüzde 72'si AI'ın fazla hızlı ilerlediğini söylüyor; şubatta bu oran yüzde 63'tü.",
+        "AI'ın çevreye olumsuz etkisini bekleyenlerin payı 2024'teki yüzde 25'ten yüzde 52'ye yükseldi; 30 yaş altında bu oran yüzde 74.",
+        "Bloomberg'in akış özetine göre Microsoft Başkanı Brad Smith, Demokratların yöneteceği yeni Kongre'yi AI düzenlemesinde hızlanmaya çağırdı."
+      ],
+      "neden": "Semafor'a göre düzenleme çağrıları birçok yerden geliyor: Kongre'yi kazanan Demokratlar sektör kurallarına odaklanacak bir komite kuracaklarını açıkladı.",
+      "cekince": "Bloomberg makalesi okunamadı; Pew raporu pencereden önce yayımlandı, Semafor 13 Aralık'ta aktardı.",
+      "kaynaklar": [
+        {
+          "ad": "Pew Research Center",
+          "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/13/2026/calls-to-regulate-ai-build-globally"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Megaspeed'in izini süren C4ADS: Görünen \"buzdağının ucu\"",
+      "ozet": [
+        "TechCrunch'a göre güvenlik araştırma kuruluşu C4ADS'in yöneticisi Varun Vira, Megaspeed skandalında kamuoyunun gördüklerini \"buzdağının ucu\" olarak niteledi.",
+        "Vira'ya göre Çinli şirketler ihracat denetiminden kaçmak için Güneydoğu Asya'da Singapurlu ya da Malezyalı görünen paravan şirketler kuruyor.",
+        "Megaspeed 2022-2025 arasında 4,6 milyar dolarlık Nvidia donanımı ithal etti."
+      ],
+      "neden": "C4ADS'in 9 Eylül tarihli \"Covert Compute\" raporu, kısıtlı Nvidia çiplerinin Çin'e ulaştığı üç yolu belgeliyor: üniversitelerin doğrudan alımı, üçüncü ülkeler üzerinden aktarma ve örtülü şirket sahipliği.",
+      "cekince": "Rapor 4,6 milyar dolarlık çipin Çin'e ulaştığını söylemiyor; TechCrunch'a göre Megaspeed suçlamaları reddediyor, Nvidia yasadışı aktarıma dair kanıt bulmadığını söylüyor.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg"
+        },
+        {
+          "ad": "C4ADS",
+          "url": "https://c4ads.org/reports/covert-compute/"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Nvidia çiplerine konum denetimi baskısı: \"bir milisaniye testi\" ve istihbarat değerlendirmesi talebi",
+      "ozet": [
+        "WSJ'nin akış özetine göre Kongre'nin fizik doktoralı tek üyesi, Nvidia'nın AI çiplerinin nerede olduğunu izlemeyi amaçlayan \"bir milisaniyelik\" bir test öneriyor.",
+        "Özete göre Jensen Huang buna direndi.",
+        "The Information'ın akış özetine göre Nvidia'nın bazı \"bölgesel\" bulut sağlayıcılarına çip satmak yerine kiralamaya geçmesi, neocloud şirketleri arasındaki ayıklanmayı yavaşlatabilir."
+      ],
+      "neden": "Megaspeed soruşturmaları sürerken çiplerin satış sonrası izlenmesi Kongre gündeminde; C4ADS raporu da satış sonrası son kullanıcı doğrulamasını öneriyor.",
+      "cekince": "WSJ makalesi okunamadı, testin teknik ayrıntıları doğrulanamadı; iki haber de yalnızca akış özetine dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "FT: Çip teminatlı AI borçlanması 200 milyar doları aştı; Çin yönetimi balon riskine dikkat çekiyor",
+      "ozet": [
+        "FT'nin akış özetine göre AI çiplerinin teminat gösterildiği borç anlaşmaları 200 milyar doları geçti.",
+        "Özete göre bu yeni varlık sınıfının veri merkezi borcunu geride bırakması bekleniyor; borç verenler çiplerin değer kaybı riskine açık.",
+        "FT'nin bir başka akış özetine göre ABD, Euro Bölgesi, Kanada ve İngiltere'de bilgisayar fiyatları genel enflasyonun iki katından hızlı yükseliyor."
+      ],
+      "neden": "Bloomberg'in akış özetine göre Trump'ın AI'a güveni sarsılmadı; Çin yönetiminden ise \"nelerin ters gidebileceğine dikkat\" mesajı geliyor.",
+      "cekince": "FT ve Bloomberg makaleleri okunamadı; rakamlar yalnızca özetlere dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Arama kurtarma ekipleri: Rotasını sohbet robotuyla planlayan yürüyüşçüler dağda mahsur kalıyor",
+      "ozet": [
+        "The Guardian'a göre ABD Orman Servisi'nden Nick Meyers, AI bağlantılı olayların 2026'da artmaya başladığını söyledi.",
+        "Ekibi ağustosta, rotalarını Google Gemini ile planlayan ve sekiz saatlik yürüyüşleri iki güne uzayan üç üniversite öğrencisini kurtardı.",
+        "Haber Japonya, Polonya, Kanada ve Kaliforniya'dan benzer kurtarmaları sıralıyor; birkaçında rota ya da ekipman önerisi ChatGPT'den gelmişti."
+      ],
+      "neden": "Björn Hartmann ile Jason Smith'in makalesine göre sohbet robotları rota önerirken değişen koşulları hesaba katmıyor ve yetkin görünen ama o günün koşullarına uymayan öneriler üretiyor.",
+      "cekince": "Meyers, Shasta olayında AI'ın tek neden olmadığını, küçük hatalı kararların üst üste bindiğini söyledi.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "AI üretimi \"Viking\" şarkısı milyonlarca izlendi; uzmanlar aşırı sağ çağrışımlarına dikkat çekiyor",
+      "ozet": [
+        "The Guardian'a göre Iron Peak Records'un AI ile üretilmiş \"One Day, Little Viking\" adlı müzik videosu YouTube, TikTok ve Facebook'ta milyonlarca kez izlendi.",
+        "Videoda bir Viking baba, oğluna gelecekteki savaşçılığını anlatan bir şarkı söylüyor.",
+        "The Guardian'ın görüştüğü akademisyenler, İskandinav simgelerinin uzun süredir aşırı sağ gruplarca sahiplenildiğini hatırlatıyor."
+      ],
+      "neden": "Michigan Üniversitesi'nden Paramveer Dhillon'a göre bu tür içerik eleştirenlerinden de para kazanıyor: beğenmek gerekmiyor, etkileşime girmek yetiyor.",
+      "cekince": "Videoda aşırı sağ simgesi yok; Iron Peak Records yorum talebine yanıt vermedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Apple 2027'de akıllı gözlük ve rekor sayıda iPhone çıkarabilir; resmi teyit yok",
+      "ozet": [
+        "TechCrunch'ın aktardığı Bloomberg muhabiri Mark Gurman'a göre Apple, iPhone'un 20. yılında tarihinin en yoğun ürün dönemine hazırlanıyor.",
+        "İddiaya göre ilk akıllı gözlüğünü büyük olasılıkla 2027'deki geliştirici konferansında tanıtacak ve bir takvim yılında bugüne kadarki en fazla iPhone modelini çıkaracak.",
+        "Habere göre ortak tema Siri olacak; Apple, Apple Intelligence'ın performansını artırmak için yeni sunucular devreye almayı planlıyor."
+      ],
+      "neden": null,
+      "cekince": "Bilgiler Gurman'ın haberine dayanıyor; Bloomberg makalesi okunamadı, Apple'dan resmi teyit yok.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Bloomberg aktarımı)",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Yonhap: Samsung, AI çip tasarımcısı Rebellions'a 226 milyon dolarlık yatırımı değerlendiriyor; resmi teyit yok",
+      "ozet": [
+        "Bloomberg'in akış özetinde aktarılan Yonhap haberine göre Samsung Electronics, Rebellions'a yaklaşık 300 milyar won (226 milyon dolar) tutarında sermaye yatırımı yapmayı değerlendiriyor.",
+        "Rebellions AI çipleri tasarlayan bir Güney Kore girişimi; yatırımın koşulları ve takvimi özette yer almıyor."
+      ],
+      "neden": null,
+      "cekince": "Yonhap haberi isimsiz sektör kaynaklarına dayanıyor; ne Yonhap ne Bloomberg makalesi okunabildi, Samsung ve Rebellions'tan açıklama görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (Yonhap aktarımı)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Bazı sendika liderleri 2028'e hazırlanan Demokrat adayları veri merkezi yasağı çağrılarına uymamaları için uyardı.",
+      "kaynak": "Axios, 13 Aralık"
+    },
+    {
+      "metin": "BM, AI'ın çocuklara zarar potansiyelini ele alan ve güvenlik düzenlemelerine yol göstermesi amaçlanan bir rapor yayımladı.",
+      "kaynak": "The New York Times, 13 Aralık"
+    },
+    {
+      "metin": "El Niño kaynaklı sıcaklık ve düzensiz yağış, Güneydoğu Asya'daki veri merkezi yatırımlarını etkileyebilir.",
+      "kaynak": "Financial Times, 13 Aralık"
+    },
+    {
+      "metin": "Wired, Google'ın Nano Banana 3 modelini denedi: ışık ve katman düzenlemesi güçlü, kusursuz değil.",
+      "kaynak": "Wired, 13 Aralık"
+    },
+    {
+      "metin": "Axios, süper zeka yarışının tek bir şirketin denetiminde bitme olasılığını tartıştı.",
+      "kaynak": "Axios, 13 Aralık"
+    }
+  ]
+}
