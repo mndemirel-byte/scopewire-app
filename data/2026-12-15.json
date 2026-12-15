@@ -1,0 +1,257 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-15",
+  "kapsam": "13 Aralık 2026 ~16:40 – 15 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Google, Gemini agent'ı ücretsiz kullanıma açtı",
+    "OpenAI Skydive: ChatGPT Mac'i sesle yönetiyor",
+    "Senato'da iki partili sınır model tasarısı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google yeni Gemini agent'ı duyurdu: Tek sohbet, ücretsiz, dört ülkede",
+      "ozet": [
+        "Google, 14 Aralık'ta yeni Gemini agent'ı ABD, Kanada, Avustralya ve Güney Kore'de mobil, web, macOS ve Windows'ta kullanıma açtı.",
+        "\"Agent\" sekmesindeki tek ve sürekli sohbet Gmail, Calendar, Drive ve web üzerinde iş yürütüyor, Google Pay ile ödeme yapıyor ve kullanıcı adına işletmeleri arayabiliyor.",
+        "Ars Technica'ya göre agent ücretsiz hesaplar dahil tüm hesaplara açık; arama ve Google Pay özellikleri yalnızca ABD'de."
+      ],
+      "neden": "Günün en çok kaynakta yer alan haberi buydu; TechCrunch ve Ars Technica hamleyi Meta'nın Muse'una, Instinct'e ve OpenAI'ın Dot'una yanıt olarak okuyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"
+        },
+        {
+          "ad": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI Skydive'ı tanıttı: ChatGPT, Mac'i sesle ve canlı ekran görüntüsüyle yönetiyor",
+      "ozet": [
+        "OpenAI, ChatGPT'nin macOS uygulamasına ekranı gören, yazılı ya da sesli talimatla tıklayan ve yazan Skydive arayüzünü ekledi.",
+        "Şirkete göre tepki süresi, GPT-6.1 Terra'nın mevcut bilgisayar kullanımına kıyasla varsayılan hızda 17, en hızlı kademede 26 kat daha kısa.",
+        "Skydive, Avrupa Ekonomik Alanı, İngiltere ve İsviçre dışındaki Pro kullanıcılarına ve tüm Business Premium kullanıcılarına açılıyor; Windows için tarih verilmedi."
+      ],
+      "neden": "Skydive ekran görüntüleri yerine canlı video akışını ve sesi doğrudan işliyor; OpenAI'ın aktardığı OSWorld 2.1 ölçümünde bir görev yaklaşık 11 dakika yerine 2 dakikada tamamlandı.",
+      "cekince": "Şirket ekran görüntüsü ve sesin saklanmadığını, ancak güvenlik denetimi bir eylemi işaretlerse döküm ve eylem kaydının tutulabileceğini belirtiyor.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Apple, Apple Watch'un sürekli dinleyen iki AI özelliğini erteledi",
+      "ozet": [
+        "Apple, Apple Watch Series 12 ve Ultra 4 için hazırladığı Siri Recap ve Live Rewind özelliklerinin genel kullanıma çıkışını erteledi.",
+        "Şirketin The Verge'e gönderdiği açıklamaya göre özellikler geri bildirimler ele alınırken geliştirici ve genel beta sürümlerinde kalacak.",
+        "Aynı gün yayımlanan 27.3 güncellemeleri Siri AI'a dört yeni dil ekliyor: Türkçe, Norveççe, Vietnamca ve Geleneksel Çince."
+      ],
+      "neden": "404 Media'ya göre özellikler testlerde kullanıcının parçası olmadığı konuşmaları da yakaladı ve en az bir eyalet başsavcılığı konuyu inceliyordu.",
+      "cekince": "Apple sesin cihazda işlendiğini ve hemen silindiğini, özelliklerin varsayılan olarak kapalı olduğunu belirtiyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        },
+        {
+          "ad": "404 Media",
+          "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Senato'da iki partili tasarı: Ticaret Bakanlığı sınır modelleri inceleyip geçici durdurabilecek",
+      "ozet": [
+        "Cumhuriyetçi Senatör Jim Banks ile Demokrat Senatör Andy Kim, 14 Aralık'ta Frontier Model Visibility Act'i sundu.",
+        "Tasarı, geliştiricilerin Ticaret Bakanlığı'na en az üç ayda bir bilgi vermesini ve akut ulusal güvenlik risklerini 72 saat içinde bildirmesini öngörüyor.",
+        "Bakanlık geçici durdurma emri verebilecek; emirler yargı denetimine tabi ve her seferinde en fazla 30 gün geçerli.",
+        "Tasarı yalnızca yıllık en az 500 milyon dolar geliri ya da 1 milyar dolar geliştirme harcaması olan kapalı model geliştiricilerini kapsıyor."
+      ],
+      "neden": "The Guardian'a göre İngiltere Başbakanı Andy Burnham G20'de \"aylar, belki haftalar\" içinde tehlikeli bir olay yaşanabileceğini söyledi ve \"Manchester Compact\" adlı bir güvenlik anlaşması öneriyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Senatör Jim Banks",
+          "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "OpenAI: \"Tam özyinelemeli kendini geliştirmenin peşinde değiliz\"",
+      "ozet": [
+        "OpenAI, 14 Aralık'ta Kai Chen imzasıyla yayımladığı yazıda AI araştırmasını insan yönlendirmesi altında tutma planını anlattı.",
+        "Şirket \"tam özyinelemeli kendini geliştirme\"yi hedeflemediğini, insan anlayışını korumak için daha yavaş ilerlemeyi kabul edeceğini yazıyor."
+      ],
+      "neden": "Yazı üç taahhüt sıralıyor: denetim ve yorumlanabilirlik araştırması, insan imzalı güvenlik gerekçeleri ve büyük ölçekli eğitime girecek her yöntem için bir insan araştırmacının deney kanıtı sunması.",
+      "cekince": "Ölçümlerin somut sınırlara nasıl çevrileceği açık bırakılıyor; yazı insan katılımının kontrol için gerekli ama yeterli olmadığını da kabul ediyor.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Oracle: AI yatırımı 2030'a kadar \"tamamen finanse edildi\"; çeyrekte 24,4 milyar dolar nakit çıkışı",
+      "ozet": [
+        "TechCrunch'a göre Oracle, mali 2027 ikinci çeyreğinde gelirini yüzde 38 artışla 22,1 milyar dolara çıkardı.",
+        "Şirket mali 2027-2030 yatırım döngüsünün, mevcut borcun yeniden finansmanı hariç, tamamen finanse edildiğini bildirdi.",
+        "TechCrunch'a göre Oracle 40 milyar dolarlık müşteri ön ödemesi, 45 milyar dolarlık müşteri donanımı ve 25 milyar dolarlık tedarikçi finansmanına dayanıyor."
+      ],
+      "neden": "TechCrunch'a göre kalan performans yükümlülükleri 638 milyar dolar, analist beklentisi 689 milyardı; çeyrekte serbest nakit akışı eksi 24,4 milyar dolar oldu.",
+      "cekince": "Oracle'ın kendi duyurusu okunamadı; rakamlar TechCrunch'ın aktarımına dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Cloudflare, adı açıklanmayan bir AI şirketiyle 8,6 milyar doları aşan yedi yıllık anlaşma imzaladı",
+      "ozet": [
+        "Cloudflare, 14 Aralık'ta ABD merkezli \"önde gelen bir AI şirketi\" ile yedi yıllık, 8,6 milyar doları aşan bir anlaşma duyurdu; müşterinin adı açıklanmadı.",
+        "Anlaşma 7,9 milyar dolarlık CPU hesaplama altyapısı sözleşmesi ile 750 milyon doları aşan bulut hizmeti taahhüdünden oluşuyor.",
+        "Şirket ek sermaye harcamasını yaklaşık 2,3 milyar dolar olarak öngörüyor; kapasitenin tamamı mali 2027 sonunda teslim edilecek."
+      ],
+      "neden": "Anlaşma GPU değil CPU kapasitesi üzerine; Bloomberg'in akış özetine göre bu, şirketin donanım kapasitesini tek bir müşteriye ayırdığı ilk anlaşma.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Cloudflare",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Mahkeme belgeleri: Meta, AI eğitimi için milyonlarca basılı kitabı satın alıp taramayı planladı",
+      "ozet": [
+        "The Verge'ün aktardığı Politico haberine göre Meta'nın \"Project Vellum\" planı bir aşamada birkaç ay içinde 20 milyona kadar kitabın satın alınıp taranmasını içeriyordu.",
+        "Belgelere göre bir çalışan iki haftada 1 milyon kitap için 80 milyon dolara kadar harcama önerdi.",
+        "Meta sözcüsü The Verge'e, mahkemelerin bu uygulamayı adil kullanım saydığını söyledi."
+      ],
+      "neden": "404 Media'ya göre Meta, korsan kaynaklı kitap veri setlerini bırakma kararından sonra bu yola yöneldi; dayanak geçen yılki Bartz v. Anthropic kararı.",
+      "cekince": "404 Media'ya göre plan en az 3 milyon kitabın taranıp imha edilmesini içeriyordu; The Verge ise kitapların gerçekten imha edilip edilmediğinin net olmadığını yazıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Politico aktarımı)",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        },
+        {
+          "ad": "404 Media",
+          "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Reuters: Nscale, çip alımı karşılığında Google'dan yatırım görüştü; resmi teyit yok",
+      "ozet": [
+        "The Information'ın akış özetinde aktarılan Reuters haberine göre İngiltere merkezli bulut sağlayıcı Nscale, Google ile bir sermaye yatırımını görüştü.",
+        "Habere göre karşılığında Nscale, Google'ın TPU adlı AI çiplerini satın alacaktı; yatırımın tutarı ve koşulları özette yer almıyor."
+      ],
+      "neden": null,
+      "cekince": "Resmi teyit yok; görüşmelerin sürüp sürmediği belli değil, Google yorum talebine yanıt vermedi ve bilgi yalnızca akış özetine dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Information (Reuters aktarımı)",
+          "url": "https://www.theinformation.com/briefings/nscale-said-discussed-google-investment-chip-deal"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Axios: NSA ile eşgüdüm, OpenAI ve Anthropic'in şifreleme uyarılarını haftalarca geciktirdi; isimsiz kaynağa dayanıyor",
+      "ozet": [
+        "Axios'un akış özetine göre ABD hükümetinin OpenAI ve Anthropic'in şifrelemeyle ilgili bulgularına dahil olması, şirketlerin sektörü bilgilendirmesini yaklaşık altı hafta geciktirdi.",
+        "Haberin başlığı gecikmeyi \"yedi haftaya kadar\" olarak veriyor; haber kriptografların iki şirkete yazdığı açık mektubu konu alıyor."
+      ],
+      "neden": null,
+      "cekince": "Bilgi \"görüşmelere yakın bir kişiye\" dayanıyor, resmi teyit yok; Axios makalesi okunamadı, NSA'nın ve şirketlerin yanıtı özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Perplexity, Nvidia'nın katılımıyla 35 milyar dolar değerleme üzerinden yatırım aldı; tur büyüklüğü açıklanmadı.",
+      "kaynak": "TechCrunch, 14 Aralık"
+    },
+    {
+      "metin": "OpenAI, aralarında Riemann Hipotezi'ne yeni bir yaklaşım olduğunu söylediği 12 matematik çalışmasının dökümünü yayımladı.",
+      "kaynak": "The Information, 14 Aralık"
+    },
+    {
+      "metin": "Anthropic CEO'su Dario Amodei CBS'e AI modellerinin nasıl çalıştığını \"bilmediklerini\" söyledi.",
+      "kaynak": "BBC, 14 Aralık"
+    },
+    {
+      "metin": "Nvidia'nın Çin'deki sunucu ortağı H3C, çip alımları için kredi garantisini yarıya indirdi.",
+      "kaynak": "Financial Times, 14 Aralık"
+    },
+    {
+      "metin": "ABD Eximbank, Arjantin'in Vaca Muerta bölgesindeki AI kampüsü için 3,5 milyar dolara kadar finansman sinyali verdi.",
+      "kaynak": "Bloomberg, 14 Aralık"
+    },
+    {
+      "metin": "Merriam-Webster yılın kelimesini \"agency\" seçti.",
+      "kaynak": "The Guardian, 14 Aralık"
+    }
+  ]
+}
