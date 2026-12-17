@@ -1,0 +1,248 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-17",
+  "kapsam": "15 Aralık 2026 ~16:40 – 17 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Google, FTC ile 1 milyar dolara uzlaştı",
+    "Dört eyalet AI şirketlerine durdurma davası açtı",
+    "Google, siber güvenlik modeli Titanium'u çıkardı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, FTC ile 1 milyar dolara uzlaştı; okullar Arama'daki AI özelliklerini kapatabilecek",
+      "ozet": [
+        "Google, 16 Aralık'ta FTC ile vardığı anlaşmanın ardından okullara ve ailelere AI ürünleri için yeni denetimler vereceğini duyurdu.",
+        "Önümüzdeki aylarda K-12 okul yöneticileri, Arama'nın AI Overviews, AI Mode ve Lens içermeyen bir sürümünü seçebilecek; ebeveynler aynısını Family Link üzerinden yapabilecek.",
+        "The Guardian'ın aktardığı FTC şikâyetine göre Google, Mayıs 2025'te Gemini'ı ABD'de yaklaşık 4,7 milyon çocuk için varsayılan olarak açtı."
+      ],
+      "neden": "The Guardian ve The Verge'e göre Google, COPPA yasasını ihlal ettiği iddialarını kapatmak için 1 milyar dolar ödemeyi kabul etti; Reuters'a göre bu, COPPA kapsamındaki en büyük uzlaşma.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Dört ABD eyaleti, sınır AI geliştirmesini durdurmak için OpenAI, Anthropic, Google, Meta ve SpaceX'e dava açtı",
+      "ozet": [
+        "The Verge ve The Guardian'a göre New Mexico, Rhode Island, Kentucky ve New Hampshire başsavcıları 16 Aralık'ta Rhode Island'daki federal mahkemede dava açtı.",
+        "Eyaletler tazminat istemiyor; yüksek riskli AI modellerinin geliştirilmesini ve yayımlanmasını, güvenlikleri bağımsız olarak doğrulanana kadar durduracak bir ihtiyati tedbir talep ediyor.",
+        "The Guardian'a göre Anthropic iddialara katılmadığını, ancak en gelişmiş modellerin bağımsız değerlendirmesinin yasayla zorunlu olması gerektiğini söyledi."
+      ],
+      "neden": "TechCrunch'a göre başsavcılar yeni bir yasa beklemek yerine mevcut hukuka dayanıyor: ihmal, kamu düzenini bozma, COPPA ve \"olağandışı tehlikeli faaliyet\" doktrini.",
+      "cekince": "Dava dilekçesi okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, siber savunmaya özel sınır modeli Gemini Titanium'u sınırlı erişimle çıkardı",
+      "ozet": [
+        "Google, 16 Aralık'ta siber güvenliğe özel modeli Gemini Titanium'u duyurdu.",
+        "Model yalnızca Fairwind programının yeni ve daha sıkı denetlenen Fairwind Beacon katmanındaki onaylı ortaklara açık.",
+        "Fiyatı 1 milyon girdi token'ı için 6 dolar, çıktı için 30 dolar.",
+        "Model Wiz'in Red Agent'ında kullanılacak, önümüzdeki haftalarda CodeMender'a da gelecek."
+      ],
+      "neden": "Google'a göre modelin 48 saatliğine paylaşıldığı beş araştırmacı ve araştırma grubu, internetteki kritik sistemlerde 100'den fazla sıfırıncı gün açığı bulup bildirdi.",
+      "cekince": "Bu rakamlar Google'ın kendi aktarımı.",
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Meta, Muse'a görsel ve video üretimi ekledi; agent ABD'de akıllı gözlüklere geliyor",
+      "ozet": [
+        "Meta, 16 Aralık'ta Muse Video 2 ve Muse Image 2 modellerini duyurdu.",
+        "Muse Video 2, ekrandaki görüntüyle eşzamanlı sesli, 30 saniyeye kadar klipler üretiyor; Muse birden çok sahneyi daha uzun bir videoda birleştirebiliyor.",
+        "The Verge'e göre Meta aynı gün Muse'u ABD'de akıllı gözlüklerde beta olarak sunmaya başladı."
+      ],
+      "neden": "Modeller reklam tarafına da giriyor: Meta Advantage+ creative'de görsel, Ads Creative Studio'da video üretimini çalıştıracaklar.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Meta",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Eski araştırmacılar yeminli ifadelerinde OpenAI ve Anthropic'in güvenlik standartlarını esnettiğini öne sürdü",
+      "ozet": [
+        "TechCrunch'a göre dört eyaletin davası kapsamında 16 Aralık'ta eski OpenAI ve Anthropic araştırmacılarının yeminli ifadeleri mahkemeye sunuldu.",
+        "Eski Anthropic araştırmacısı Mrinank Sharma, şirketin Mayıs 2025'te Claude Opus 4'ün çıkışından sekiz gün önce güvenlik politikasını değiştirdiğini öne sürdü.",
+        "Ekim'de OpenAI'dan çıkarılan Jasmine Wang, model çıkış ekiplerinin kendi güvenlik gerekçelerini kendilerinin onayladığını söyledi."
+      ],
+      "neden": "İfadeler, eyaletlerin zorunlu bağımsız denetim talebine dayanak oluşturuyor.",
+      "cekince": "Bunlar davanın bir tarafınca sunulan iddialar; TechCrunch'a göre OpenAI yorum talebine yanıt vermedi, Anthropic ifadelere değinmedi.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google DeepMind, aynı anda dinleyip konuşabilen Gemini Live Duplex 1'i duyurdu",
+      "ozet": [
+        "Google DeepMind, 16 Aralık'ta iki gerçek zamanlı ses modeli yayımladı: Gemini Live 1 ve Gemini Live Duplex 1.",
+        "Duplex 1, şirketin aynı anda görebilen, dinleyebilen ve konuşabilen ilk tam çift yönlü modeli; ağırlıklı olarak İngilizce için optimize edildi.",
+        "Her iki model Google AI Studio'da ve Live Interactions API üzerinden kullanılabiliyor; Gemini Live 1 mobil Gemini uygulamasında da açıldı."
+      ],
+      "neden": "Duplex 1 sıra bekleme düzenini bırakıyor: kullanıcı araya kısa onaylar soktuğunda konuşmasını kesmiyor ve konuşurken kamerayı ya da ekranı izlemeyi sürdürüyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Mahkeme belgeleri: Meta, AI eğitimi için milyonlarca basılı kitabı sırtını keserek taramayı planladı",
+      "ozet": [
+        "The Guardian'a göre Kadrey v Meta davasında açılan belgeler, Meta'nın Project Vellum adlı projeyle 20 milyona kadar basılı kitap satın alıp dijitalleştirmeyi hedeflediğini gösteriyor.",
+        "Kitaplar, sırtın kesilip sayfaların tarayıcıdan geçirildiği \"yıkıcı tarama\" yöntemiyle işlenecekti.",
+        "404 Media'nın yayımladığı iki iç belgeye göre Ekim 2025 itibarıyla 2,39 milyon kitap satın alınmış ya da sipariş edilmiş, 1,23 milyonu taranmıştı.",
+        "Meta sözcüsü The Guardian'a mahkemelerin bu uygulamayı adil kullanım olarak gördüğünü söyledi."
+      ],
+      "neden": "Belgeler, yönelimin Anthropic'e karşı açılan davadaki 2025 tarihli karardan kaynaklandığına işaret ediyor: yargıç, satın alınmış basılı kitapların taranıp eğitimde kullanılmasını adil kullanım saymıştı.",
+      "cekince": "Mahkeme belgeleri okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian (404 Media aktarımı)",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Adobe, Photoshop ve Lightroom'da üretken AI özelliklerini tümden kapatma ayarı getirdi",
+      "ozet": [
+        "TechCrunch'a göre Adobe 16 Aralık'ta Photoshop ve Lightroom'a tüm üretken AI özelliklerini kapatan bir ayar eklediğini duyurdu.",
+        "Generative Fill, Generative Remove ve Generative Expand devre dışı kalıyor; üretken olmayan Subject Select ve Masking çalışmaya devam ediyor.",
+        "Adobe'ye göre ayar Ocak'ta Illustrator ve InDesign'a, ilkbaharda Premiere ve After Effects'e gelecek."
+      ],
+      "neden": "Adım, The New York Times'ın serbest fotoğrafçılardan AI özellikli son Photoshop sürümünü kullanmamalarını istemesinin ve fotoğrafçıların şikâyetlerinin ardından geldi.",
+      "cekince": "Adobe'nin duyurusu okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "FT: Nvidia, Anthropic'e 17 milyar dolarlık çip satışına yaklaştı; resmi teyit yok",
+      "ozet": [
+        "Financial Times'ın akış özetine göre Nvidia, Wall Street finansmanıyla Anthropic'e 17 milyar dolarlık çip satışına yaklaştı.",
+        "Özete göre bu, Jensen Huang'ın Apollo Global, Blackstone, Goldman Sachs ve başka kurumlarla imzaladığı anlaşmanın ilk bölümü olacak.",
+        "The Information'ın akış özetine göre Apollo ve Goldman Sachs, yüksek kredi notu olmayan AI şirketlerinin Nvidia çipi alımlarını finanse edecek yeni bir yapı üzerinde görüşüyor."
+      ],
+      "neden": null,
+      "cekince": "Haberler isimsiz kaynaklara dayanıyor; resmi teyit yok ve Nvidia'nın ve Anthropic'in yanıtı özetlerde yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: OpenAI yöneticileri ilkbaharda halka arzı görüştü; isimsiz kaynaklara dayanıyor",
+      "ozet": [
+        "The Information'ın akış özetine göre bazı OpenAI yöneticileri, halka arz başvurusunu en erken Şubat sonunda kamuya açmayı görüştü; bu, arzın ilkbaharda yapılmasının yolunu açabilir.",
+        "The Information'ın ayrı bir akış özetine göre Anthropic'in hissesi son üç haftada yüzde 60 yükselerek 16 Aralık'ta 131,40 dolara çıktı; şirketin halka arz fiyatı 83 dolardı."
+      ],
+      "neden": null,
+      "cekince": "Bilgi \"konuya yakın kişilere\" dayanıyor; resmi teyit yok ve özete göre planlar henüz kesin değil.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Anthropic, AI agent'larının fiziksel cihazları yönetmesini sağlayan Model Hardware Standard'ı Arm ile genişlettiğini ve açık kaynak yapmaya hazırlandığını duyurdu.",
+      "kaynak": "Anthropic, 16 Aralık"
+    },
+    {
+      "metin": "Temsilciler Meclisi'ndeki Demokratlar 10 başlıklı bir \"AI Bill of Rights\" yayımladı.",
+      "kaynak": "The Information, 16 Aralık"
+    },
+    {
+      "metin": "Databricks 236 milyar dolar değerlemeyle 4 milyar dolar yatırım aldı.",
+      "kaynak": "The Information, 16 Aralık"
+    },
+    {
+      "metin": "Agent güvenliği girişimi Cyera, 20 milyar dolar değerlemeyle 1 milyar dolar topladı.",
+      "kaynak": "TechCrunch, 16 Aralık"
+    },
+    {
+      "metin": "TSMC, 22,6 milyar dolarlık yeni çip fabrikası için Teksas'ı seçti.",
+      "kaynak": "The Information, 16 Aralık"
+    },
+    {
+      "metin": "Oracle, ABD'nin AI çipi ihracat kurallarını sıkılaştırmasının ardından müşterilerine 13,3 milyar dolar iade edecek.",
+      "kaynak": "Financial Times, 16 Aralık"
+    }
+  ]
+}
