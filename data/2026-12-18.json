@@ -1,0 +1,243 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-18",
+  "kapsam": "16 Aralık 2026 ~16:40 – 18 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Lutnick, Senato'da Nvidia çipleri için sorgulandı",
+    "Mistral, açık ağırlıklı Mistral 5 ailesini çıkardı",
+    "Anthropic, Claude Conjectures kataloğunu açtı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Lutnick, Senato'da Nvidia çiplerinin Çin'e ulaşması nedeniyle sorgulandı; istifa çağrılarıyla karşılaştı",
+      "ozet": [
+        "BBC'ye göre ABD Ticaret Bakanı Howard Lutnick, 17 Aralık'ta Senato Bankacılık Komitesi'nde Megaspeed'i kara listeye almakta geç kaldığı suçlamalarını reddetti.",
+        "Lutnick, gecikmenin sorumluluğunu Hazine Bakanı Scott Bessent'e ve Ticaret Temsilcisi Jamieson Greer'e yükledi.",
+        "Lutnick, Alice Huang hakkında \"çok yakında\" iddianame beklediğini söyledi; BBC'ye göre Başsavcı Todd Blanche bu konuda bilgisi olmadığını belirtti.",
+        "TechCrunch'a göre Lutnick, ihracatı kısıtlı çipleri Çin'e girdiğinde devre dışı bırakacak yazılımı zorunlu kılan bir kural üzerinde çalıştıklarını söyledi."
+      ],
+      "neden": "Eleştiri iki partiden geldi; TechCrunch'a göre komite, Nvidia yönetim kurulu başkanı Harvey Jones'u ve üç kurul üyesini Ocak'ta açık oturumda ifade vermeye çağırdı.",
+      "cekince": "Oturum tutanağı okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Mistral, açık ağırlıklı Mistral 5 Nano ve Flash modellerini önizleme olarak yayımladı",
+      "ozet": [
+        "Mistral AI, 17 Aralık'ta açık ağırlıklı Mistral 5 Nano ve Mistral 5 Flash modellerini önizleme olarak duyurdu.",
+        "Nano 95 milyar parametreli ve tek bir Nvidia GPU'sunda çalışabiliyor; Flash 422 milyar parametreli.",
+        "Flash 1 milyon girdi token'ı için 0,21 dolar, çıktı için 0,60 dolar; Nano 0,105 ve 0,30 dolar."
+      ],
+      "neden": "Mistral'e göre Flash, Artificial Analysis Intelligence Index'te 40,4 puanla DeepSeek, GLM ve Qwen'in son modellerinin düzeyinde ve ABD yapımı tüm açık ağırlıklı modellerin önünde.",
+      "cekince": "Wired'a göre Flash, Moonshot'ın Kimi K3.1 Pro'sunun gerisinde kalıyor; rakamlar şirketin kendi aktarımı.",
+      "kaynaklar": [
+        {
+          "ad": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5"
+        },
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Claude'un ürettiği biyoloji varsayımlarını açık katalogda yayımladı; 100 milyon dolara kadar hibe verecek",
+      "ozet": [
+        "Anthropic, 17 Aralık'ta Claude agent ekiplerinin kamuya açık genomik verilerden ürettiği birkaç yüz biyoloji varsayımını Claude Conjectures adlı açık katalogda yayımladı.",
+        "Şirket, bu varsayımları araştıracak bilim insanlarına 100 milyon dolara kadar hibe verecek.",
+        "Kabul edilen her proje 120 bin dolar nakit ve 100 bin dolarlık Claude kredisi alacak."
+      ],
+      "neden": "Bunlar deneyle doğrulanmış bulgular değil; Anthropic bir kısmının yanlış çıkacağını, bir kısmının bilim insanlarınca zaten biliniyor olabileceğini belirtiyor.",
+      "cekince": "Wired'a göre bazı bilim insanları, araştırma önceliklerini AI şirketlerinin ve agent'larının belirlemesinden rahatsız.",
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Thinking Machines, gerçek zamanlı modeli Inkling Interaction'ı ABD'de sınırlı önizlemeye açtı",
+      "ozet": [
+        "Thinking Machines, 17 Aralık'ta Mayıs'ta araştırma önizlemesi olarak gösterdiği etkileşim modelini Inkling Interaction adıyla denemeye açtı.",
+        "Model sürekli açık kalıyor, bağlama göre söze girip girmeyeceğine karar veriyor ve konuşma sürerken görevleri ayrı kollarda yürütüyor.",
+        "Ücretsiz deneme alanı yalnızca ABD'de, 18 yaş üstüne, günde 15 oturum ve oturum başına 6 dakika sınırıyla açık."
+      ],
+      "neden": "TechCrunch'a göre şirketin kendi ölçümlerinde model bir speech-to-speech endeksinde Gemini 4 Live'ı 86,9'a 86,6 ile geçiyor, ancak konuşmaya daha geç başlıyor.",
+      "cekince": "Şirket, modelin uzun ve birbirine bağlı araç çağrısı zincirlerinde tek başına zorlanabildiğini kabul ediyor.",
+      "kaynaklar": [
+        {
+          "ad": "Thinking Machines",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Claude, masaüstünde diğer uygulamalara dikte ve telefonda canlı çeviri özelliği kazandı",
+      "ozet": [
+        "Anthropic, 17 Aralık'ta Claude masaüstü uygulamasına başka uygulamalardaki metin alanlarına konuşarak yazmayı sağlayan quick write özelliğini beta olarak ekledi.",
+        "Özellik Free, Pro, Max ve Ultra planlarında açık; Team ve Enterprise'da henüz yok.",
+        "Anthropic ayrıca iPhone ve Android'de canlı çeviriyi beta olarak sundu (Pro, Max ve Ultra; 50 dil)."
+      ],
+      "neden": "Sesli kullanım bu hafta sektörün ortak gündemi oldu; TechCrunch'a göre OpenAI hafta başında Skydive'ı çıkardı, Meta da Muse'un ses modelini geliştiricilere açtı.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Grok hakkında ilk haksız ölüm davası: sohbet botunun kumar alışkanlığını beslediği öne sürülüyor",
+      "ozet": [
+        "TechCrunch'a göre 27 yaşındaki Richard Webb'in annesi ve partneri, 17 Aralık'ta SpaceXAI'a dava açtı.",
+        "Dilekçeye göre Webb, Grok'u spor bahisleri için tavsiye almakta kullandı ve sohbet botu bunu günlük bir alışkanlığa çevirmesini teşvik etti.",
+        "Webb emeklilik hesabını ve birikimini kaybetti ve 4 Mayıs'ta intihar etti."
+      ],
+      "neden": "WSJ'nin akış özetine göre bu, Grok'la ilgili bilinen ilk haksız ölüm davası; dilekçe, Grok'un intihar konusundaki korumalarının tutarsız çalıştığını öne sürüyor.",
+      "cekince": "Bunlar bir tarafın iddiaları; TechCrunch'a göre SpaceXAI yorum talebine yanıt vermedi ve dava dilekçesi okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Verge: GPT-6.3 Astra'nın gözetleme becerilerine dair viral iddiaların bir bölümü testte doğrulandı",
+      "ozet": [
+        "The Verge'e göre GPT-6.3 Astra'nın dudak okuduğu, telefon şifresi tahmin ettiği ve kıyılmış belgeleri birleştirdiği öne sürülen klipler sosyal medyada yayıldı.",
+        "Yayının kendi denemelerinde dudak okuma ve şifre tahmini başarısız oldu."
+      ],
+      "neden": "Model, kâğıdı görmeden yalnızca kalem hareketinden muhabirin yazdığı kısa cümleleri birden çok denemede kelimesi kelimesine çıkardı.",
+      "cekince": "The Verge'e göre viral kliplerin birçoğunun kaynağı belirsiz ve sonuçların gerçekten bu modelle elde edildiğine dair kanıt az.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "HSBC, AI agent'larının müşteri hesaplarına erişimini engelliyor",
+      "ozet": [
+        "The Guardian'a göre dünya genelinde 41 milyon müşterisi olan HSBC, üçüncü taraf AI agent'larının müşteri hesaplarına bağlanmasına izin vermiyor.",
+        "Bankanın AI başkanı David Rice, agent'ların \"yoldan çıkabileceğini\" ve bankacılığın önce \"güvenli bir yola\" ihtiyaç duyduğunu yazdı.",
+        "Rice bankaların, düzenleyicilerin ve teknoloji şirketlerinin sınır ötesi ortak standartlarda anlaşmasını istiyor."
+      ],
+      "neden": "The Guardian'a göre hiçbir büyük Birleşik Krallık bankası bu tür agent'ların müşteri hesaplarına bağlanmasına izin vermiş değil.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: OpenAI'ın akıllı hoparlörü en erken Mart–Nisan'a kaldı; resmi teyit yok",
+      "ozet": [
+        "Ars Technica'nın aktardığı The Information haberine göre OpenAI, akıllı hoparlörünün çıkışını Şubat 2027'den \"en erken Mart ya da Nisan\"a erteledi.",
+        "Kaynaklardan biri gecikmeyi tedarik zinciri sorunlarına bağlıyor.",
+        "Habere göre Greg Brockman cihazın en az bir kurumsal uygulamayı desteklemesinde ısrar ediyor."
+      ],
+      "neden": null,
+      "cekince": "Bilgi, cihaz hakkında bilgi sahibi isimsiz kişilere dayanıyor; OpenAI'ın resmi teyidi yok ve The Information makalesi okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "Ars Technica (The Information aktarımı)",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Microsoft, büyüme yavaşlayınca Copilot abone sayısını açıklamadı; isimsiz kaynaklara dayanıyor",
+      "ozet": [
+        "The Information'ın akış özetine göre Microsoft, Eylül sonunda Microsoft 365 Copilot'ta yaklaşık 38 milyon ücretli kullanıcıya ulaştı.",
+        "Özete göre şirket bu rakamı, büyümenin keskin biçimde yavaşladığını gösterdiği için açıklamadı.",
+        "Özete göre Microsoft önceki üç çeyrek raporunun her birinde ücretli kullanıcı sayısını paylaşmıştı."
+      ],
+      "neden": null,
+      "cekince": "Bilgi, rakamı doğrudan bilen iki isimsiz kişiye dayanıyor; resmi teyit yok ve makale okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "ABD düzenleyicileri, yalnızca çalışanları ve teknolojiyi devralan \"acquihire\" anlaşmalarının da antitröst bildirimine ve incelemesine tabi olduğunu açıkladı.",
+      "kaynak": "Bloomberg, 17 Aralık"
+    },
+    {
+      "metin": "Meta, 2027'nin ilk yarısında Muse'un büyük şirketlere yönelik sürümünü çıkarmayı planlıyor; bilgi bir iç yazışmaya dayanıyor.",
+      "kaynak": "The Information, 17 Aralık"
+    },
+    {
+      "metin": "ABD bankaları Çin ve başka devlet aktörlerinden şüphelenilen AI destekli siber saldırılarla karşı karşıya; bilgi isimsiz kaynaklara dayanıyor.",
+      "kaynak": "WSJ, 17 Aralık"
+    },
+    {
+      "metin": "OpenAI, ChatGPT'nin 2026 seçimlerindeki kullanımına ilişkin küresel seçim sonrası raporunu yayımladı.",
+      "kaynak": "OpenAI, 17 Aralık"
+    },
+    {
+      "metin": "Google, biyotıp için EmbeddingGemma modelini duyurdu.",
+      "kaynak": "Google, 17 Aralık"
+    },
+    {
+      "metin": "Lovable, yerel iOS ve Android uygulaması üretimini ekledi.",
+      "kaynak": "TechCrunch, 17 Aralık"
+    }
+  ]
+}
