@@ -1,0 +1,238 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-20",
+  "kapsam": "18 Aralık 2026 ~16:40 – 20 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli. Hafta sonu nedeniyle akış seyrek",
+  "one_cikanlar": [
+    "FTC ve DOJ: reverse acquihire anlaşmaları bildirilecek",
+    "Anthropic'in araştırma kısıtlarına sert tepki",
+    "Wang Yi, denetimsiz AI rekabetine karşı uyardı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "FTC ve DOJ: \"reverse acquihire\" anlaşmaları birleşme bildirimine tabi",
+      "ozet": [
+        "FTC ve DOJ, 17 Aralık tarihli ortak bildiride, satın alma olmadan kilit çalışanların işe alınıp teknolojinin lisanslandığı anlaşmaların HSR Yasası kapsamında bildirilmesi gerekebileceğini açıkladı.",
+        "Koşulları taşıyan anlaşmalarda taraflar işlemi tamamlamadan 30 gün önce bildirim yapmak zorunda.",
+        "FTC Başkanı Andrew Ferguson, bildirinin bildirim yükümlülüğünün ne zaman doğduğu konusundaki belirsizliği gidermeyi amaçladığını söyledi."
+      ],
+      "neden": "Bu yapı, büyük teknoloji şirketlerinin AI girişimlerinin ekibini ve teknolojisini birleşme incelemesine girmeden almasının yaygın yolu oldu.",
+      "cekince": "Bildirinin tam metni okunamadı; geçmişte kapanmış anlaşmalara uygulanıp uygulanmayacağı duyuruda yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Anthropic'in AI araştırması kısıtlarına tepki: eleştirenler kararı rekabeti engelleme olarak görüyor",
+      "ozet": [
+        "TechCrunch'a göre Anthropic'in bir sonraki Opus modelinden itibaren LLM ön eğitim araştırmasını engelleme kararı sosyal medyada yoğun eleştiri aldı.",
+        "TechCrunch'a göre AI mühendisi Tejas Kumar 374 yanıtı saydı; kendi sayımına göre 291'i karara karşı, 8'i destekliyordu.",
+        "The Information'ın akış özetine göre duyuru, Anthropic'in teknolojisine dayanan AI girişimleri, yatırımcılar ve araştırmacılardan da tepki aldı."
+      ],
+      "neden": "Eleştiriler kararın güvenlik değil rekabet amacı taşıdığı iddiasında toplanıyor; bir başka eleştiri, şirketin aynı sınırları kendi iç kullanımına uygulamaması.",
+      "cekince": "TechCrunch'ın haberi sosyal medya paylaşımlarına dayanıyor; The Information makalesi okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Çin Dışişleri Bakanı Wang Yi, \"sınırsız AI gelişimi ve rekabetine\" karşı uyardı",
+      "ozet": [
+        "Wang Yi, 19 Aralık'ta Şanghay'da WAICO Konseyi genel kurulunda AI'ın insan denetiminde kalması ve \"sınırsız gelişim ve rekabetten\" kaçınılması gerektiğini söyledi.",
+        "AI'ın bir \"silikon perde\" yaratmak için araç olarak kullanılmasına açıkça karşı çıkılmasını istedi.",
+        "Çin, üye devletlere AI gelişimi için finansman desteği ve MAZU adlı AI tabanlı meteorolojik uyarı sistemini öncelikli olarak sunmayı taahhüt etti."
+      ],
+      "neden": "Konuşma, ABD'nin çip ihracat denetimlerini sıkılaştırdığı ve ABD'li laboratuvarların gelişimin hızını tartıştığı haftada geldi.",
+      "cekince": "Konuşma Çin'in resmi tutumunu yansıtıyor; kuruluşun üye sayısı okunan metinde yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Çin Dışişleri Bakanlığı",
+          "url": "https://www.mfa.gov.cn/eng/wjbzhd/202612/t20261219_12082985.html"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Çip denetiminde yeni adımlar: Tayvan kara listeye alınan şirketleri inceleyecek; \"kill switch\" planı eleştiriliyor",
+      "ozet": [
+        "Bloomberg'in akış özetine göre Tayvan Ekonomi Bakanlığı, ABD'nin ticaret kara listesine eklenen yerel şirketlerin Tayvan mevzuatını da ihlal edip etmediğini inceleyecek.",
+        "Wired'a göre Bakan Howard Lutnick, çip Çin'e gittiğinde onu devre dışı bırakacak bir izleme yazılımı zorunluluğu üzerinde çalışıldığını söyledi.",
+        "Wired'a göre Nvidia buna karşı; şirket müşterileri açık kaynaklı Fleet Intelligence yazılımıyla izlemeyi öneriyor."
+      ],
+      "neden": "Wired'ın görüştüğü güvenlik uzmanları, uzaktan kapatma özelliğinin saldırganların hedefi olacağını söylüyor.",
+      "cekince": "Bloomberg makalesi okunamadı; şirketlerin adları özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion"
+        },
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "FAA ihbarcısı: AI aracı SMART'ın aceleyle devreye alınması hava trafik kontrolörlerini zorluyor",
+      "ozet": [
+        "TechCrunch'a göre FAA'da hava trafik kontrolörü olan Michael Rejent, Kongre'ye sunduğu ihbar bildirimini kamuoyuna açıkladı.",
+        "Rejent, SMART adlı AI aracının \"aceleyle entegre edilmesinin\" meslektaşlarını \"şaşkın ve öfkeli\" bıraktığını söylüyor.",
+        "Bildirim, bu sonbaharda SMART önerilerinin yerel uzmanların önerileriyle çeliştiği birden çok olayı anlatıyor."
+      ],
+      "neden": "Rejent'in avukatlarına göre uygulama sahada ek iş ve karışıklık yaratıyor, bu da yolcular için riski artırıyor.",
+      "cekince": "Bunlar bir tarafın iddiaları; ihbar belgesi okunamadı ve haberde FAA'nın yanıtı yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Guardian: AI destekli saldırı dalgası siber güvenlik şirketlerinin kapasitesini doldurdu",
+      "ozet": [
+        "The Guardian'a göre olay müdahale şirketleri, saldırıları insan müdahalesi olmadan yürüten AI sistemleri nedeniyle vakalarda belirgin artış bildiriyor.",
+        "Sophos'tan Dan Levesque, Artex, Cairn ve Strix gibi araçların tek bir saldırganı \"100 kişilik bir orduya\" çevirdiğini söyledi.",
+        "Halcyon'a göre fidye yazılımı çetelerinin doğrulanmış şantaj iddiaları Ekim'de geçen yılın aynı ayına göre yüzde 60 arttı."
+      ],
+      "neden": "Levesque'e göre Microsoft NemesIIS adlı açığı duyurduktan sonra 24 saat içinde 26 Sophos müşterisi etkilendi; AI öncesinde olağan oran günde bir müşteriydi.",
+      "cekince": "Halcyon'dan Cynthia Kaiser, AI destekli saldırıların \"gürültülü\" olduğunu ve çoğunun ciddi zarar vermeden fark edildiğini söyledi; rakamlar şirketlerin kendi müşteri verilerine dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Axios: Haziran'dan beri yaklaşık yirmi dört üst düzey güvenlik çalışanı büyük AI şirketlerinden ayrıldı",
+      "ozet": [
+        "Axios'un akış özetine göre Haziran'dan bu yana yaklaşık iki düzine üst düzey güvenlik araştırmacısı, mühendis ve etik yöneticisi OpenAI, Anthropic ve Google'dan ayrıldı.",
+        "Yayın, Neel Nanda'nın Google DeepMind'dan istifasını bu dalganın son halkası olarak aktarıyor."
+      ],
+      "neden": "Axios'a göre ayrılıklar, en gelişmiş modellerin sektörün bunları güvenli tutma kapasitesinden hızlı ilerlediğine işaret ediyor.",
+      "cekince": "Makale okunamadı; ayrılanların listesi, sayımın yöntemi ve şirketlerin yanıtı özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google, 2026 araştırma özetini yayımladı: yıl boyunca çıkan modeller ve bilim araçları",
+      "ozet": [
+        "Google, 18 Aralık'ta James Manyika, Koray Kavukcuoglu ve Demis Hassabis imzalı yıl sonu yazısını yayımladı.",
+        "Yazı yıl içinde çıkan modelleri sıralıyor: Gemini Helium, Hydrogen, Argon, Carbon ve Neon, Gemini Titanium, Genie 4, Gemini Robotics 2.5 ve Gemma 4.",
+        "AlphaGenome Atlas, genomdaki 9 milyar olası tek harf değişikliğinin etkisini tahmin ediyor ve akademisyenlere ücretsiz."
+      ],
+      "neden": "Yazı, Google'ın ağırlığı bilim ve altyapıya verdiğini gösteriyor.",
+      "cekince": "Yazı yeni bir ürün duyurmuyor; rakamlar şirketin kendi derlemesi.",
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: Amazon, Vistra'nın Pennsylvania'daki nükleer santralinde on iki küçük reaktöre yatırım yapmayı planlıyor; resmi teyit yok",
+      "ozet": [
+        "Bloomberg'in akış özetine göre Amazon, Vistra'nın Pennsylvania'daki nükleer santralinde bir düzine yeni nesil küçük reaktör kurulması projesine yatırım yapmayı planlıyor.",
+        "Özet, yatırımı şirketin AI altyapısına ve diğer faaliyetlerine enerji sağlama çabasının parçası olarak tanımlıyor.",
+        "Amazon daha önce Talen Energy'nin Pennsylvania'daki Susquehanna santralinden elektrik alımı için anlaşmıştı."
+      ],
+      "neden": null,
+      "cekince": "Makale okunamadı; bilgi yalnızca başlık ve tek cümlelik özete dayanıyor. Resmi teyit yok; Amazon ve Vistra'nın açıklaması görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Stripe, alışveriş agent'larının komisyon almasını sağlayan bir yöntemi deniyor; resmi teyit yok",
+      "ozet": [
+        "The Information'ın akış özetine göre Stripe, AI agent'larının yaptıkları satın alımlardan yönlendirme ücreti toplamasını sağlayan bir yöntemi test ediyor.",
+        "Özete göre bu, AI şirketlerinin agent'ların getirdiği iş için perakendecilerden ücret almasının yolunu açıyor.",
+        "Yayın Stripe'ı agent'lar için baskın ödeme sağlayıcısı olarak tanımlıyor."
+      ],
+      "neden": null,
+      "cekince": "Makale okunamadı; bilgi yalnızca akıştaki kısa özete dayanıyor. Resmi teyit yok; Stripe'ın açıklaması görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Anthropic önünde AI güvenliği için yapılan açlık grevi 26. güne yaklaşırken sağlık gerekçesiyle sona erdi.",
+      "kaynak": "The Guardian, 19 Aralık"
+    },
+    {
+      "metin": "Modellik ajansları, markaların AI üretimi modelleri açıklamasını istiyor; Asos sitesinde bazı AI modellerini belirtmeden kullanıyor.",
+      "kaynak": "The Guardian, 19 Aralık"
+    },
+    {
+      "metin": "Axios, OpenAI'ın Skydive aracının kullanıcının kimliğiyle işlem yapmasının güvenlik ekipleri için yeni bir sorun yarattığını yazdı.",
+      "kaynak": "Axios, 19 Aralık"
+    },
+    {
+      "metin": "Kodiak AI, Teksas'ta Ikea için sürücüsüz bir TIR'la yük taşımaya başladı.",
+      "kaynak": "Semafor, 18 Aralık"
+    },
+    {
+      "metin": "Robinhood'da Grok ile işlem yapan kullanıcılar insan denetimini devre dışı bırakabiliyor.",
+      "kaynak": "Financial Times, 18 Aralık"
+    },
+    {
+      "metin": "Senatör Maggie Hassan, İçişleri Bakanı Doug Burgum'un AI yatırımlarını ve veri merkezi onay sürecini incelemeye alıyor.",
+      "kaynak": "Axios, 18 Aralık"
+    }
+  ]
+}
