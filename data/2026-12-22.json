@@ -1,0 +1,242 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-22",
+  "kapsam": "20 Aralık 2026 ~16:40 – 22 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Çip ihracat paketi 331-0 ile Trump'ın masasında",
+    "Anthropic, Claude Opus 5.6 ve Sonnet 5.6'yı çıkardı",
+    "OpenAI'dan GPT-6.2 Cyber ve Voyager programı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Temsilciler Meclisi çip ihracat paketini 331-0 ile geçirdi; tasarı Trump'ın masasında",
+      "ozet": [
+        "The Verge'e göre Temsilciler Meclisi 21 Aralık'ta paketi 331-0 ile onayladı; AI OVERWATCH Act, MATCH Act ve Chip Security Act'i içeren tasarı Başkan Trump'ın imzasına gitti.",
+        "Semafor'a göre Beyaz Saray henüz tutum bildirmedi.",
+        "BBC ve The Guardian'a göre Çin Dışişleri Bakanlığı sözcüsü, ABD'yi ihracat denetimlerini \"kötüye kullanmakla\" suçladı ve Çin'in \"kararlı önlemler\" alacağını söyledi."
+      ],
+      "neden": "The Verge'e göre Trump'ın imzalayıp imzalamayacağı belli değil, ancak Kongre'nin bir vetoyu aşacak oyu var görünüyor.",
+      "cekince": "Tasarı metni ve oylama kaydı okunamadı; oy sayısı basın aktarımına dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6'yı tartışmalı araştırma kısıtlarıyla birlikte çıkardı",
+      "ozet": [
+        "Anthropic, 21 Aralık'ta Claude Opus 5.6 ve Claude Sonnet 5.6'yı duyurdu; fiyatlar öncekilerle aynı ve Sonnet 5.6 ücretsiz planda varsayılan model oldu.",
+        "Şirkete göre Opus 5.6, güvenlik önlemleri olmadan kimyasal ve biyolojik silahlara ilişkin CB-2 eşiğini karşılıyor; genel yayın, korumalar güçlendirilene kadar bekletildi.",
+        "Şirketin kendi ölçümlerine göre Opus 5.6, FrontierCode 2.0'da yüzde 57,6 aldı (Opus 5.5: yüzde 47,3)."
+      ],
+      "neden": "LLM ön eğitim araştırması engeli Opus 5.6 ile yürürlüğe girdi; sınıflandırıcı ön eğitim verisi, tokenizer, mimari, optimizer ve ölçekleme çalışmalarını Opus 5.5'e yönlendiriyor.",
+      "cekince": "Kıyaslamalar şirketin beyanı; bağımsız doğrulama okunan kaynaklarda yok. Anthropic önlemlerin zararsız işleri de engelleyebileceğini kabul ediyor.",
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI, GPT-6.2 Cyber'ı duyurdu ve siber güvenlik için model kısıtlarını gevşetti",
+      "ozet": [
+        "OpenAI, 21 Aralık'ta GPT-6.2 Cyber'ı tanıttı; model Daybreak Red programındaki seçili müşterilere açıldı ve Amazon Bedrock üzerinden de sunuluyor.",
+        "Fiyat açıklanmadı.",
+        "OpenAI'a göre model, Chrome'da kod çalıştırmayı ölçen ExploitBench Plus'ta yüzde 82,7 başarı gösterdi (Gemini Titanium yüzde 63,5, Mythos 5.2 yüzde 36,5)."
+      ],
+      "neden": "Tüm Daybreak Red müşterileri GPT-6.3 Astra'ya daha az reddetmeyle erişecek; daha geniş bir grup olan Daybreak Blue ise GPT-6 Astra ve GPT-6.1 Sol'u daha az reddetmeyle deneyecek.",
+      "cekince": "Sonuçlar şirketin kendi beyanı; bulguların bir kısmı karartılmış ve açıkların çoğu hâlâ eşgüdümlü bildirim sürecinde.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "OpenAI, yayımlanmamış GPT-Ada modelini Voyager programıyla seçili ortaklara açıyor",
+      "ozet": [
+        "OpenAI, seçili şirketlere ve araştırma kurumlarına yeni yeteneklere erken erişim veren Voyager programını duyurdu; programdaki ilk model GPT-Ada.",
+        "Adı geçen ortaklar AMD, Shopify, Higgsfield, Epic Games ve Diode Computers; fiyat ve takvim açıklanmadı.",
+        "OpenAI'a göre GPT-Ada'nın tasarladığı 64 bit RISC-V işlemci çekirdekleri referans çekirdeğin ortalama 5 katı verim sağladı (GPT-6.3 Astra: 2,1 kat)."
+      ],
+      "neden": "Şirkete göre GPT-Ada, kendi Preparedness Framework'ünde siber güvenlikte \"Critical\", biyolojik/kimyasal yetenekler ve AI'ın kendini geliştirmesinde \"High\" eşiğini karşılıyor.",
+      "cekince": "Sonuçların çoğu OpenAI'ın veya ortaklarının beyanı; fizik çalışmaları hakem değerlendirmesinden geçmedi.",
+      "kaynaklar": [
+        {
+          "ad": "OpenAI",
+          "url": "https://openai.com/index/voyager"
+        },
+        {
+          "ad": "OpenAI (GPT-Ada ve fizik)",
+          "url": "https://openai.com/index/gpt-ada-physics"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Anthropic, yeni modelini 14 gün boyunca kendi yetenek araştırmasında kullanmadı",
+      "ozet": [
+        "Anthropic, 21 Aralık'ta \"hız sınırı\" pilotunun ilk sonuçlarını yayımladı.",
+        "Şirket, eğitimi 3 Aralık'ta biten \"Model 8\" adlı iç modeli 14 gün boyunca güvenlik çalışmalarına açık tuttu, ancak yetenek araştırmasında kullanılmasını durdurdu.",
+        "Anthropic ihlallerin genelde küçük ve kasıtsız olduğunu, kuralların kararlı bir kişiyi durduracak biçimde tasarlanmadığını belirtiyor."
+      ],
+      "neden": "Şirketin tahminine göre Model 8 kullanımının yaklaşık yüzde 0,3'ü durdurulan yetenek işlerine gitti; Model 7'nin ilk 14 gününde bu oran yaklaşık yüzde 12'ydi.",
+      "cekince": "Şirket bunu küçük bir ilk deneme olarak tanımlıyor: tek model, 14 gün, kuralları kendisi yazıp kendisi yorumladı.",
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "IPPR: AI, en kötü senaryoda Birleşik Krallık bütçesinde yılda 110 milyar sterlinlik açık yaratabilir",
+      "ozet": [
+        "The Guardian'a göre IPPR, AI'ın yaygın kullanımının 2036-37'ye kadar Birleşik Krallık kamu maliyesinde bugünkü fiyatlarla yılda 110 milyar sterlinlik gelir kaybına yol açabileceğini hesapladı.",
+        "Bu, modellenen üç senaryonun en kötüsü; ekonomik faaliyette yüzde 3'lük düşüş de içeriyor.",
+        "IPPR yöneticisi Carsten Jung, vergi sisteminin ücretlerin baskın gelir olduğu bir ekonomi için tasarlandığını ve yeniden düşünülmesi gerektiğini söyledi."
+      ],
+      "neden": "En kötü senaryoda istihdam vergilerindeki düşüşe, AI yazılımı satan ABD şirketlerinin ve yabancı sermayeli firmaların kârlarını başka ülkelere aktarmasıyla kurumlar vergisi kaybı ekleniyor.",
+      "cekince": "Rakamlar bir senaryo modeline dayanıyor; raporun kendisi okunamadı. En iyimser senaryoda verimlilik ve vergi geliri artıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Google DeepMind'ın yorumlanabilirlik ekibinin başındaki Neel Nanda istifa etti, METR'ye geçiyor",
+      "ozet": [
+        "TechCrunch'a göre Google DeepMind'da modellerin neden öyle davrandığını anlamaya çalışan ekibi yöneten Neel Nanda, \"AI çok hızlı gidiyor\" endişesiyle istifa etti.",
+        "Nanda, bağımsız güvenlik değerlendirme kuruluşu METR'ye katılacak.",
+        "Yayına göre bu, Google'dan 14 yıl sonra güvenlik kaygılarıyla ayrılan Jeff Klinger'ın ardından gelen ikinci istifa."
+      ],
+      "neden": "Nanda, laboratuvarların kendilerini denetleyemeyeceğini savunarak hükümetleri sınır AI geliştirmesini yavaşlatmaya zorlamaya çağırdı.",
+      "cekince": "Google'ın yorumu haberde yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Amazon, kataloğunu ilk kez bir dış AI agent'ına açtı: Instinct ürün gösterecek, ödeme Alexa'da",
+      "ozet": [
+        "TechCrunch'a göre Amazon, 21 Aralık'ta AI agent geliştiricisi Instinct ile anlaştığını açıkladı.",
+        "Instinct'in asistanı Amazon'un ürün kataloğunda arama yapıp öneri sunabilecek; satın alma aşamasında kullanıcı Alexa for Shopping'e yönlendirilecek.",
+        "Deneyim önce ABD'de, iMessage ve RCS üzerinden açılıyor; anlaşmanın mali koşulları açıklanmadı."
+      ],
+      "neden": "Yayına göre bu, Amazon'un agent'lar üzerinden alışverişe kendi koşullarıyla açık olduğunu gösteriyor; şirket Eylül'de Meta'nın Muse agent'ını platformundan engellemişti.",
+      "cekince": "Şirketlerin kendi duyuruları okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Axios: OpenAI ve Anthropic, yayımlanmamış modeller için dokuz haneli anlaşmalar önerdi; resmi teyit yok",
+      "ozet": [
+        "Axios'un akış özetine göre OpenAI ve Anthropic, yayımlanmamış sınır modellerine erişimi olası ortaklara satmayı gündeme getirdi.",
+        "Özete göre bazı görüşmelerde dokuz haneli (yüz milyon dolar ve üzeri) anlaşmalar konuşuldu; yapılar ortağa ve kullanıma göre değişiyor.",
+        "Özet, bazı işletmelerin bu teklifleri \"zorlayıcı\" bulduğunu aktarıyor."
+      ],
+      "neden": null,
+      "cekince": "Haber isimsiz kaynaklara dayanıyor ve makale okunamadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor. Tutarlar için resmi teyit yok.",
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: DeepSeek'in açık ağırlıklı modeli bazı web uygulamalarına beş dakikadan kısa sürede sızabiliyor; doğrulanmamış",
+      "ozet": [
+        "The Information'ın akış özetine göre DeepSeek V4.1 Flash gibi açık ağırlıklı modeller, bazı web uygulamalarına beş dakikadan kısa sürede ve 25 sentten düşük maliyetle girip veri çalabiliyor.",
+        "Bulgu, Thoughtful Lab adlı girişimin yeni bir değerlendirmesine dayanıyor."
+      ],
+      "neden": null,
+      "cekince": "Makale ve değerlendirme okunamadı; sonuç tek bir girişimin kendi testinden geliyor ve bağımsız olarak doğrulanmamış. Resmi teyit yok; DeepSeek'in açıklaması görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Anthropic, Claude'un anayasasının kısaltılmış ikinci sürümünü yayımladı; çoklu agent çalışmasına dair yeni bir bölüm var.",
+      "kaynak": "Anthropic, 21 Aralık"
+    },
+    {
+      "metin": "Google, AI aramanın tıklamaları azalttığını kabul eden Cloud blog yazısını \"editoryal hata\" diyerek kaldırdı.",
+      "kaynak": "TechCrunch, 21 Aralık"
+    },
+    {
+      "metin": "Avrupa Komisyonu, Nvidia'nın 13 milyar dolarlık Hugging Face satın almasını inceleyecek.",
+      "kaynak": "WSJ, 21 Aralık"
+    },
+    {
+      "metin": "Jensen Huang, haftalardır süren kriz için Nvidia çalışanlarından özür diledi.",
+      "kaynak": "Bloomberg, 21 Aralık"
+    },
+    {
+      "metin": "Morgan Stanley analizine göre büyük teknoloji şirketleri 2027'de AI altyapısı için 1 trilyon dolar daha borçlanabilir.",
+      "kaynak": "Semafor, 21 Aralık"
+    }
+  ]
+}
