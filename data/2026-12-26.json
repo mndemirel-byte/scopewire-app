@@ -1,0 +1,235 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-26",
+  "kapsam": "24 Aralık 2026 ~16:40 – 26 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli. Noel tatili nedeniyle haber akışı zayıftı.",
+  "one_cikanlar": [
+    "Çin: ABD çip yasasına kesinlikle misilleme yapacağız",
+    "Kral Charles Noel mesajında AI için uyardı",
+    "FT: Amazon, OpenAI ve Meta ile görüşüyor"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Çin Ticaret Bakanlığı: ABD çip yasasına \"kesinlikle misilleme yapacağız\"",
+      "ozet": [
+        "Çin Ticaret Bakanlığı sözcüsü 25 Aralık'ta, ABD çip yasasının başka ülkelerin egemenliğine müdahale ettiğini söyledi ve \"Çin kesinlikle kararlı biçimde misilleme yapacaktır\" dedi.",
+        "Açıklamaya göre yasa uygulanırsa tedarik zincirlerinde \"büyük sarsıntı ve kaos\" kaçınılmaz olacak ve sorumluluk ABD'ye ait olacak; metin hangi karşı önlemlerin alınacağını belirtmiyor.",
+        "BBC'ye göre Trump WSJ'ye yasanın \"muhtemelen büyük çaplı bir ticaret savaşına, hatta daha kötüsüne\" yol açacağını, ancak \"ayrıntıların çoğunun başkana bağlı\" olduğunu söyledi.",
+        "Analist Dan Ives, en kötü senaryoda Nvidia'nın çip satışlarının yüzde 15–20'sinin etkilenebileceğini belirtti."
+      ],
+      "neden": "BBC, açıklamanın alışılmadık ölçüde sert olduğunu ve iki ülkenin bu hafta altı ay uzattığı ticaret ateşkesini tartışmalı hale getirdiğini yazıyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Paper (Çin Ticaret Bakanlığı açıklaması)",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34788067"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Kral Charles Noel mesajında AI'ya değindi: teknolojinin ateşi \"insanlığın ışığını\" gölgelememeli",
+      "ozet": [
+        "Kral III. Charles, 25 Aralık'ta yayımlanan Noel mesajında yeni teknolojilerin potansiyelinin \"hem muazzam iyilik hem de büyük zarar için neredeyse sınırsız\" olduğunu söyledi.",
+        "Kral, teknolojinin akkor ateşi daha da parlak yandıkça onun içimizdeki insanlık ışığını gölgelemesine asla izin verilmemesi gerektiğini söyledi.",
+        "Konuşmada \"AI\" sözcüğü geçmiyor; Kral \"makine\", \"bilgisayar kodu\" ve \"mikroçip\" ifadelerini kullanıyor.",
+        "The Guardian'a göre Kral bu yıl Nvidia, Google DeepMind ve OpenAI gibi şirketlerin yöneticilerini iki kez bir araya getirdi."
+      ],
+      "neden": null,
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Yahoo News UK (konuşmanın tam metni)",
+          "url": "https://uk.news.yahoo.com/king-speech-read-charles-2026-151036588.html"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Anket: Britanyalıların yüzde 60'ı akıllı gözlüklerin yanında rahatsız",
+      "ozet": [
+        "The Guardian için Ipsos'un aralıkta Büyük Britanya'da 2.100'den fazla yetişkinle yaptığı ankete göre katılımcıların yüzde 60'ı akıllı gözlüklerin yanında kendini rahatsız hissediyor.",
+        "Katılımcıların yüzde 66'sı siyasetçilerin gözlük kullanmasını kabul edilemez buluyor; yüzde 54'ü polisin kullanmasını kabul edilebilir sayıyor.",
+        "Meta sözcüsü, kameralı her gözlükte kayıt sırasında yanan ve kapatılamayan bir ışık bulunduğunu söyledi."
+      ],
+      "neden": "Yayına göre rahatsızlık, yüz tanıma kameraları, kameralı kapı zilleri ve araç içi kameralara duyulandan belirgin biçimde yüksek.",
+      "cekince": "Anketin kendisi okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Alman dublaj sanatçıları Netflix'in AI sözleşmesi konusunda ikiye bölündü",
+      "ozet": [
+        "BBC'ye göre yılın başında yüzlerce Alman dublaj sanatçısı, seslerinin AI kopyasıyla değiştirilmesinden korktukları için Netflix'in yeni AI sözleşmelerini imzalamayı reddetmişti.",
+        "Oyuncu sendikası BFFS geçen ay Netflix ile anlaştı; ancak anlaşma, ses kayıtlarının AI eğitiminde kullanılmasına itiraz hakkı içermiyor.",
+        "Jason Momoa'nın Almanca sesi Matti Klemm, sesinin AI eğitiminde kullanıldığını öğrendiğini söyleyerek Netflix'e dava açıyor."
+      ],
+      "neden": "Ocakta yürürlüğe girecek AI maddesine göre Netflix, bir sanatçının AI ses kopyasını üretmek için \"ayrı ve açık rıza\" almak ve telif ödemelerini \"önemli ölçüde\" artırmak zorunda.",
+      "cekince": "Dublaj sanatçıları derneği VDS anlaşmayı yetersiz buluyor; Netflix AI kullanımının ilgili ülkenin hukukuna uygun olduğunu belirtti. Sözleşme metni okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "İngiltere'nin eski kamu yönetimi başkanı: Whitehall eski sistemlerini AI ile yenilemeli",
+      "ozet": [
+        "The Guardian'a göre Lord Gus O'Donnell, siber tehditler büyürken devletin eskimiş bilgi işlem sistemlerini dönüştürmek için AI kullanımına \"sürekli odaklanılması\" gerektiğini söyledi.",
+        "O'Donnell, AI'nın iş kaybına yol açmak zorunda olmadığını savundu ve bakanların da AI eğitimi almasını istedi.",
+        "Eski teknoloji direktörü David Knott'a göre güncelliğini yitirmiş sayılan altyapının payı 2023'te yüzde 26 iken 2024'te yüzde 28'e çıktı."
+      ],
+      "neden": "Yayına göre birkaç kamu hizmeti AI destekli saldırıya uğradı; Çalışma ve Emeklilik Bakanlığı'na yönelik girişim, yardım ödeme sistemlerinin yaklaşık altı gün devre dışı kalmasına yol açtı.",
+      "cekince": "Global Government Forum için Cognizant ile hazırlanan raporun kendisi okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "404 Media: Meta'nın video modeliyle üretilen sahte \"kullanıcı reklamları\" viral oldu",
+      "ozet": [
+        "404 Media'ya göre aynı metni farklı etnik kökenlerden kadınların okuduğu bir dizi saç bakım videosu X'te 10 milyondan fazla görüntülendi; videoların tümü AI üretimi.",
+        "Yayına göre videolar gerçek bir ürün kampanyası değil; pazarlamacı Mukund Kapoor'un Meta'nın Muse Video 2 modeliyle AI reklamı yapmayı anlatmak için hazırladığı örnekler.",
+        "Kapoor'a göre her video tek bir metin isteminden, referans fotoğraf olmadan üretildi."
+      ],
+      "neden": "Yayın, sosyal medya şirketlerinin AI içeriğini yalnızca teşvik etmekle kalmayıp artık reklamverenlerin bunu üretmesine doğrudan yardım ettiğini yazıyor.",
+      "cekince": "Bu bir yorum-haberdir; Marketer Finds yazısı okunmadı, haberde Meta'nın yanıtı yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "404 Media",
+          "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "TechCrunch: 2026'da en az 16 araştırmacı AI laboratuvarlarından güvenlik kaygısıyla ayrıldı",
+      "ozet": [
+        "TechCrunch'ın yıl sonu dökümüne göre şubattan bu yana en az 16 araştırmacı ve mühendis AI laboratuvarlarındaki işlerinden ayrıldı veya ayrılmak zorunda kaldı.",
+        "Yayına göre birçoğu AI'nın, insanlığın onu denetlemeyi öğrenmesinden daha hızlı ilerlediği uyarısını yaptı; yayın bu eğilime \"pace-quitting\" adını veriyor.",
+        "Listede Anthropic'ten Mrinank Sharma ve Joe Benton, OpenAI'dan Joshua Achiam, Google DeepMind'dan Josh Engels gibi isimler var."
+      ],
+      "neden": "Yayına göre ayrılanların neredeyse tümü ileri AI geliştirme hızının yavaşlatılmasını istiyor; bir kısmı METR gibi bağımsız denetçilere geçti.",
+      "cekince": "Bu bir derleme yazısıdır; yeni bir ayrılık duyurusu içermiyor. WSJ'nin aynı günkü yıl değerlendirmesi okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Financial Times: Bankalar AI destekli saldırı dalgasıyla karşı karşıya",
+      "ozet": [
+        "Financial Times'ın akış özetine göre kurumsal siber ihlaller hızla artarken finans kuruluşları, ellerinde tuttukları para nedeniyle özellikle yoğun saldırı altında.",
+        "Haberin başlığı bir kaynağın \"hacking demokratikleşti\" sözünü taşıyor."
+      ],
+      "neden": null,
+      "cekince": "Makale okunamadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor. Hangi bankaların etkilendiği, saldırı sayıları ve sözün kime ait olduğu özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "OpenAI'ın yükselişini anlatan \"Artificial\" filmi ABD basınının gündeminde",
+      "ozet": [
+        "Akış özetlerine göre Luca Guadagnino'nun OpenAI'ın yükselişini anlatan filmi \"Artificial\" için WSJ 25 Aralık'ta bir eleştiri, The New York Times bir oyuncu rehberi yayımladı.",
+        "Filmde Sam Altman'ı Andrew Garfield, Ilya Sutskever'i Yura Borisov canlandırıyor."
+      ],
+      "neden": "Yazılar, OpenAI'ın EIM-1 olayı ve Altman'ın federal düzenleme çağrısıyla gündemde olduğu bir haftada çıktı.",
+      "cekince": "Her iki yazı da okunmadı; bilgi yalnızca akıştaki başlık ve özetlere dayanıyor. Gösterim tarihi ve dağıtım ayrıntıları özetlerde yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Financial Times: Amazon, mağazasını OpenAI ve Meta'nın alışveriş asistanlarına açmayı görüşüyor; resmi teyit yok",
+      "ozet": [
+        "Financial Times'ın akış özetine göre Amazon, Amazon ürünlerini önermesi için AI agent'ı Instinct ile ortaklık kurdu ve Meta ile OpenAI'la benzer bağlantıları görüşüyor.",
+        "Instinct anlaşması resmen duyurulmuştu; yeni olan, Meta ve OpenAI ile görüşme iddiası.",
+        "Amazon eylülde Meta'nın Muse agent'ını platformundan engellemişti."
+      ],
+      "neden": null,
+      "cekince": "Makale okunamadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor ve kimden geldiği belirtilmiyor. Amazon, Meta veya OpenAI'dan resmi teyit yok; doğrulanmamış bir iddia olarak okunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Singapur'un Megaspeed'i 28 Aralık Pazartesi mahkemeye çıkarması bekleniyor; şirket geçen ay ABD ticaret kara listesine de alınmıştı.",
+      "kaynak": "Semafor, 25 Aralık"
+    },
+    {
+      "metin": "Coinbase, bir yatırma işleme hatasından kaynaklanan saldırıda \"az miktarda\" şirket fonunun çalındığını, müşteri fonlarının etkilenmediğini açıkladı.",
+      "kaynak": "The Information, 25 Aralık"
+    },
+    {
+      "metin": "Science dergisi \"matematiğin dönüşümünü\" yılın buluşu seçti.",
+      "kaynak": "Semafor, 24 Aralık"
+    },
+    {
+      "metin": "Anketlere göre küçük işletmeler tanıtım malzemelerinde daha çok üretken AI kullanıyor, müşteriler ise bundan giderek daha az hoşlanıyor.",
+      "kaynak": "Financial Times, 25 Aralık"
+    },
+    {
+      "metin": "Dindar AI araştırmacıları modellere Hristiyan ahlakı kazandırmanın zararlı eylemleri önleyeceğini savunuyor.",
+      "kaynak": "Financial Times, 25 Aralık"
+    }
+  ]
+}
