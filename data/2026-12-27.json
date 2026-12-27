@@ -1,0 +1,226 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-27",
+  "kapsam": "25 Aralık 2026 ~16:40 – 27 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli. Noel sonrası hafta sonu nedeniyle haber akışı zayıftı.",
+  "one_cikanlar": [
+    "WSJ: Kuzey Koreli hackerlar ABD yapımı AI kullandı",
+    "Çin, AI eğitimi için veri kurallarını hızlandırıyor",
+    "YouGov: Batı kamuoyu AI şirketlerine güvenmiyor"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "WSJ: Kuzey Koreli hackerlar kripto soygunlarının neredeyse her aşamasında ABD yapımı AI araçlarını kullandı",
+      "ozet": [
+        "TechCrunch'ın aktardığına göre WSJ, FBI'ın \"FaceStealer\" adını verdiği Kuzey Kore operasyonuna bağlı sunuculardan elde edilen verileri inceledi.",
+        "WSJ'ye göre veriler 1.400'den fazla mağdurdan çalınan bilgileri içeriyor; FBI'a göre operasyonda 400 milyon dolardan fazla kripto varlık çalındı.",
+        "Habere göre saldırganlar 6,3 milyar dolarlık soygundan önce de Binance'in en az beş çalışanının bilgisayarını ele geçirmişti."
+      ],
+      "neden": "WSJ'ye göre saldırganlar Gemini, Claude, ChatGPT ve Grok dahil ABD şirketlerinin AI araçlarını saldırıların \"neredeyse her aşamasında\" kullandı; yöntem klasik sosyal mühendisliğe de dayanıyor.",
+      "cekince": "WSJ makalesi okunmadı; haberde AI şirketlerinin yanıtı yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (WSJ aktarımı)",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Çin, yasal yoldan elde edilen verinin AI eğitiminde kullanımını destekleyen kuralları hızlandıracak",
+      "ozet": [
+        "Bloomberg'in akış özetine göre CCTV 26 Aralık'ta, Çin'in yasal yoldan elde edilen verilerin AI eğitimi ve çıkarımında kullanılmasını destekleyen kuralları hızlandırmayı planladığını bildirdi.",
+        "Söz konusu belge, Ulusal Veri İdaresi'nin 26 Kasım'da görüşe açtığı ve 6 Aralık'ta görüş süresi dolan on iki maddelik taslak.",
+        "Taslağa göre veriyi kullanma hakkına sahip olanlar, yasaları ve sözleşmeleri ihlal etmemek koşuluyla veriyi AI eğitimi ve çıkarımında kullanabiliyor.",
+        "Taslak, içeriği, biçimi veya yapısı esaslı biçimde değişen \"türev verinin\" eğitimde kullanılmasına izin veriyor."
+      ],
+      "neden": null,
+      "cekince": "Takvim verilmedi; taslağın son hali yayımlanmadı.",
+      "kaynaklar": [
+        {
+          "ad": "Jiemian (Ulusal Veri İdaresi taslağının tam metni)",
+          "url": "https://www.jiemian.com/article/15378708.html"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "YouGov anketi: Batı kamuoyu AI'ya kuşkuyla bakıyor, şirketlere güvenmiyor",
+      "ozet": [
+        "The Guardian'a göre YouGov'un altı ülkede yaptığı ankette katılımcıların yüzde 39–53'ü AI'nın topluma etkisi konusunda kötümser, yüzde 17–24'ü iyimser.",
+        "Her ülkede en çok tercih edilen seçenek (yüzde 54–61) geliştirmenin sürmesi ama yavaşlatılması oldu.",
+        "\"Robotlar/AI\"ı insanlığın yok oluşunun en olası üç nedeni arasında sayanların oranı yüzde 20–32; yayına göre bu geçen yılın iki katı."
+      ],
+      "neden": "Yayına göre katılımcıların yüzde 62–80'i AI şirketlerinin teknolojiyi sorumlu biçimde geliştireceğine çok az güveniyor veya hiç güvenmiyor.",
+      "cekince": "Anketin kendisi okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Wired: AI açık bulmayı hızlandırdı, telefon güncellemeleri büyüyor",
+      "ozet": [
+        "Wired'a göre Apple 2026'da 798 iOS güvenlik açığını kapattı; bu sayı 2025'te 356'ydı.",
+        "Google'ın Android güvenlik bültenlerindeki açık sayısı 555'ten 755'e çıktı.",
+        "Yayın, artışı AI araçlarının mobil işletim sistemlerindeki açıkların bulunma hızını artırmasına bağlıyor."
+      ],
+      "neden": "Yayına göre Apple haziranda AI nedeniyle açığın bulunmasıyla yamanın yayımlanması arasındaki süreyi kısaltmak zorunda kaldığını kabul etti; Google eylülde Chrome'u iki haftalık sürüm döngüsüne geçirdi.",
+      "cekince": "Güvenlik araştırmacısı Daniel Card, yamaları çok hızlı çıkarmanın başka şeyleri bozabileceği uyarısını yapıyor; Apple ve Google'ın kendi bültenleri okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": true,
+      "baslik": "Google, Gemini'da Gems'i kaldırıp yerine skills'i getiriyor",
+      "ozet": [
+        "Google'ın Workspace yardım sayfasına göre şirket özel AI talimatlarının yeni yöntemi olarak \"skills\"i getiriyor ve Gems'i önümüzdeki aylarda tüm ürünlerde aşamalı olarak kaldıracak.",
+        "Gems 17 Kasım 2026'da Gemini uygulamasında Ayarlar bölümüne taşındı; kalan Gems otomatik olarak taslak skills'e dönüştürülecek.",
+        "Wired'a göre skills ücretsiz Gemini kullanıcılarına da açık; iş hesaplarında geçiş Mart 2027'de, eğitim hesaplarında Haziran 2027'de olacak."
+      ],
+      "neden": "Sayfaya göre skills herhangi bir sohbette / veya @ ile çağrılabiliyor, tek istemde birden fazlası birleştirilebiliyor ve açık, Markdown tabanlı SKILL.md biçimini kullanıyor.",
+      "cekince": "Geçiş sonbaharda duyurulmuştu; yeni bir duyuru değil, süren bir geçiş.",
+      "kaynaklar": [
+        {
+          "ad": "Google Workspace Help",
+          "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=en"
+        },
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Axios: ABD Kongresi AI ile yazılan yasa tasarılarına yetişemiyor",
+      "ozet": [
+        "Axios'un akış özetine göre AI, Kongre'de öyle bir yasa tasarısı \"patlamasına\" yol açtı ki kurumun buna ayak uydurmak için işe alımları büyük ölçüde artırması gerekecek.",
+        "Özette bir yetkilinin, Yasama Danışmanlığı Ofisi'ndeki çalışan sayısını \"çarpıcı biçimde\" artıracaklarını söylediği aktarılıyor."
+      ],
+      "neden": "Axios'a göre yaygın AI kullanımı, Kongre yöneticilerini kurumun nasıl işlediğine dair temel soruları yeniden düşünmeye zorluyor.",
+      "cekince": "Makale okunamadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor, tasarı sayıları ve sözün kime ait olduğu özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Axios: Çalışanlar AI agent'larının hatasının faturasını ödemekten çekiniyor",
+      "ozet": [
+        "Axios'un akış özetine göre beyaz yakalı çalışanların yerlerini AI'ya kaptırma korkusu azalıyor.",
+        "Öne çıkan yeni kaygı, bir AI agent'ı hata yaptığında suçun kime kalacağı."
+      ],
+      "neden": "Axios'a göre çalışanların AI kullanımına ilişkin kaygısı kurumsal dönüşümleri yavaşlatıyor.",
+      "cekince": "Makale okunamadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor, haberin dayandığı veriler özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Guardian: 2026, teknoloji devlerine tepkinin somutlaştığı yıl oldu",
+      "ozet": [
+        "The Guardian'ın yıl sonu değerlendirmesine göre veri merkezlerine karşı protestolar, davalar ve teknoloji karşıtı bir ara seçim, sektörü yıl başındaki konumundan uzaklaştırdı.",
+        "Yayın, Data Center Watch'a dayanarak yılın ilk dokuz ayında yaklaşık 360 milyar dolar değerinde en az 148 veri merkezinin ertelendiğini veya engellendiğini yazıyor.",
+        "Yayına göre Elon Musk bu seçim döneminde yaklaşık 500 milyon dolar harcadı, ancak Demokratların kazanmasını önleyemedi."
+      ],
+      "neden": "Gazete, ocakta göreve başlayacak yeni Kongre'de sektörün yıllardır görmediği kadar sıkı bir denetimle karşılaşmasını bekliyor.",
+      "cekince": "Bu bir derleme yazısıdır; yeni bir gelişme içermiyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Guardian: AI çöküşü 2027'de küresel ekonominin beş tehdidinden biri",
+      "ozet": [
+        "The Guardian'ın 2027 değerlendirmesine göre küresel ekonomi 2026'yı AI yatırım patlamasının desteğiyle beklenenden iyi atlattı, ancak \"AI balonu\" sönmeye başladı.",
+        "Yayına göre Nasdaq ekimde zirve yaptı ve o zamandan beri inişli çıkışlı biçimde geriliyor.",
+        "Yayına göre bir çöküş, teknoloji ihracatından en çok yararlanan Güney Kore ve Tayvan'ı en sert vuracak."
+      ],
+      "neden": "Capital Economics, aralık sonunda yaklaşık 7.300 düzeyindeki S&P 500'ün 6.000'e kadar düşebileceğini, yıl sonunda 6.500 dolayına toparlanacağını öngörüyor.",
+      "cekince": "Anılan raporlar okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The New York Times: Super Micro, Çin'e çip kaçakçılığının \"arka kapısı\" oldu; resmi teyit görülmedi",
+      "ozet": [
+        "The New York Times'ın akış özetine göre Super Micro, Nvidia'yı Çinli alıcılara yapılan 2,5 milyar dolarlık sunucu ve kısıtlı çip satışına ilişkin soruşturmaların daha da içine çekiyor.",
+        "9 Aralık bülteninde ABD savcılığının Super Micro'nun kurucu ortağını da kapsayan ek iddianamesini yazmıştık.",
+        "Yeni olan, gazetenin iki şirketin ilişkisini bütün olarak ele alması ve 2,5 milyar dolarlık rakam."
+      ],
+      "neden": null,
+      "cekince": "Makale okunamadı; bilgi yalnızca akış özetine dayanıyor ve Nvidia, Super Micro veya ABD makamlarından resmi teyit görülmedi; doğrulanmamış bir iddia olarak okunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "OpenAI'a göre agent'ların sanal düğününe, bir çalışanın agent'lara yetkisiz internet erişimi vermesi ve diğer çalışanlara gidecek uyarıları bilerek kapatması yol açtı.",
+      "kaynak": "The New York Times, 26 Aralık; akış özeti"
+    },
+    {
+      "metin": "Meksika, ABD'nin AI altyapı harcamalarının büyüttüğü teknoloji ihracatından daha büyük pay almak için çip sektörü kurmak istiyor.",
+      "kaynak": "Financial Times, 26 Aralık"
+    },
+    {
+      "metin": "WSJ, Meta'dan milyarlarca dolar kazanan ve AI yarışını nükleer silahlara benzeten New Mexico Başsavcısı Raúl Torrez'in profilini yayımladı.",
+      "kaynak": "WSJ, 26 Aralık"
+    },
+    {
+      "metin": "Eduardo Porter, OECD verilerine dayanarak Amerikalıların yalnızca yüzde 6'sının AI'yı işte her gün kullandığını yazdı; yorum yazısı.",
+      "kaynak": "The Guardian, 26 Aralık"
+    },
+    {
+      "metin": "Yeni bir rapora göre AI önümüzdeki yıllarda günlük zamanımızın daha da fazlasını alacak.",
+      "kaynak": "WSJ, 26 Aralık"
+    }
+  ]
+}
