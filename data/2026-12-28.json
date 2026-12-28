@@ -1,0 +1,232 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-28",
+  "kapsam": "26 Aralık 2026 ~16:40 – 28 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli. Yıl sonu tatili nedeniyle haber akışı zayıftı",
+  "one_cikanlar": [
+    "Trump çip yasasını imzalamayacak, veto da etmeyecek",
+    "Google, Gemini'a şifre kırmaya karşı önlem getirdi",
+    "SK hynix HBM4E'de seri üretime erken başladı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Trump çip ihracat yasasını imzalamayacak ama veto da etmeyecek; yasa yürürlüğe giriyor",
+      "ozet": [
+        "The Guardian'a göre Trump 27 Aralık'ta Export Controls Modernization Act of 2026'yı imzalamayacağını, ancak yasanın ilerlemesine izin vereceğini yazdı.",
+        "Yayına göre bu, tasarının yasalaşması anlamına geliyor; Trump 25 Aralık bülteninde aktardığımız gibi paketi imzalayacağını söylemişti.",
+        "The Guardian'a göre AB yasanın geçmesinden \"üzüntü duyduğunu\" bildirdi; analistler ASML'nin işinin yüzde 10'unu kaybedebileceğini tahmin ediyor."
+      ],
+      "neden": "The Guardian'a göre yasa ileri AI çiplerinin Çin'e ihracatını kısıtlıyor ve çiplere konum izleme getiriyor; Temsilciler Meclisi'nden 331-0 oyla, Senato'dan da oybirliğiyle geçti.",
+      "cekince": "Trump'ın paylaşımının tam metni okunmadı; alıntılar The Guardian'ın aktarımıdır ve Çin'in hangi karşı önlemleri alacağı açıklanmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable"
+        },
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google, Gemini'ın yaygın şifreleme sistemlerini kırmak için kullanılmasını yasaklıyor ve engelliyor",
+      "ozet": [
+        "Google DeepMind 27 Aralık'ta, modellerinin yaygın kullanılan kriptografinin güvenliğini azaltmak için kullanılmasının yasak olduğunu kullanım politikasına daha açık yazacağını duyurdu.",
+        "Şirket en yeni Gemini modellerinde (şu an Carbon ve Neon) yaygın kriptografik şemaların kırılmasını önlemeyi amaçlayan koruma önlemlerini devreye almaya başladı.",
+        "Google'a göre önlemler \"sınırlı sayıda, çok belirli isteği\" etkileyecek; kodun kuantum sonrası kriptografiye taşınması, kriptografi eğitimi ve ispat üretimi serbest kalıyor."
+      ],
+      "neden": "Yazı, 2 Aralık'ta NSA, CISA ve Ulusal Siber Direktörlük Ofisi'nin kuantum sonrası şifrelemeye geçiş çağrısına atıf yapıyor; Anthropic Claude için benzer bir yasak getirmişti.",
+      "cekince": "Şirket gereksiz retler olabileceğini kabul ediyor ve yanlış pozitifleri azaltmak için çalıştığını söylüyor.",
+      "kaynaklar": [
+        {
+          "ad": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+        },
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "SK hynix, HBM4E'nin geliştirmesini tamamladı ve seri üretime planlanandan erken başladı",
+      "ozet": [
+        "SK hynix 27 Aralık'ta, AI için yeni nesil yüksek bant genişlikli belleği HBM4E'nin geliştirmesini tamamladığını ve seri üretime başladığını duyurdu.",
+        "Üretime giren ürün, sekiz adet 32 Gb DRAM yongasını üst üste dizen 8 katmanlı 32 GB sürüm.",
+        "Duyuruya göre ürün pin başına 16 Gbps'yi aşan hız ve HBM4'e kıyasla yüzde 20'den fazla güç verimliliği sunuyor."
+      ],
+      "neden": "Şirkete göre müşteri talebi 8 katmanlı ürüne kayıyor; Bloomberg'in akış özetine göre hamle, Samsung Electronics'le rekabetin kızıştığı bir dönemde geldi.",
+      "cekince": "Şirket müşteri adı ve üretim hacmi vermedi.",
+      "kaynaklar": [
+        {
+          "ad": "SK hynix",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Bloomberg: Mistral AI kasımda bir güvenlik olayı yaşadığını açıkladı",
+      "ozet": [
+        "Bloomberg'in akış özetine göre Fransız AI girişimi Mistral AI, kasımda sandbox adı verilen bazı ortamlarını etkileyen bir \"güvenlik olayı\" yaşadığını söyledi.",
+        "Haberin bağlantısına göre bilgi AFP'ye dayanıyor.",
+        "Şirketin güvenlik duyuruları sayfasında kasım olayına ilişkin ayrı bir kayıt görülmedi."
+      ],
+      "neden": null,
+      "cekince": "Makale okunamadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor ve etkilenen kullanıcı sayısı, erişilen veriler ile saldırının kaynağı özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg (AFP aktarımı)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "TechCrunch: Asya-Pasifik yılı siber alarmla kapatıyor; Çin'de ödeme şirketlerine AI destekli saldırı",
+      "ozet": [
+        "TechCrunch'ın Caixin'e dayandırdığı habere göre Çin'de 50'den fazla üçüncü taraf ödeme şirketi Noel haftasında AI destekli siber saldırılara uğradı.",
+        "Habere göre en az bir işletme yüz binlerce dolar kaybetti.",
+        "Japonya Dijital Ajansı Mynaportal'daki ihlalin 300.000 kişinin verisini açığa çıkarmış olabileceğini bildirdi; Singapur'da yaklaşık 1,1 milyon kişinin verisi açığa çıktı."
+      ],
+      "neden": "Habere göre saldırganların şirket içi sistemleri ele geçirip kurumsal yazılımları bankalara bağlayan hizmetler üzerinden yetkisiz işlem başlattığı düşünülüyor.",
+      "cekince": "Yazılımdaki açıkların rol oynayıp oynamadığı ve hangi AI araçlarının kullanıldığı belli değil; Caixin haberi ve kurum açıklamaları okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Caixin aktarımı)",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Financial Times: AI borcunu sigortalamanın maliyeti rekor düzeye çıktı",
+      "ozet": [
+        "Financial Times'ın akış özetine göre AI ile bağlantılı borçlara karşı koruma sağlayan kredi temerrüt takaslarının (CDS) maliyeti yıl boyunca yükseldi ve son haftalarda yeni zirvelere ulaştı.",
+        "Dünkü bültende The Guardian'ın, AI yatırım balonunun sönmesini 2027'de küresel ekonominin beş tehdidinden biri saydığını yazmıştık."
+      ],
+      "neden": null,
+      "cekince": "Makale okunamadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor ve hangi şirketlerin borcunun kastedildiği ile düzeyler özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Financial Times: AB, öncü AI yarışını ABD ve Çin'e bırakmayı reddediyor",
+      "ozet": [
+        "Financial Times'ın akış özetine göre AB, en ileri AI modellerini geliştirme yarışından çekilmeyi kabul etmiyor.",
+        "Hangi kurum veya yetkililerin konuştuğu, açıklanan bir bütçe veya program olup olmadığı özette yer almıyor."
+      ],
+      "neden": "Özete göre bazı isimler, Avrupa'nın uygulamaya odaklanarak bulut bilişim gibi başka teknolojilerde yaşadığı deneyimi tekrarlama riski taşıdığı uyarısını yapıyor.",
+      "cekince": "Makale okunamadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "BBC: Hindistan, 50 milyon bekleyen dava için mahkemelerde AI araçlarına yöneliyor",
+      "ozet": [
+        "BBC'ye göre Hindistan mahkemelerinde 50 milyondan fazla dava bekliyor.",
+        "Adalat AI'ın kurucu ortağı Utkarsh Saxena, şirketin 12 eyalette yaklaşık 6.500 duruşma salonunda, yani yargının yüzde 25'inden fazlasında kullanıldığını söyledi.",
+        "BBC'ye göre bir başka platform olan Nyaay AI'ı Yüksek Mahkeme ve 25 eyalet yüksek mahkemesinin 16'sı kullanıyor."
+      ],
+      "neden": "Saxena'ya göre aracı kullanan mahkemelerde görülen dava sayısı yüzde 33 arttı; rakamlar şirketin kendi beyanıdır.",
+      "cekince": "Avukat Nikhil Narendran veri yönetişiminin ve sağlayıcı seçiminin şeffaf olmadığını söylüyor; BBC'ye göre Hindistan'da mahkemelerde AI kullanımını düzenleyen özel bir yasa yok.",
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Wired: Claude'un ana ekran widget'ları işe yarıyor ama yavaş",
+      "ozet": [
+        "Wired yazarı Reece Rogers, Anthropic'in aralık başında beta olarak sunduğu, Claude'a telefonun ana ekranı için kişisel widget ürettirme özelliğini bir hafta denedi.",
+        "Özellik iOS ve Android'de, aylık 20 dolardan başlayan ücretli planlarda kullanılabiliyor."
+      ],
+      "neden": "Yazara göre istenen widget'ı tarif etmek yetiyor; Claude veri kaynağını buluyor ve farklı boyutlar için tasarımı yapıyor.",
+      "cekince": "Yazıya göre bir widget'ın üretilmesi denemelerde yaklaşık 30 dakika sürdü ve her widget yalnızca tek bir uygulamaya doğrudan bağlanabiliyor; bu bir inceleme yazısıdır.",
+      "kaynaklar": [
+        {
+          "ad": "Wired",
+          "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Axios: Beyaz Saray, Cumhuriyetçilere çip yasasının \"Üçüncü Dünya Savaşı\"na yol açabileceği mesajını gönderdi; resmi teyit görülmedi",
+      "ozet": [
+        "TechCrunch'ın aktardığına göre Axios, tatil sırasında Trump adına Kongre'deki Cumhuriyetçilere gönderilen bir mesajın tam metnini elde etti.",
+        "Mesajda yeni çip ihracat denetimlerinin \"kelimenin tam anlamıyla Üçüncü Dünya Savaşı'yla sonuçlanabileceği\" ve Çin'in Tayvan'a saldırısının artık \"kaçınılmaz\" olduğu söyleniyor.",
+        "Axios'un akış özetine göre mesaj Tayvan'ın Çin'in parçası olduğunu öne sürüyor ve acil bir toplantı çağrısı yapıyor."
+      ],
+      "neden": null,
+      "cekince": "İddia Axios'un elde ettiğini söylediği bir belgeye dayanıyor; Axios makalesi okunamadı ve Beyaz Saray'dan mesajı doğrulayan resmi bir açıklama görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (Axios aktarımı)",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+        },
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Axios, AI'nın kullanıcının istemini beklemeden sohbeti kendisinin başlattığı bir döneme girildiğini yazdı.",
+      "kaynak": "Axios, 27 Aralık; akış özeti"
+    },
+    {
+      "metin": "Kawasaki Heavy Industries'in başkanı, rutin fabrika işleri için insansı robotların unutulması gerektiğini söyledi.",
+      "kaynak": "Financial Times, 27 Aralık"
+    },
+    {
+      "metin": "The Information'a göre Amazon hisseleri, beklenen kâr büyümesine göre düzeltildiğinde 2008'den beri en düşük düzeyde; yatırımcılar AI harcamalarının getirisinden kaygılı.",
+      "kaynak": "The Information, 27 Aralık; akış özeti"
+    },
+    {
+      "metin": "The New York Times Magazine, AI destekli saldırıların gündelik altyapıyı hedef almasının hiç bu kadar kolay olmadığını yazdı.",
+      "kaynak": "The New York Times, 27 Aralık; akış özeti"
+    },
+    {
+      "metin": "Wired, sohbet botları ve 3D yazıcılarla evde üretim yapan \"vibe printing\" akımını anlattı.",
+      "kaynak": "Wired, 27 Aralık"
+    }
+  ]
+}
