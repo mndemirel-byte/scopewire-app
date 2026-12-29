@@ -1,0 +1,238 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-29",
+  "kapsam": "27 Aralık 2026 ~16:40 – 29 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli",
+  "one_cikanlar": [
+    "Singapur, Nvidia çipleri davasında Megaspeed'i suçladı",
+    "Çin'in kapsamlı AI yasa taslağı meclise sunuldu",
+    "Pentagon, CXMT'yi kara listeden çıkardı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Singapur, Nvidia çipli sunucuların yasa dışı aktarımı nedeniyle Megaspeed'i suçladı",
+      "ozet": [
+        "Singapur Polis Teşkilatı 28 Aralık'ta Megaspeed International'ın mahkemede iki suçlamayla karşılaştığını duyurdu.",
+        "Şirket, Aperia International ile anlaşarak Nvidia çipi içeren 576 sunucuyu (yaklaşık 161,84 milyon dolar değerinde) Superphi'ye yasa dışı biçimde aktarmakla suçlanıyor.",
+        "Polise göre Megaspeed soruşturmada suçlanan yedinci şirket; bugüne kadar beş kişi ve yedi şirket hakkında dava açıldı.",
+        "The Guardian'a göre mahkeme şirketin talebiyle sekiz hafta süre verdi; sonraki duruşma 22 Şubat'ta."
+      ],
+      "neden": "BBC'ye göre Singapur, Megaspeed hakkında suçlama getiren ilk ülke oldu; ABD de şirketi ihracat denetimlerini ihlal ettiği şüphesiyle soruşturuyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Singapur Polis Teşkilatı",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Çin'in kapsamlı AI yasa taslağı meclise sunuldu",
+      "ozet": [
+        "Xinhua'ya göre AI yasa taslağı 28 Aralık'ta ilk okuma için Ulusal Halk Kongresi Daimi Komitesi'ne sunuldu.",
+        "Altı bölüm ve 81 maddeden oluşan taslak AI geliştirme, yönetişim ve uluslararası iş birliğine ilişkin hükümler içeriyor.",
+        "Taslak, güvenlik yükümlülüklerini yerine getirmeme ve AI sistemlerinin güvenliğini tehdit eden faaliyetler için hukuki sorumluluk tanımlıyor."
+      ],
+      "neden": "Xinhua'ya göre taslak kademeli ve kategori bazlı bir yönetişim yaklaşımı ile AI'nın tüm yaşam döngüsünü kapsayan bir güvenlik riski önleme sistemi öngörüyor.",
+      "cekince": "Taslağın tam metni okunmadı; bilgiler devlet haber ajansı Xinhua'nın özetine dayanıyor ve yürürlük takvimi ile yaptırımların düzeyi haberde yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Xinhua",
+          "url": "https://english.news.cn/20261228/29c00ff8e5164db5a8206b3dddacbcd9/c.html"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Bloomberg: Pentagon, Çinli bellek üreticisi CXMT'yi kara listeden çıkardı",
+      "ozet": [
+        "Bloomberg'in akış özetine göre Pentagon, CXMT'yi Çin ordusuna yardım etmekle suçlanan şirketlerin yer aldığı kara listeden çıkardı.",
+        "Özete göre karar, Pekin'in AI çiplerine yönelik yaklaşan kısıtlamalar nedeniyle Washington'la karşı karşıya gelmesinin ardından alındı.",
+        "The Verge'e göre imzalanmayan çip ihracat tasarısı, Kongre oturumdayken 10 gün içinde kendiliğinden yasalaşıyor; Çin yasa yürürlüğe girerse misilleme yapacağını bildirdi."
+      ],
+      "neden": null,
+      "cekince": "Makale okunmadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor, kararın gerekçesi ve iki gelişme arasında resmi bir bağ kurulup kurulmadığı özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Semafor: ABD-Körfez çip ilişkisi 6 Nisan'da sınanacak",
+      "ozet": [
+        "Semafor'a göre BAE'nin AI şirketi G42 ve altyapı birimi, 6 Nisan'a kadar ya ABD şirketi olmak ya da mevcut statüsünü korumak için başvurmak zorunda.",
+        "G42 şu anda onaylı bir listede yer aldığı için ileri çipleri ihracat lisansı olmadan alabiliyor.",
+        "Yayına göre Omantel geçen ay Huawei'le AI işlemcileri için ön anlaşma imzaladı; Suudi HUMAIN, Çinli MiniMax'ten Arapça bir model sipariş etti."
+      ],
+      "neden": "Semafor'a göre Demokratlar gelecek ay Kongre'nin denetimini alıyor ve Körfez'le yapılan çip anlaşmalarını incelemek istiyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "TechCrunch: AI'ya hız sınırı için önerilen \"perplexity\" ölçütünde kör noktalar var",
+      "ozet": [
+        "TechCrunch'a göre OpenAI baş bilim insanı Jakub Pachocki'nin kasımda AI geliştirme hızını ayarlamak için önerdiği perplexity ölçütü, araştırmacıların incelemesinde zayıflıklar gösteriyor.",
+        "Yayının aktardığı ön METR analizine göre GPT-4o ve o1'in temel modelleri, akıl yürütme becerilerindeki belirgin farka rağmen aynı perplexity puanını aldı.",
+        "Yayına göre OpenAI, log-perplexity değeri yaklaşık 0,73 olan yayımlanmamış bir modeli açıkladı; Pachocki 0,7 dolayında yeteneklerde yeni bir sıçrama bekliyor."
+      ],
+      "neden": "TechCrunch'a göre her şirket ölçümü kendi iç veri kümesinde ve farklı birimlerle yaptığı için OpenAI ile Anthropic'in rakamları doğrudan karşılaştırılamıyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "TechCrunch: AI kıdemsiz programcı alımını azalttı, güvenlik açığı sayısı arttı",
+      "ozet": [
+        "TechCrunch'ın WSJ'den aktardığına göre MIT ve Microsoft araştırması, AI araçları kullanan teknoloji şirketlerinin çok daha az kıdemsiz programcı işe aldığını buldu.",
+        "Kıdemli alımları ve sunucu ile ağ bakımı gibi daha az kod ağırlıklı giriş düzeyi işler etkilenmedi.",
+        "WSJ'nin Epoch AI'dan aktardığına göre yalnızca bu ay yaklaşık 19.000 güvenlik açığı belirlendi; bir yıl önce bu sayı yaklaşık 5.400'dü."
+      ],
+      "neden": "Yayının Challenger, Gray & Christmas'tan aktardığına göre ABD'li teknoloji işverenleri kasım sonuna kadar 178.450 kişilik işten çıkarma duyurdu; bu yüzde 16 artış demek.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (WSJ aktarımı)",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Financial Times: Araştırmacılar Amazon'un AI sağlık asistanına kendi açıklarını listeletti",
+      "ozet": [
+        "Financial Times'ın akış özetine göre araştırmacılar Amazon'un AI sağlık asistanını yönlendirerek, aracın kendi kodundaki hata ve güvenlik açıklarını belirlemesine yardım etmesini sağladı.",
+        "Özete göre bu açıklar bilgisayar korsanlarınca kullanılabilecek nitelikte."
+      ],
+      "neden": "Haber, AI destekli saldırıların ve güvenlik açıklarının yıl sonu gündemini belirlediği bir dönemde yayımlandı.",
+      "cekince": "Makale okunmadı; bilgi yalnızca akıştaki başlık ve özete dayanıyor, araştırmacıların kim olduğu ve Amazon'un yanıtı özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Financial Times: Yatırımcılara göre OpenAI halka arz için gelirini önemli ölçüde artırmalı",
+      "ozet": [
+        "Financial Times'ın akış özetine göre OpenAI'ın yatırımcıları, şirketin bir trilyon doları aşabilecek bir değerlemeyi haklı çıkarmak için gelirini önemli ölçüde artırması gerektiğini söylüyor.",
+        "Yayın halka arz yolunu \"engebeli\" olarak niteliyor.",
+        "Bloomberg'in bülten özetine göre Anthropic rekor kıran halka arzının ardından 2027'de satışlar ile AI güvenliği konusunda daha sıkı incelemeyle karşılaşacak."
+      ],
+      "neden": null,
+      "cekince": "Makaleler okunmadı; bilgi yalnızca akıştaki başlık ve özetlere dayanıyor, hangi yatırımcıların konuştuğu, gelir hedefi ve halka arz takvimi özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Claude Desktop, erişim satanları yakalama testi için kullanıcı verisi topladı; resmi açıklama görülmedi",
+      "ozet": [
+        "The Information'ın akış özetine göre Claude Desktop uygulaması, Anthropic'in AI'sına erişimi politikalara aykırı biçimde yeniden satanları yakalamayı amaçlayan bir test kapsamında bazı kullanıcılardan veri topladı.",
+        "Hangi verilerin toplandığı, kaç kullanıcının etkilendiği ve testin sürüp sürmediği özette yer almıyor."
+      ],
+      "neden": null,
+      "cekince": "Özete göre bilgi bir Anthropic çalışanının X paylaşımına dayanıyor; paylaşım ve makale okunmadı, resmi teyit yok, doğrulanmamış bir iddia olarak okunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Fluidstack'in veri merkezi ortaklıkları dağılıyor; resmi teyit yok",
+      "ozet": [
+        "The Information'ın akış özetine göre küçük bulut sağlayıcı Fluidstack'in büyük AI kampüsleri kurmak için veri merkezi sahipleriyle yaptığı ortaklıklar dağılıyor.",
+        "Özete göre son aylarda daha önce Fluidstack'le çalışmış birkaç AI veri merkezi işletmecisi şirketle yollarını ayırdı.",
+        "Yayın Fluidstack'i, Google'ın kendi AI çiplerinin kullanımını yaygınlaştırma çabasında kilit rol oynamış bir sağlayıcı olarak tanımlıyor."
+      ],
+      "neden": null,
+      "cekince": "Makale okunamadı ve özet bilginin kaynağını belirtmiyor; Fluidstack'ten veya ortaklarından resmi teyit görülmedi, doğrulanmamış bir iddia olarak okunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "İngiliz eski bakan Darren Jones, bir AI aracıyla birkaç saatte acil durum hazırlık uygulaması yaptı ve hükümetten siber saldırılar için görev gücü istedi.",
+      "kaynak": "The Guardian, 28 Aralık"
+    },
+    {
+      "metin": "Ars Technica, 2026'yı AI'nın güvenliği kalıcı olarak değiştirdiği yıl olarak değerlendirdi.",
+      "kaynak": "Ars Technica, 28 Aralık"
+    },
+    {
+      "metin": "Avustralyalı veri merkezi işletmecisi Nextdc, Goodman ve Digital Realty'nin yönetim kuruluna girme önerisini reddetti.",
+      "kaynak": "Bloomberg, 28 Aralık; akış özeti"
+    },
+    {
+      "metin": "AI tedarik zinciri şirketleri Hong Kong'da yıl sonu halka arzlarının başını çekiyor.",
+      "kaynak": "Bloomberg, 28 Aralık; akış özeti"
+    },
+    {
+      "metin": "The Information'a göre Anthropic'in son modelindeki kısıtlamalar bazı güvenlik araştırmacılarını başka sağlayıcılara yöneltiyor.",
+      "kaynak": "The Information, 28 Aralık; akış özeti"
+    }
+  ]
+}
