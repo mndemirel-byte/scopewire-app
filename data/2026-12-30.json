@@ -1,0 +1,243 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-30",
+  "kapsam": "28 Aralık 2026 ~16:40 – 30 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli.",
+  "one_cikanlar": [
+    "Google: Saldırgan iki Gemini modelinin kodunu çaldı",
+    "Beş AI şirketinin CEO'su 9 Şubat'ta Kongre'de",
+    "Anthropic, Claude Desktop'taki gizli testi kaldırdı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Google: Saldırgan iki Gemini modelinin kodunun kopyalarını ele geçirdi",
+      "ozet": [
+        "Google, 24 ve 25 Aralık'ta Gemini modellerini barındıran bağımsız bir bulut test ortamına siber sızma yaşandığını duyurdu.",
+        "Saldırgan, bir çalışan kimlik bilgisini içeren bir açıktan yararlanarak Gemini 4 Hydrogen ve Gemini 4 Carbon sürümlerine ait kodun kopyalarını aldı.",
+        "Google'a göre erişim engellendi; modele müdahale, içeriden yardım ya da müşteri, kullanıcı ve eğitim verisine yetkisiz erişim belirtisi yok.",
+        "Şirket kolluk kuvvetleriyle çalışıyor; BBC'ye FBI ile temas halinde olduğunu doğruladı, FBI yorum yapmadı."
+      ],
+      "neden": "The Guardian'ın aktardığı Semgrep CEO'su Isaac Evans'a göre bu, önde gelen bir AI şirketinden kod çalındığı kamuoyunca bilinen ilk olay.",
+      "cekince": "Google çalınan kodun kapsamını açıklamadı; The Guardian'a konuşan Heidy Khlaaf'a göre kopyaların model ağırlıkları mı eğitim kodu mu olduğu bilinmediği için riski ölçmek zor.",
+      "kaynaklar": [
+        {
+          "ad": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Beş AI şirketinin CEO'su 9 Şubat'ta ABD Temsilciler Meclisi'nde ifade verecek",
+      "ozet": [
+        "Enerji ve Ticaret Komitesi'nin gelecek dönem başkanı Frank Pallone, komitenin 9 Şubat 2027'de öncü AI şirketlerinin CEO'larıyla oturum yapacağını duyurdu.",
+        "Tanık listesinde Dario Amodei (Anthropic), Sundar Pichai (Google ve Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI) ve Elon Musk (SpaceX) yer alıyor.",
+        "AFP'ye göre gündemdeki öneriler arasında ileri modeller için bağımsız güvenlik denetimleri, tüketici ve çalışan korumaları ile AI destekli siber saldırılara karşı önlemler bulunuyor."
+      ],
+      "neden": "The Guardian'ın yayımladığı AFP haberine göre oturum, Demokratların denetimine geçen yeni Kongre'nin ilk büyük sınavlarından biri olacak.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Enerji ve Ticaret Komitesi Demokratları",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+        },
+        {
+          "ad": "The Guardian (AFP)",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, Claude Desktop'taki dolandırıcılık önleme testini kaldırdı",
+      "ozet": [
+        "Anthropic, dünkü bültende söylenti olarak yer alan Claude Desktop veri toplama iddiasını resmen doğruladı.",
+        "Şirketin destek sayfasına göre test 15–27 Aralık arasında Claude Desktop kullanan Free, Pro, Max ve Ultra hesaplarının yüzde 10'undan azında çalıştı.",
+        "Test herkes için kapatıldı, kod uygulamadan çıkarılıyor ve toplanan veri siliniyor.",
+        "Şirkete göre sohbetler, belgeler ve yazılanlar okunmadı; Team, Enterprise ve API hesapları ile terminaldeki Claude Code kapsam dışındaydı."
+      ],
+      "neden": "Anthropic, eklenen kodun \"testin gerektirdiğinden geniş\" olduğunu ve toplamadığı verilere erişime olanak tanıyabileceğini kabul etti.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Meta'nın AI yöneticisi Alexandr Wang'ın özel toplantıdaki sözleri basına sızdı",
+      "ozet": [
+        "The Verge'in The New York Times'tan aktardığına göre Meta'nın AI yöneticisi Alexandr Wang, özel bir etkinlikte AI'nın şirket kurmada insanlardan \"kesinlikle\" daha iyi olacağını söyledi.",
+        "Gazetenin elde ettiği kayıtta Wang insanlar için hakaret içeren ifadeler kullandı.",
+        "Wang, kullandığı dil için X'te özür diledi ve alıntıların tartışma amaçlı senaryolardan \"bağlamından koparılarak\" alındığını belirtti."
+      ],
+      "neden": "TechCrunch'a göre sözler, Mark Zuckerberg'in AI'nın çalışanların yerini almak yerine onları güçlendirmesi gerektiği yönündeki kamuya açık söylemiyle çelişiyor.",
+      "cekince": "The New York Times haberi ve kayıt okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge (The New York Times aktarımı)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "ad": "TechCrunch (The New York Times aktarımı)",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Verge: Sony, PlayStation verilerini AI eğitiminde kullanmaya izin veren politikayı aylar sonra bildirdi",
+      "ozet": [
+        "The Verge'e göre Sony, 26 Aralık itibarıyla PlayStation kullanıcılarına gizlilik politikasının kişisel bilgileri AI modellerini eğitmek için kullanmaya izin verdiğini bildirdi.",
+        "Değişiklik 29 Eylül 2026'dan itibaren geçerli."
+      ],
+      "neden": "Yayına göre arşiv kayıtları, AI eğitimine ilişkin bölümlerin politikaya eylülde eklendiğini gösteriyor; kullanıcılar ise ancak geçen hafta bilgilendirildi.",
+      "cekince": "The Verge'e göre Sony, kişisel bilgilerin eğitim verisi dışında tutulması için açık bir yol sunmuyor; Sony'nin politika metni okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Reed CEO'su: İngiltere'de işler AI tarafından \"yutuluyor\"",
+      "ozet": [
+        "The Guardian'a göre Reed'in CEO'su James Reed, BBC'ye iş piyasasının önemli bölümlerinde işlerin AI tarafından \"yutulduğunu\" söyledi.",
+        "Şirkete göre sitesinde ilan edilen yeni mezun işlerinin sayısı dört yılda 180.000'den 40.000'e, yani yaklaşık yüzde 80 düştü.",
+        "Reed, işverenlerin yalnızca maliyet düşürmeye odaklanması halinde daha fazla kişinin işini kaybedebileceğini söyledi."
+      ],
+      "neden": "Reed'e göre programlama ve veri girişi özellikle etkileniyor, ancak etki beklenenden daha geniş bir meslek yelpazesine yayılıyor ve ilk olarak giriş düzeyi işleri vuruyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Semafor: Asya bankaları AI destekli siber saldırı dalgasına karşı alarmda",
+      "ozet": [
+        "Semafor'a göre birkaç Asya bankası bir siber saldırı dalgasına yanıt vermeye çalışıyor.",
+        "Hafta sonu yaşanan kesintiler Hong Kong ve Çin anakarasında çok sayıda bankanın operasyonlarını etkiledi.",
+        "Yayına göre bölgedeki bankalar yeni saldırılara hazırlanıyor; Hindistan'daki bankalar daha fazla sigorta satın alıyor."
+      ],
+      "neden": "Yayına göre olaylar, AI destekli saldırıların küresel finans sistemi için yarattığı risklere dair kaygıları artırdı.",
+      "cekince": "Saldırıların kaynağı ve AI'nın rolü haberde ayrıntılandırılmıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/29/2026/asian-banks-scramble-over-ai-assisted-hacks"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Information: Ant Group'un robotik kolu Robbyant 840 milyon dolar topladı",
+      "ozet": [
+        "The Information'ın akış özetine göre Ant Group'un robotik kolu Robbyant, 20'den fazla yatırımcının katıldığı A serisi turda 6 milyar yuan (840 milyon dolar) topladı.",
+        "Özete göre rakamı şirket açıkladı; WSJ başlığında tutarı yaklaşık 900 milyon dolar olarak veriyor.",
+        "Özete göre 2024'te kurulan Robbyant, genel amaçlı insansı robotlar için bir dizi temel model geliştirdi."
+      ],
+      "neden": null,
+      "cekince": "Makaleler ve şirket duyurusu okunmadı; bilgi yalnızca akıştaki başlık ve özetlere dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/pro/private-equity/ant-groups-robbyant-raises-around-900-million-to-develop-humanoid-robot-tech-28bd158b"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: İtalya, AB destekli AI veri merkezi başvurusundan vazgeçiyor; resmi teyit yok",
+      "ozet": [
+        "Bloomberg'in akış özetine göre İtalya, büyük bir AI veri merkezi kurmak için AB finansmanına yapmayı planladığı başvurudan vazgeçiyor.",
+        "Gerekçe olarak yatırımı haklı çıkaracak yeterli talep olup olmadığına dair kaygılar gösteriliyor."
+      ],
+      "neden": null,
+      "cekince": "Bilgi isimsiz kaynaklara dayanıyor ve makale okunmadı; İtalyan hükümetinden veya Avrupa Komisyonu'ndan resmi teyit yok.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: OpenAI yöneticileri ilkbaharda halka arzı görüştü; resmi teyit yok",
+      "ozet": [
+        "The Information'ın akış özetine göre OpenAI yöneticileri ilkbaharda yapılacak bir halka arzı görüştü.",
+        "Yayın, bu nedenle önümüzdeki birkaç ayın şirket için belirleyici olabileceğini yazıyor.",
+        "The Information'ın bir başka özetine göre Anthropic'in geçen ayki halka arzı, çalışanları adına ödediği gelir vergileriyle Kaliforniya'ya 1 milyar dolarlık katkı sağladı."
+      ],
+      "neden": null,
+      "cekince": "Makaleler okunmadı ve özet bilginin kaynağını belirtmiyor; OpenAI'dan resmi teyit yok, doğrulanmamış bir iddia olarak okunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/anthropics-loss-openais-win"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "The New York Times, iç belgelere dayanarak Megaspeed'in Nvidia çiplerini Çin'e nasıl ulaştırdığını yazdı.",
+      "kaynak": "The New York Times, 29 Aralık; akış özeti"
+    },
+    {
+      "metin": "The Information'a göre SEC, halka arz öncesinde Anthropic'ten bilişim gücü anlaşmalarına ilişkin açıklamalarını genişletmesini defalarca istedi.",
+      "kaynak": "The Information, 29 Aralık; akış özeti"
+    },
+    {
+      "metin": "WSJ'ye göre mahkeme belgeleri Meta'nın AI eğitimi için korsan kitap kullanımını ve basılı kitap taramaya yönelişini ortaya koyuyor.",
+      "kaynak": "WSJ, 29 Aralık; akış özeti"
+    },
+    {
+      "metin": "Bloomberg'e göre ABD hisseleri AI geliştiricilerine daha sert yaklaşım kaygısıyla geriledi, kayıplara Alphabet öncülük etti.",
+      "kaynak": "Bloomberg, 29 Aralık; akış özeti"
+    },
+    {
+      "metin": "Çin'in bu hafta 700.000 tondan fazla ABD soya fasulyesi alması, çip ihracat kuralları nedeniyle misilleme kaygılarını azalttı.",
+      "kaynak": "Semafor, 29 Aralık"
+    }
+  ]
+}
