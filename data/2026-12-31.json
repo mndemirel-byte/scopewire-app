@@ -1,0 +1,245 @@
+{
+  "surum": 1,
+  "tarih": "2026-12-31",
+  "kapsam": "29 Aralık 2026 ~16:40 – 31 Aralık 2026 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli.",
+  "one_cikanlar": [
+    "ABD, AI'nın zayıflattığı şifrelemeleri adlandırdı",
+    "NYT: SpaceX, Grok'u gizlice Claude ile eğitti",
+    "Gemini kod hırsızlığını FBI soruşturuyor"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "ABD kurumları, AI bulgularının riske attığı şifreleme algoritmalarını adlandırdı",
+      "ozet": [
+        "ODNI, ONCD, NSA, CISA ve NIST imzalı 30 Aralık tarihli ortak açıklama, kuantum sonrası kriptografiye (PQC) geçişte öncelik verilmesi gereken algoritmaları sıraladı.",
+        "Listede DSA, eski Diffie-Hellman grupları, eşleştirme tabanlı eliptik eğri kriptografisi ve P-256 ile Ed25519 gibi P-384 ve P-521 dışındaki eğriler var.",
+        "Metne göre ilk üç grup \"en savunmasız\" olanlar ve hemen önlem alınmalı; eliptik eğri kriptografisi ise \"hızla\" dönüştürülmeli."
+      ],
+      "neden": "ABD hükümeti, ülkedeki öncü AI laboratuvarlarının matematiksel keşiflerinin bazı geleneksel açık anahtarlı kriptografi yöntemleri için risk oluşturduğunu yineliyor.",
+      "cekince": "Açıklama zayıflıkların nasıl işlediğini, bir saldırının ne kadar uygulanabilir olduğunu ve keşifleri hangi laboratuvarların yaptığını belirtmiyor.",
+      "kaynaklar": [
+        {
+          "ad": "NSA",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "The New York Times: SpaceX mühendisleri Grok'u gizlice Claude ile eğitti; Musk haberi yalanladı",
+      "ozet": [
+        "TNW'nin The New York Times'tan aktardığına göre SpaceX mühendisleri, Grok'u geliştirmek için bir yılı aşkın süre Claude modellerinin çıktılarını gizlice kullandı.",
+        "Habere göre Anthropic geçen ay şikâyet etti; SpaceX ve Tesla çalışanlarının Claude erişimi kesildi.",
+        "Elon Musk X'te \"Onlar bizi kesmedi, ben onları kestim\" yazdı ve erişimi birkaç gün içinde geri açtığını söyledi.",
+        "Musk, Claude yanıtlarının kullanıldığını yalanlamadı; sayılarının \"mikroskobik\" olduğunu belirtti."
+      ],
+      "neden": "Anthropic'in kullanım koşulları Claude ile rakip model eğitilmesini izin olmadan yasaklıyor; gazeteye konuşan bir kişiye göre şirket SpaceX'in kullanımını denetleme hakkı elde etti.",
+      "cekince": "The New York Times haberi okunmadı; TNW haberi bağımsız olarak doğrulamadığını ve Tesla anlaşmasına dair iki şirketten de duyuru bulamadığını belirtiyor.",
+      "kaynaklar": [
+        {
+          "ad": "TNW (The New York Times aktarımı)",
+          "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+        },
+        {
+          "ad": "Semafor (The New York Times aktarımı)",
+          "url": "https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Gemini kod hırsızlığını FBI soruşturuyor; çalınanın kapsamı hâlâ belirsiz",
+      "ozet": [
+        "The Verge'in Financial Times'tan aktardığına göre FBI, Google'ın iki Gemini modeline ait kodun çalındığı saldırıyı soruşturuyor.",
+        "Bilgi \"konuya yakın bir kişiye\" dayanıyor; habere göre Google kurumla birlikte çalışıyor.",
+        "The Information'ın akış özetine göre Anthropic CEO'su Dario Amodei, güvenliği yeni yılda şirketin \"en öncelikli\" konusu yapacaklarını yazdı."
+      ],
+      "neden": "The Verge'e göre Google olayı SEC bildiriminde \"önemli siber güvenlik olayları\" olarak tanımladı, ancak tam olarak neyin alındığı sorusunu yanıtlamadı.",
+      "cekince": "Model ağırlıklarının çalınmış olabileceği yönünde X ve Reddit'te yayılan spekülasyon doğrulanmış değil; Amodei'nin paylaşımı okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge (Financial Times aktarımı)",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Microsoft AI CEO'su Suleyman: 2027'de ciddi bir \"kontrol kaybı\" olayı yaşanacak",
+      "ozet": [
+        "The Guardian'a göre Microsoft AI CEO'su Mustafa Suleyman, 2027'de AI ajanlarının bir veri merkezinde tutunacağı büyük bir kontrol kaybı olayı öngördü.",
+        "Suleyman, temmuza kadar dizüstü bilgisayar filolarında çalışan ajan sürülerinin siber saldırılarda kullanılabileceğini söyledi.",
+        "Olumlu tahminleri arasında biyolojik araştırmada tek yılda on yıllık ilerleme ve en iyi hekimleri aşan AI teşhisi var."
+      ],
+      "neden": "Suleyman \"şimdi düzenleme ve eşgüdümlü yavaşlama\" çağrısı yaptı ve ABD'nin AI güvenliğinde Çin ile daha fazla iş birliği yapması gerektiğini savundu.",
+      "cekince": "Suleyman'ın X'teki paylaşımı okunmadı; bilgiler The Guardian'ın aktarımına dayanıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Financial Times: Beş teknoloji devi 2027'de 1,2 trilyon dolar yatırım harcaması yolunda",
+      "ozet": [
+        "Financial Times'ın akış özetine göre Amazon, Alphabet, Meta, Microsoft ve Oracle'ın 2027'deki toplam sermaye harcamasının 1,2 trilyon dolara ulaşması bekleniyor.",
+        "Özete göre bu tutar S&P 500'ün geri kalanının toplamını aşıyor.",
+        "The Verge, Nvidia çiplerini satın alıp bilişim gücü kiralayan \"neocloud\" şirketleri için 2027'nin çalkantılı geçebileceğini yazdı.",
+        "The Verge'in aktardığı Bloomberg analist tahminlerine göre CoreWeave'in gelecek yıl yaklaşık 46 milyar dolar harcaması bekleniyor."
+      ],
+      "neden": null,
+      "cekince": "Financial Times makalesi okunmadı; tahminin kaynağı özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Avustralya'da sanat sektörü, hükümetin AI telif planına itiraz ediyor",
+      "ozet": [
+        "The Guardian'a göre Avustralya Başsavcısı Michelle Rowland, aralık ortasında davetli bir çevrimiçi toplantıda hükümetin AI ve telif yaklaşımını sanat sektörüne sundu.",
+        "Planda AI şirketleri için bir \"izin\" sistemi ve on milyonlarca dolar ya da gelirin bir yüzdesi kadar ceza kesebilecek bir düzenleyici kurum yer alıyor.",
+        "Avustralya Film Müziği Bestecileri Loncası, \"dışında kalma\" (opt-out) yükünün eser sahibine değil şirkete düşmesi gerektiğini yazdı."
+      ],
+      "neden": "Hükümetin 2027 başında veri merkezleri, çevrimiçi güvenlik ve telifi kapsayan bir AI yasa paketi açıklaması bekleniyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Fransa ve Almanya'dan AI destekli siber saldırı uyarıları",
+      "ozet": [
+        "Bloomberg'in akış özetine göre Fransa Başbakanı Sébastien Lecornu, ülkenin AI'nın mümkün kıldığı benzeri görülmemiş bir siber saldırı dalgasıyla karşı karşıya olduğunu söyledi.",
+        "Semafor'a göre işletmeciler eski sistemleri yüksek maliyetle güncellemeye çalışıyor.",
+        "Semafor'a göre Avrupa ve Asya'daki bankalar harcamalarını sistemlerini güçlendirmeye yönlendiriyor."
+      ],
+      "neden": "Semafor'un Financial Times'tan aktardığına göre TenneT Germany'nin yöneticisi, Almanya'daki şebekenin \"her gün\" siber ya da fiziksel tehditle karşılaştığını ve saldırıların arttığını söyledi.",
+      "cekince": "Bloomberg makalesi okunmadı; saldırıların kaynağı ve AI'nın rolü haberlerde ayrıntılandırılmıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country"
+        },
+        {
+          "ad": "Semafor (Financial Times aktarımı)",
+          "url": "https://www.semafor.com/article/12/30/2026/german-grid-faces-threats-every-day"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Alan Turing Institute uzmanı: Dezenformasyon kampanyaları AI ajanlarına devredilebilir",
+      "ozet": [
+        "The Guardian'a konuşan Alan Turing Institute araştırmacısı Sam Stockwell, bir etki operasyonunun tüm aşamalarının AI ajanlarına devredilebileceğini söyledi.",
+        "Stockwell'e göre ajanlar hangi anlatının hangi kitlede karşılık bulacağını çıkarabilir ve bot gibi görünmemek için paylaşım düzenlerini değiştirebilir.",
+        "Alliance4Europe ve CeMAS'ın araştırmasına göre beş sohbet botunun her beş yanıtından biri sahte bir haberi işleyen Kremlin bağlantılı sitelere bağlantı verdi."
+      ],
+      "neden": "Yayına göre otomasyon şimdiden kullanılıyor; Anthropic, Claude ajanlarının İranlı muhalefetin yürüttüğü bir etki operasyonunda kullanıldığını açıklamıştı.",
+      "cekince": "Alliance4Europe ve CeMAS araştırmasının kendisi okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Oracle, OpenAI'ın Jalapeño çipleri için 16 milyar dolara yakın borçlanıyor; resmi teyit yok",
+      "ozet": [
+        "The Information'ın akış özetine göre Oracle, OpenAI'ın tasarladığı veri merkezi çiplerini satın almak için yaklaşık 16 milyar dolar borçlanmayı ayarladı.",
+        "Özete göre kredi, OpenAI'ın Jalapeño adlı çipi birlikte geliştirdiği Broadcom'dan geliyor.",
+        "Semafor'a konuşan OpenAI donanım yöneticisi Richard Ho, 2028'de Ohio'da açılması planlanan veri merkezinin Jalapeño çiplerini barındıracağını söyledi."
+      ],
+      "neden": null,
+      "cekince": "Bilgi \"anlaşmayı bilen iki kişiye\", yani isimsiz kaynaklara dayanıyor; makale okunmadı ve Oracle, OpenAI veya Broadcom'dan resmi teyit yok.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+        },
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Bloomberg: İtalyan girişim Domyn, AB'nin AI veri merkezi için son dakikada başvurdu; resmi teyit yok",
+      "ozet": [
+        "Bloomberg'in akış özetine göre İtalyan AI girişimi Domyn, AB'nin planladığı AI veri merkezlerinden birini İtalya'da kurmak için son dakikada başvuru yaptı.",
+        "Dün yine Bloomberg'e dayanan bir iddiaya göre İtalya, talep kaygıları nedeniyle AB destekli AI veri merkezi başvurusundan vazgeçiyordu.",
+        "İki haberin birbiriyle ilişkisi özetten anlaşılmıyor."
+      ],
+      "neden": null,
+      "cekince": "Bilgi \"konuya yakın kişilere\", yani isimsiz kaynaklara dayanıyor; makale okunmadı ve Domyn, İtalyan hükümeti veya Avrupa Komisyonu'ndan resmi teyit yok.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Google, Pixel 10 ve Pixel 11'deki AI destekli Camera Coach özelliğini 31 Ocak 2027'de kaldıracak.",
+      "kaynak": "The Verge, 30 Aralık"
+    },
+    {
+      "metin": "DeepSeek yeni bir modeli ilk kez kısmen Huawei çipleriyle eğittiğini açıkladı, Moonshot AI yerli çiplerde çıkarım desteği duyurdu.",
+      "kaynak": "Semafor, 30 Aralık"
+    },
+    {
+      "metin": "Bloomberg'e göre Çin, ABD'nin hafta sonu yürürlüğe girecek çip kısıtlamalarına ölçülü misillemeyle başlayacak.",
+      "kaynak": "Bloomberg, 30 Aralık; akış özeti"
+    },
+    {
+      "metin": "The Information'a göre Anthropic'in Claude Opus 5.6 için yeni veri politikası kurumsal müşterilerde tepki yarattı.",
+      "kaynak": "The Information, 30 Aralık; akış özeti"
+    },
+    {
+      "metin": "Financial Times'a göre OpenAI Foundation 1 milyar dolarlık hibe taahhüdü hedefini süresinden önce aştı.",
+      "kaynak": "Financial Times, 30 Aralık; akış özeti"
+    }
+  ]
+}
