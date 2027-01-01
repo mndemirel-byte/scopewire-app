@@ -1,0 +1,231 @@
+{
+  "surum": 1,
+  "tarih": "2027-01-01",
+  "kapsam": "30 Aralık 2026 ~16:40 – 1 Ocak 2027 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli. Yılbaşı nedeniyle akış seyrekti.",
+  "one_cikanlar": [
+    "Virginia siber saldırılar için olağanüstü hal ilan etti",
+    "AI şirketleri bağımsız güvenlik denetçisi atadı",
+    "Meta'nın AI yöneticisi Wang çalışanlardan özür diledi"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Virginia, siber saldırılar nedeniyle olağanüstü hal ilan etti",
+      "ozet": [
+        "Virginia Valisi Abigail Spanberger, eyalet kurumlarını etkileyen siber saldırılar nedeniyle olağanüstü hal ilan eden 27 sayılı Kararnameyi imzaladı.",
+        "Kararname acil satın almaya izin veriyor, Ulusal Muhafız üyelerini siber güvenlik operasyonları için göreve çağırıyor ve müdahale için kaynak ayırıyor.",
+        "Açıklamaya göre küresel olay müdahale şirketlerine gelen çağrılar 1 Aralık'tan bu yana yüzde 3.000 arttı; bu rakamın kaynağı belirtilmiyor."
+      ],
+      "neden": "Valiliğin açıklaması AI'nın saldırıların hızını ve ölçeğini artırdığını söylüyor; Axios'un akış özetine göre Virginia bu ay siber olağanüstü hal ilan eden beşinci ABD eyaleti.",
+      "cekince": "Açıklama hangi kurumların etkilendiğini, saldırıların kaynağını ve veri sızıp sızmadığını belirtmiyor; kararnamenin tam metni okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "Virginia Valiliği",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+        },
+        {
+          "ad": "Axios",
+          "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Semafor: AI şirketleri Beyaz Saray mutabakatı kapsamında bağımsız güvenlik denetçisi atadı",
+      "ozet": [
+        "Semafor'a konuşan ABD Ulusal İstihbarat Direktörü Jay Clayton'a göre OpenAI, Anthropic, Meta ve diğer büyük teknoloji şirketleri AI güvenliklerini izlemesi için bağımsız firmalar görevlendirdi.",
+        "Şirketler ayrıca iç güvence ekipleri belirledi ve yönetim kurulu düzeyinde bağımsız komiteler kurdu; böylece 31 Aralık son tarihine uyuldu.",
+        "Google, SpaceX, Nvidia ile daha yakın zamanda Amazon ve Microsoft da imzacılar arasında."
+      ],
+      "neden": "Adımlar bağlayıcı olmayan \"Süper Zekâ Mutabakatı\"nın gereği; Semafor'a göre son tarihin tutturulması, yönetimin şirketlerin kendini denetleyebileceği mesajını güçlendiriyor.",
+      "cekince": "Semafor'a göre şirketler \"güvenli\" modelin ne olduğunu henüz tanımlamadı ve dış denetim sektör tarafından finanse edildiği için eleştiriliyor; denetçi firmaların adları haberde yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Semafor",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Meta'nın AI yöneticisi Wang çalışanlardan da özür diledi",
+      "ozet": [
+        "The New York Times'ın akış özetine göre Alexandr Wang, sızan sözleri nedeniyle X'teki özrün ardından bu kez meslektaşlarından özür diledi.",
+        "The Information'ın akış özetine göre Wang şirket içi mesajında insanların \"aptal ya da yeri doldurulabilir\" olduğuna inanmadığını yazdı.",
+        "BBC'ye göre 45 dakikalık kayıtta Wang, az sayıda AI şirketinin küresel ekonomiyi kontrol edebileceğini söyledi."
+      ],
+      "neden": "BBC'ye Meta aracılığıyla gönderilen açıklamada Wang, AI risklerini ciddiye aldığını ve bu risklerin azaltılabileceğine inandığını söyledi; alıntıların \"bağlamından koparıldığını\" yineledi.",
+      "cekince": "The Guardian'a göre özür çevrimiçi tepkileri dindirmedi ve Meta yorum talebini yanıtlamadı; şirket içi mesajın kendisi okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo"
+        },
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+        },
+        {
+          "ad": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The New York Times: AI'nın ürettiği yeni matematiği uzmanlar da tam anlamıyor",
+      "ozet": [
+        "TechCrunch'ın The New York Times'tan aktardığına göre OpenAI bu sonbaharda AI ajanlarını matematik ve bilgisayar biliminde yeni sonuçlar aramaya yönlendirdi.",
+        "Ajanlar \"tensör geometrisi\" olarak adlandırılan bir yöntemle çip mantık devrelerine ilişkin bir problemi, büyük bir cebir problemini ve Riemann hipotezini ele aldı.",
+        "TechCrunch'a göre OpenAI ilk değildi; bir Anthropic araştırmacısı üç hafta önce Claude ile farklı bir yoldan kanıt duyurmuştu."
+      ],
+      "neden": "Habere göre önde gelen matematikçiler yeni yaklaşımı henüz tam olarak anlamadıklarını söylüyor; Oxford'dan James Maynard ortaya çıkan matematiğin kendisine çok yabancı göründüğünü belirtti.",
+      "cekince": "Kimin pay sahibi olduğu tartışılıyor; The New York Times haberi okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch (The New York Times aktarımı)",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Financial Times: Groq, 20 milyar dolarlık Nvidia anlaşmasına açılan davanın reddini istiyor",
+      "ozet": [
+        "Financial Times'ın akış özetine göre çip girişimi Groq, Nvidia ile yaptığı 20 milyar dolarlık lisans anlaşması nedeniyle açılan davanın reddedilmesini talep etti.",
+        "Şirket, \"acqui-hire\" türündeki anlaşmanın beklenmedik bir kazanç olduğunu ve geleneksel birleşme-satın alma hukukunun uygulanamayacağını savunuyor.",
+        "Arama özetlerine göre davayı Groq'un iki eski mühendisi Delaware'de eski yönetim kuruluna karşı açmıştı; Nvidia davalı değil (sayfalar okunamadı; arama özeti)."
+      ],
+      "neden": null,
+      "cekince": "Makale okunmadı (Financial Times otomatik erişime kapalı); davacıların kim olduğu, mahkeme ve talebin ayrıntıları özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Information: FCC, uzayda ikinci veri merkezi takımyıldızını onayladı",
+      "ozet": [
+        "The Information'ın akış özetine göre ABD Federal İletişim Komisyonu (FCC) perşembe günü Starcloud adlı girişime alçak Dünya yörüngesinde 88.000'e kadar veri merkezi uydusu işletme yetkisi verdi."
+      ],
+      "neden": "Özete göre bu, FCC'nin uzaydaki veri merkezi takımyıldızları için verdiği ikinci onay; ilki geçen ay SpaceX'e verilmişti.",
+      "cekince": "Makale okunmadı; FCC'nin sitesi bot korumasıyla engellediği için karar metni doğrulanamadı, onayın koşulları ve takvimi özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "WSJ: ABD havacılık idaresi, AI yüklenicisinde yüzde 10'a kadar pay alabilecek",
+      "ozet": [
+        "WSJ'nin akış özetine göre ABD Federal Havacılık İdaresi (FAA), hava trafik yönetimi aracı sağlayan girişim Air Space Intelligence ile bir anlaşma imzaladı.",
+        "Anlaşma ABD hükümetinin şirketin yüzde 10'una kadar sahip olmasına izin veriyor."
+      ],
+      "neden": "Özete göre hükümet, AI teknolojisi aldığı bir yüklenicide pay sahibi olma hakkı elde ediyor.",
+      "cekince": "Makale okunmadı (WSJ otomatik erişime kapalı); anlaşmanın bedeli ve payın hangi koşulda devralınacağı özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Veri merkezi enerjisi: Xcel'den 20 yıllık anlaşma, Teksas'ta 130 gigavatlık talep",
+      "ozet": [
+        "Bloomberg'in akış özetine göre Xcel Energy, adı açıklanmayan büyük bir bulut şirketinin veri merkezine elektrik sağlamak için 20 yıllık anlaşma imzaladı; sermaye yatırımı yaklaşık 8 milyar dolar.",
+        "WSJ'nin akış özetine göre Teksas'ta önerilen veri merkezleri 130 gigavatın üzerinde güç tüketebilecek kapasitede; bu, Birleşik Krallık şebekesinin üretebildiğinden fazla.",
+        "The Verge'e göre Meta'nın Louisiana'daki veri merkezi projesi yıl içinde 27 milyar dolardan 50 milyar dolara büyüdü; Entergy artık üç yerine on yeni doğal gaz santrali planlıyor."
+      ],
+      "neden": null,
+      "cekince": "Bloomberg, WSJ ve Financial Times makaleleri okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+        },
+        {
+          "ad": "WSJ",
+          "url": "https://www.wsj.com/tech/how-big-is-texas-data-center-plan-well-show-you-f5163565"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Datadog'un bir sistemine sızıldı, iş ortağı verilerine erişildi; resmi teyit yok",
+      "ozet": [
+        "The Information'ın akış özetine göre yetkisiz bir taraf bu haftanın başında Datadog'a ait bir sisteme erişti ve hassas bilgiler elde etti.",
+        "Özete göre Datadog, sorunun bazı iş ortaklarını etkilediğini bildirdi.",
+        "Saldırının kapsamı ve AI ile ilgisi özette belirtilmiyor."
+      ],
+      "neden": null,
+      "cekince": "Bilgi, The Information'ın gördüğü ve kamuya açık olmayan bir güvenlik bildirimine dayanıyor; Datadog'dan resmi teyit yok, doğrulanmamış bir iddia olarak okunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: Intel, CEO'sunun kurduğu çip girişimini satın alabilir; resmi teyit yok",
+      "ozet": [
+        "The Information'ın akış özetine göre Intel CEO'su Lip-Bu Tan, geçen ay sahnedeki bir söyleşide 141 kişiye ulaşan, adını vermediği bir yarı iletken girişimini bir araya getirdiğini anlattı.",
+        "Özete göre Tan, Intel'in rakiplerine yetişmek için bu şirketi ileride satın alabileceğini ima etti."
+      ],
+      "neden": null,
+      "cekince": "Haber, Tan'ın sahnedeki sözlerinin yorumuna dayanıyor; Intel'den resmi teyit yok, doğrulanmamış bir iddia olarak okunmalı.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Singapur Sağlık Bakanı Ong Ye Kung, sağlık sektörünün AI araçları kullanan saldırganların başlıca hedeflerinden olduğunu söyledi.",
+      "kaynak": "Bloomberg, 31 Aralık; akış özeti"
+    },
+    {
+      "metin": "CrowdStrike, temmuz–ekim döneminde AI ajanı içeren sızmaların yılın ilk yarısının üç katı olduğunu bildirdi; yatırımcılar erken aşama girişimlere de güvenlik sorumlusunu soruyor.",
+      "kaynak": "Semafor, 30 Aralık"
+    },
+    {
+      "metin": "The Guardian, FTC'nin 16 Aralık tarihli şikâyetine dayanarak Google'ın Gemini'yi okullarda ve 13 yaş altı hesaplarda onay almadan açmasının şirkete 1 milyar dolara mal olduğunu yazdı.",
+      "kaynak": "The Guardian, 31 Aralık"
+    },
+    {
+      "metin": "Equinix yönetim kurulu üyesi Sandra Rivera'ya göre AI çipi arz sıkıntısı 2027 boyunca sürebilir.",
+      "kaynak": "Bloomberg, 31 Aralık; akış özeti"
+    },
+    {
+      "metin": "Financial Times'a göre bellek çipi fiyatlarındaki artış ucuz akıllı telefon pazarını vuruyor.",
+      "kaynak": "Financial Times, 31 Aralık; akış özeti"
+    }
+  ]
+}
