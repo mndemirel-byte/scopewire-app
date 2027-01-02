@@ -1,0 +1,235 @@
+{
+  "surum": 1,
+  "tarih": "2027-01-02",
+  "kapsam": "31 Aralık 2026 ~16:40 – 2 Ocak 2027 ~04:40 (Europe/Istanbul); 36 saatlik pencere, son 24 saat öncelikli. Yılbaşı tatili nedeniyle akış seyrekti.",
+  "one_cikanlar": [
+    "Anthropic sohbet başlıklarını Sift ile paylaşmış",
+    "Jeffries gelişmiş AI modellerine ara verilmesini istedi",
+    "Çin ilk kapsamlı AI yasa taslağını yayımladı"
+  ],
+  "ureten": "ajan",
+  "maddeler": [
+    {
+      "bolum": "son-dakika",
+      "onayli": true,
+      "baslik": "Anthropic, sohbet başlıklarını ve konum verisini yanlışlıkla Sift'e gönderdiğini açıkladı",
+      "ozet": [
+        "Anthropic, dolandırıcılık tespiti için kullandığı Sift'e sohbet, proje ve artifact başlıklarını, sınırlı durumlarda da mobil konum verisini istemeden gönderdiğini duyurdu.",
+        "Web ve Claude Desktop'ta tüm planlar Haziran 2024 – Aralık 2026 arasında etkilendi; konuşmaların tamamı paylaşılmadı ve Claude API etkilenmedi.",
+        "Şirket sorunun giderildiğini, Sift'in verileri sildiğini ve diğer tüm tedarikçilerle paylaşılan verileri denetlediğini belirtiyor.",
+        "Business Insider'a göre CTO Rahul Patil X'te kişisel olarak özür diledi ve şirketin kullanıcıları bilgilendirmekte \"çok yavaş\" kaldığını söyledi."
+      ],
+      "neden": "Duyuruya göre başlıklar çoğunlukla Claude'un ürettiği kısa özetler, ancak istemi kelimesi kelimesine de içerebiliyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "ad": "Business Insider",
+          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Gelecek Temsilciler Meclisi Başkanı Jeffries, gelişmiş AI modellerine ara verilmesini istedi",
+      "ozet": [
+        "Reuters'ın Financial Times'tan aktardığına göre Hakeem Jeffries, güvenlikleri sağlanana kadar gelişmiş AI modellerinin geliştirilmesine ara verilmesi çağrısı yaptı.",
+        "Jeffries piyasalardaki \"AI balonu\" kaygılarını da yakından izlediğini söyledi.",
+        "Reuters'a göre Sam Altman, Dario Amodei, Elon Musk, Sundar Pichai ve Mark Zuckerberg gelecek ay Temsilciler Meclisi Enerji ve Ticaret Komitesi'nde ifade verecek."
+      ],
+      "neden": "Reuters'a göre Demokratlar pazar günü Kongre'nin denetimini devralıyor ve AI düzenlemesini gündemlerinin merkezine koydu.",
+      "cekince": "Financial Times söyleşisi okunmadı; aranın süresi ve hangi modelleri kapsayacağı Reuters haberinde yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+        },
+        {
+          "ad": "WHTC (Reuters aktarımı)",
+          "url": "https://whtc.com/2027/01/01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Çin, ilk kapsamlı AI yasasının taslağını yayımladı",
+      "ozet": [
+        "The Guardian'a göre Çin, yılbaşı arifesinde 81 maddelik AI yasa taslağını yayımladı.",
+        "Taslak, modellerin insan denetiminden çıkması, biyolojik ve nükleer silahların yayılması ve otonom siber saldırılar gibi \"aşırı riskleri\" önlemeye yönelik önlemler içeriyor.",
+        "Büyük güvenlik olaylarında yetkililere sistemleri durdurma ve kullanıcıların erişimini kesme yetkisi veriyor."
+      ],
+      "neden": "The Guardian'a göre Beyaz Saray benzer federal kısıtlamaları, Çin'in böyle bir adım atmadığı gerekçesiyle reddetmişti.",
+      "cekince": "Taslak, yayın öncesi zorunlu bağımsız test öngörmüyor ve şirketlerin öz değerlendirmesine dayanıyor; taslak metni okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+        },
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+        }
+      ]
+    },
+    {
+      "bolum": "son-dakika",
+      "onayli": false,
+      "baslik": "Plaud: Bir saldırgan bazı müşterilerin kayıtlarına ve AI özetlerine erişti",
+      "ozet": [
+        "The Verge'e göre AI ses kaydedici üreticisi Plaud, 15 Aralık'ta bir \"siber güvenlik olayı\" tespit ettiğini duyurdu.",
+        "Şirkete göre yetkisiz bir taraf, müşterilerin bir bölümüne ait bazı kayıtlara, dökümlere ve AI özetlerine erişti.",
+        "Şirket, AWS bulut depolamasına yetkisiz erişimin kapatıldığını ve etkilenen müşterilere doğrudan ulaşılacağını belirtiyor."
+      ],
+      "neden": "Plaud dünya genelinde 3 milyondan fazla kullanıcısı olduğunu söylüyor; The Verge, kaydedilen ama Plaud müşterisi olmayan kişilerin de etkilenebileceğini vurguluyor.",
+      "cekince": "Plaud kaç müşterinin etkilendiğini ve erişimin ne kadar sürdüğünü açıklamadı; şirketin duyuru sayfası okunamadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "ABD eyaletlerinde yeni AI ve teknoloji yasaları 1 Ocak'ta yürürlüğe girdi",
+      "ozet": [
+        "The Verge'e göre New York'un RAISE Act'i yürürlüğe girdi; yasa sınır model geliştiricilerinin güvenlik çerçevesi yayımlamasını ve büyük güvenlik olaylarını eyalet başsavcısına bildirmesini gerektiriyor.",
+        "The Verge'e göre yasa yumuşatıldı: yıllık brüt geliri 500 milyon dolar ve altındaki geliştiriciler muaf, ilk ihlalde ceza üst sınırı 10 milyon dolardan 1 milyon dolara indirildi.",
+        "The Verge'e göre California açıklama taşımayan AI içeriğinin barındırılmasını yasaklıyor; New York, Colorado ve Oregon çocuklarla konuşan sohbet botlarına kısıtlama getiriyor."
+      ],
+      "neden": null,
+      "cekince": "Yasa metinleri ve Financial Times makalesi okunmadı.",
+      "kaynaklar": [
+        {
+          "ad": "The Verge",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+        },
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "The Guardian: Eyalet AI yasalarına karşı lobi faaliyeti yoğunlaşıyor",
+      "ozet": [
+        "The Guardian'ın görüştüğü 15 eyalet yasa koyucusuna göre sektör lobicileri, eyalet düzeyindeki AI düzenlemelerini engellemek veya zayıflatmak için benzeri görülmemiş miktarda para harcadı.",
+        "Haberde California'da işverenlerin AI kullanımını açıklamasını öngören SB 7 örnek veriliyor; Vali Newsom tasarıyı veto edip daha dar bir sürümü imzaladı.",
+        "Electronic Privacy Information Center'dan Kara Williams'a göre amaç, zayıf eyalet yasalarını federal standart olarak sunmak."
+      ],
+      "neden": "The Guardian'ın aktardığı Future of Privacy Forum verilerine göre 2026'da eyaletlerde AI ile ilgili 587 tasarı sunuldu; 2025'te bu sayı 210'du.",
+      "cekince": "Makalenin tamamı okunmadı (uzunluk sınırı).",
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Birleşik Krallık'ta veri merkezi planları için uyarı: başvurular 80 GW'a yaklaştı",
+      "ozet": [
+        "The Guardian'a konuşan milletvekili Toby Perkins, hükümet büyük veri merkezi politikasını yanlış yönetirse ekonomik büyümenin ve çevre hedeflerinin riske gireceğini söyledi.",
+        "Perkins, 100 MW üzerindeki \"hiper ölçekli\" veri merkezlerine ilişkin politikayı inceleyen yeni partiler arası komitenin başkanı.",
+        "Hükümet, 2030 sonrası için yeni şebeke bağlantısı tekliflerini durdurdu ve veri merkezlerini ulusal öneme sahip altyapı olarak sınıflandırmayı öneriyor."
+      ],
+      "neden": "The Guardian'a göre şirketler yaklaşık 80 GW'lık kapasite için başvurdu; bu mevcut kapasitenin 40 katı, hükümet ise 2030'a kadar 6 GW'a ihtiyaç olacağını söylüyor.",
+      "cekince": null,
+      "kaynaklar": [
+        {
+          "ad": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
+        }
+      ]
+    },
+    {
+      "bolum": "stratejik",
+      "onayli": false,
+      "baslik": "Bloomberg: Adani, veri merkezinin ötesinde AI modeli ve işlem gücü hizmeti sunmayı planlıyor",
+      "ozet": [
+        "Bloomberg'in akış özetine göre milyarder Gautam Adani, AI modellerini ve işlem gücünü hizmet olarak sunma planlarını açıkladı.",
+        "Plan, grubun büyümesini biçimlendirecek beş \"kuşaklık bahis\"in parçası.",
+        "Özete göre bu adım, Adani'nin holdingini veri merkezi işletmeciliğinin ötesine taşıyor."
+      ],
+      "neden": null,
+      "cekince": "Makale okunmadı; yatırım tutarı, takvim ve hangi modellerin sunulacağı özette yer almıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "Financial Times: MiniMax'in yeni modeli Pekin'de şifreleme kaygısı yarattı; resmi teyit yok",
+      "ozet": [
+        "Financial Times'ın akış özetine göre MiniMax'in son modelinin kriptografi araştırmasında gösterdiği beklenmedik güç Pekin'de \"alarm zillerini\" çaldırdı.",
+        "Haber, Çin'in AI'nın şifrelemeye yönelik tehdidinden neden kaygılandığını ele alıyor.",
+        "Modelin adı ve hangi kriptografi sonuçlarına ulaştığı özette belirtilmiyor."
+      ],
+      "neden": null,
+      "cekince": "Resmi teyit yok: bilgi yalnızca başlık ve tek cümlelik akış özetine dayanıyor, makale okunmadı; Çinli yetkililerden veya MiniMax'ten resmi açıklama görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "Financial Times",
+          "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e"
+        }
+      ]
+    },
+    {
+      "bolum": "soylenti",
+      "onayli": false,
+      "baslik": "The Information: OpenAI ve Tesla yıl sonu takvimlerinde süreyi doldurdu; resmi teyit yok",
+      "ozet": [
+        "The Information'ın 31 Aralık tarihli bülteninin başlığına göre OpenAI ve Tesla, yıl sonuna kadar tutturmayı hedeflediklerini söyledikleri takvimlerde süreyi doldurdu.",
+        "Akış özetine göre bülten, teknoloji yöneticilerinin yıl sonuna bağladığı söz ve son tarihleri listeliyor; liste yayının kendi muhabirlerinden derlendi."
+      ],
+      "neden": null,
+      "cekince": "Resmi teyit yok: makale okunmadı, hangi hedeflerin kaçırıldığı özette yer almıyor; OpenAI ve Tesla'dan açıklama görülmedi.",
+      "kaynaklar": [
+        {
+          "ad": "The Information",
+          "url": "https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "metin": "Londra ulaşım idaresinin beklenen rehberi, ticari sürücüsüz taksi hizmetlerinin yeni yılın başında başlamasının önünü açacak.",
+      "kaynak": "Financial Times, 1 Ocak; akış özeti"
+    },
+    {
+      "metin": "Öğretmen yerine AI uygulamaları ve \"rehber\" kullanan ABD'li Alpha School, 2027'de Londra'da şube açmaya hazırlanıyor.",
+      "kaynak": "The Guardian, 1 Ocak"
+    },
+    {
+      "metin": "Üst düzey siber güvenlik yöneticilerinin ücretleri AI tehditleri artarken yüzde 50 yükseldi.",
+      "kaynak": "Financial Times, 1 Ocak; akış özeti"
+    },
+    {
+      "metin": "Ars Technica'nın yıl değerlendirmesine göre Amazon'un depolarında 1 milyondan fazla robot çalışıyor; insansı robotlar ise hâlâ belirli görevlerle sınırlı.",
+      "kaynak": "Ars Technica, 1 Ocak"
+    },
+    {
+      "metin": "Financial Times anketine göre ekonomistler büyük ekonomilerin 2027'de AI kaynaklı iş kaybına dayanacağını, genç çalışanların ise kırılgan olduğunu düşünüyor.",
+      "kaynak": "Financial Times, 1 Ocak; akış özeti"
+    }
+  ]
+}
